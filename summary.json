@@ -1,19 +1,39 @@
 {
-  "generated_at": "2026-11-28T06:19:47.795511",
-  "total_episodes": 1,
+  "generated_at": "2026-11-29T01:56:26.198635",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント 方法_20261128",
-      "theme": "エージェント 方法",
+      "name": "episode_エージェント 比較_20261129",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "海外大学志望の高校生の71%が「英語スコアとエッセイ・課外活動の両立」に悩む、IELTS活用予定は58%",
+          "title": "12種類のAIエージェントを検証。優秀な秘書としてメール処理から予定管理まで任せられるのはどれ？(ライフハッカー・ジャパン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "12種類のAIエージェントを検証。優秀な秘書としてメール処理から予定管理まで任せられるのはどれ？",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "フロントエンドエンジニアの年収は低い？相場の内訳と、年収が伸びる人・伸びない人の差を面接官が解説",
+          "source": "Tenshoku Stories",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【フィジカルAIの事業化戦略】アマダ・日立・パナソニックHD、工場の自律化と熟練技能の継承へ",
           "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "フロントエンドとバックエンドはどっちが向いてる？年収より「疲れ方」で選ぶべき理由",
+          "source": "Tenshoku Stories",
           "trust_score": 7.5
         },
         {
@@ -22,29 +42,94 @@
           "trust_score": 8.5
         },
         {
-          "title": "[ITmedia Mobile] ブラックフライデーで安く買えるGalaxy製品は？ S26 UltraやZ Fold8 Ultra、Galaxy Tabの注目モデルと選び方",
-          "source": "Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "CertiKとコロンビア大学、AI計算プログラムの形式検証技術「TensorLean」開発",
-          "source": "New Economy Japan",
-          "trust_score": 9.7
-        },
-        {
           "title": "x402株式会社、Claudeの会話からx402に対応した有料APIを1回ごとに購入できる「AgentPay402 MCP on Solana/Base」α版を公開",
           "source": "Pr Times",
           "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 おすすめ 理由_20261129",
+      "theme": "思想 おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ハードオフで2200円だったジャンクのドリキャス→起動してみた結果は？ 想定外の状況に反響「笑ったw」「これはラッキージャンク」(ねとらぼ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         },
         {
-          "title": "Aurora Mobile株式会社、「AI in Action」グローバル・ロードショーを東京で開幕",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "野木亜紀子原案・脚本のオリジナルアニメ『LONA』4月放送決定 野島裕史、千葉翔也、諏訪部順一ら7人が新たに参加",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "&TEAM・JO、初主演映画メンバー試写エピソード かけてくれた言葉とは「頑張った甲斐があったなって」【ベストアーティスト2026】",
+          "source": "Model Press",
+          "trust_score": 8.5
+        },
+        {
+          "title": "ランス・ストロール 2026年F1を痛烈批判「DRS時代の方が良かった」",
+          "source": "F1-gate",
           "trust_score": 7.5
         },
         {
-          "title": "Aurora Mobile株式会社、「AI in Action」グローバル・ロードショーを東京で開幕",
+          "title": "+157%：AIが選んだ12月の注目銘柄が間もなく公開―今なら60%オフ",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "世界最大級の酒類コンテストで史上初の2度「世界一」！ 山形の老舗・出羽桜酒造が目指す「日本酒を世界の酒に」の夢(TOKYO FM＋)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "デビューから10カ月を迎えたSTARGLOW。改めて感じる自分たちの強みと魅力とは",
+          "source": "Ananweb",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング 活用_20261129",
+      "theme": "バイブコーディング 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "未経験スタッフをAIエンジニアに育ててきた自社カリキュラムを一般公開。株式会社リバイラル、150社超のDX相談と受託開発の現場から生まれた「TECHSTARS AI」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "未経験スタッフをAIエンジニアに育ててきた自社カリキュラムを一般公開。株式会社リバイラル、150社超のDX相談と受託開発の現場から生まれた「TECHSTARS AI」を提供開始",
           "source": "Pr Times",
-          "trust_score": 8.0
+          "trust_score": 8.5
+        },
+        {
+          "title": "AI時代の個人PCのセキュリティ、どうしたらいい？ にズバリ答える",
+          "source": "Ascii",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ 理由_20261129",
+      "theme": "skill おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "【新コース】資料作成から定期レポートまでAIに任せる手順を設計──Claude のデスクトップアプリで学ぶ「Cowork＆Claude Code実践コース（デスクトップ版）」をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.5
         }
       ]
     }
