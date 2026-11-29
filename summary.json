@@ -1,8 +1,88 @@
 {
-  "generated_at": "2026-11-29T01:56:26.198635",
-  "total_episodes": 4,
+  "generated_at": "2026-11-29T05:39:59.096064",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
+    {
+      "name": "episode_エージェント ランキング_20261129",
+      "theme": "エージェント ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「グローブ・トロッター」が「ファミリア」とのコラボステッカー3種を発売 テーマは“世界を旅するクマちゃん”",
+          "source": "Wwd Japan",
+          "trust_score": 9.7
+        },
+        {
+          "title": "国の調達で初めて落札した会社を調査、令和7年度は9,630社のうち1,209社。令和元年度～6年度の初めての会社が翌年度にも落札したのは4割台",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "フロントエンドエンジニアの年収は低い？相場の内訳と、年収が伸びる人・伸びない人の差を面接官が解説",
+          "source": "Tenshoku Stories",
+          "trust_score": 7.5
+        },
+        {
+          "title": "KDDIアイレット、Databricksの導入効果を最短1カ月で検証するサービス提供開始",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Cognition AI Japan、「Devin」を日本で展開するパートナー各社向けに、日本で初めての「Cognition Partner Summit」を開催",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "『セガ・クリエイタープレイリスト』第5弾「Naofumi Hataya -Essential Works」Spotify、Apple Musicにて公開",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Viewduc、コスメのレビュー写真の背景だけをAIで差し替えるツールを公開",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ 理由_20261129",
+      "theme": "MCP おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "GoogleがAIエージェントによるGmailなどへのAPI直接アクセスを制限へ、MCPサーバーかCLIの使用を要求",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "x402株式会社、Claudeの会話からx402に対応した有料APIを1回ごとに購入できる「AgentPay402 MCP on Solana/Base」α版を公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "“慎重派“の弥生が汎用AIツールとの連携へ freee、マネフォに続く「MCP対応」、各社の「会計×AI」の戦略は？(ITmedia ビジネスオンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "2026年11月27日のヘッドラインニュース",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "金融データ API「ZENITH Code」が米国株に対応。AI エージェントから日米 約 1.4 万銘柄を 1 つの API・MCP で",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
     {
       "name": "episode_エージェント 比較_20261129",
       "theme": "エージェント 比較",
@@ -12,6 +92,11 @@
       "audio_duration": null,
       "articles": [
         {
+          "title": "「引くに引けない状況では…」とヤバそうな事例に見える価格.comの全面刷新、「約960万行のレガシーシステム」を作り直す難しさが伝わってくる",
+          "source": "Togetter [トゥギャッター]",
+          "trust_score": 7.0
+        },
+        {
           "title": "12種類のAIエージェントを検証。優秀な秘書としてメール処理から予定管理まで任せられるのはどれ？(ライフハッカー・ジャパン)",
           "source": "Yahoo Japan",
           "trust_score": 9.2
@@ -19,11 +104,6 @@
         {
           "title": "12種類のAIエージェントを検証。優秀な秘書としてメール処理から予定管理まで任せられるのはどれ？",
           "source": "Lifehacker",
-          "trust_score": 7.5
-        },
-        {
-          "title": "フロントエンドエンジニアの年収は低い？相場の内訳と、年収が伸びる人・伸びない人の差を面接官が解説",
-          "source": "Tenshoku Stories",
           "trust_score": 7.5
         },
         {
@@ -42,94 +122,9 @@
           "trust_score": 8.5
         },
         {
-          "title": "x402株式会社、Claudeの会話からx402に対応した有料APIを1回ごとに購入できる「AgentPay402 MCP on Solana/Base」α版を公開",
+          "title": "2026 年12月期第３四半期決算 FAQ",
           "source": "Pr Times",
           "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 おすすめ 理由_20261129",
-      "theme": "思想 おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ハードオフで2200円だったジャンクのドリキャス→起動してみた結果は？ 想定外の状況に反響「笑ったw」「これはラッキージャンク」(ねとらぼ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "野木亜紀子原案・脚本のオリジナルアニメ『LONA』4月放送決定 野島裕史、千葉翔也、諏訪部順一ら7人が新たに参加",
-          "source": "産経ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "&TEAM・JO、初主演映画メンバー試写エピソード かけてくれた言葉とは「頑張った甲斐があったなって」【ベストアーティスト2026】",
-          "source": "Model Press",
-          "trust_score": 8.5
-        },
-        {
-          "title": "ランス・ストロール 2026年F1を痛烈批判「DRS時代の方が良かった」",
-          "source": "F1-gate",
-          "trust_score": 7.5
-        },
-        {
-          "title": "+157%：AIが選んだ12月の注目銘柄が間もなく公開―今なら60%オフ",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "世界最大級の酒類コンテストで史上初の2度「世界一」！ 山形の老舗・出羽桜酒造が目指す「日本酒を世界の酒に」の夢(TOKYO FM＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "デビューから10カ月を迎えたSTARGLOW。改めて感じる自分たちの強みと魅力とは",
-          "source": "Ananweb",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング 活用_20261129",
-      "theme": "バイブコーディング 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "未経験スタッフをAIエンジニアに育ててきた自社カリキュラムを一般公開。株式会社リバイラル、150社超のDX相談と受託開発の現場から生まれた「TECHSTARS AI」を提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "未経験スタッフをAIエンジニアに育ててきた自社カリキュラムを一般公開。株式会社リバイラル、150社超のDX相談と受託開発の現場から生まれた「TECHSTARS AI」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "AI時代の個人PCのセキュリティ、どうしたらいい？ にズバリ答える",
-          "source": "Ascii",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill おすすめ 理由_20261129",
-      "theme": "skill おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【新コース】資料作成から定期レポートまでAIに任せる手順を設計──Claude のデスクトップアプリで学ぶ「Cowork＆Claude Code実践コース（デスクトップ版）」をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.5
         }
       ]
     }
