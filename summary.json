@@ -1,6 +1,72 @@
 {
-  "generated_at": "2026-11-30T06:12:52.608760",
-  "total_episodes": 0,
+  "generated_at": "2026-12-01T09:47:59.152155",
+  "total_episodes": 3,
   "audio_enabled": true,
-  "episodes": []
+  "episodes": [
+    {
+      "name": "episode_哲学 ランキング_20261201",
+      "theme": "哲学 ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "[プレミアリーグWEST]名古屋U-18は痛恨敗戦で3位後退…G大阪ユースに6発大勝の東山が残留に大きく前進:第20節",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "音楽座ミュージカル、40周年を迎える2027年の公演ラインナップを一挙公開！「リトルプリンス」「カイブツはささやく」「シャボン玉とんだ宇宙（ソラ）までとんだ」の３作品を上演",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "音楽座ミュージカル、現役俳優も挑む公開オーディション開催！",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "ソ連時代の音楽をポストパンクに、故郷の街をゲームに―ジョージアの開発者が語る「美学的エンジニアリング」",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用_20261201",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AI Network Solution共同代表 伊藤弘泰『デジタルテック・ビジネスモデル図鑑』先行予約開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング 方法_20261201",
+      "theme": "バイブコーディング 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "二次創作小説投稿サイト、ミラーサイトが現るも1日で閉鎖に。仕掛け人は17歳少年",
+          "source": "Gizmodo",
+          "trust_score": 7.0
+        },
+        {
+          "title": "『GTA6』の無許可PC版移植作業を「Claude」が拒否するようになったとの報告。AIに丸投げする“にわか開発者”も参入するなかで",
+          "source": "Automaton",
+          "trust_score": 7.0
+        }
+      ]
+    }
+  ]
 }
