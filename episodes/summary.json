@@ -1,70 +1,50 @@
 {
-  "generated_at": "2026-12-02T20:07:07.722219",
-  "total_episodes": 2,
+  "generated_at": "2026-12-03T23:47:41.855269",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ_20261202",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ",
+      "name": "episode_エージェント おすすめ 理由_20261203",
+      "theme": "エージェント おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Wiseがテクノロジー会議で成長・価格設定・ステーブルコインを説明",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "「33期ぶり」の最高益更新も！低迷を打ち破りAI・データセンター特需で大復活を遂げる”お宝日本株”5選",
-          "source": "現代ビジネス | 講談社",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング おすすめ_20261202",
-      "theme": "バイブコーディング おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIコーディングが当たり前になった先の2027年",
-          "source": "Base Developer Blog",
+          "title": "AIエージェントの買い物、アマゾンは遮断・ウォルマートは容認―割れる米小売り大手",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "【Expert Cross #8・後編】次の世代から教わり、次の世代へ届ける GMOペパボ・武田 大佑が語る、AI時代のエキスパート像",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
+          "title": "株式会社SAI、AIに任せる仕事を自社で見つける「業務棚卸しシートとプロンプト」の配布を開始 中小企業向けAI導入支援の入口に",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "【Expert Cross #8・前編】憧れた先輩の背中を追って GMOペパボ・武田 大佑がつなぐ、「グループの顔」というバトン",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
+          "title": "AWS Greenlight とは何者か",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.0
         },
         {
-          "title": "Pega、AWSと連携し、レガシートランスフォーメーションをエンドツーエンドで加速",
+          "title": "【DX 総合EXPO 2026 冬 大阪】AIで答えが手に入る時代に、なぜ会場に足を運ぶのか。特別講演の予約受付中",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Wix、「Wix Studio Two」を発表：オープンなAIネイティブビジュアルエディタがプロの一気通貫した制作を支援",
+          "title": "【来週開催】製造・建設向けAI/DX展「イプロスAI-産業World 2026」12/9開幕。村田製作所、清水建設、ヤマハ発動機などが登壇、100社超の出展社・50講演超が集結",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "ゴムマリの専門業務AI-BPO、『マスタデータ管理』を提供開始",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "小学館の国語辞典『大辞泉』が選ぶ今年の新語は【○○疲れ】",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "ゴムマリの専門業務AI-BPO、『マスタデータ管理』を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
