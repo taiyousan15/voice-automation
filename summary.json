@@ -1,68 +1,303 @@
 {
-  "generated_at": "2026-12-02T20:07:07.722219",
-  "total_episodes": 2,
+  "generated_at": "2026-12-03T20:57:19.590463",
+  "total_episodes": 7,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ_20261202",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ",
+      "name": "episode_エージェント 方法_20261203",
+      "theme": "エージェント 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Wiseがテクノロジー会議で成長・価格設定・ステーブルコインを説明",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
+          "title": "ゴムマリの専門業務AI-BPO、『営業データ分析（営業組織診断）』を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "「33期ぶり」の最高益更新も！低迷を打ち破りAI・データセンター特需で大復活を遂げる”お宝日本株”5選",
-          "source": "現代ビジネス | 講談社",
+          "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "パーフェクト株式会社、ChatGPT向けアプリ「YouCam for ChatGPT」の提供を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ゴムマリの専門業務AI-BPO、『営業データ分析（営業組織診断）』を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AI本格対応やグラフィックスサブシステムの一本化で刷新される「Unity 7」の姿とは。講演とUnity幹部へのインタビューから紐解く",
+          "source": "4gamer.net",
+          "trust_score": 7.5
+        },
+        {
+          "title": "オープンAI「GPT-6.2 Astra」、英AISIの最難関サイバー試験を最速5時間18分で突破",
+          "source": "New Economy Japan",
+          "trust_score": 9.7
+        },
+        {
+          "title": "『SHIBUYA CITY FC』を運営する株式会社PLAYNEW、スポンサー開拓を目的に『YOUTRUST SALES』を導入",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_マーケティング戦略 活用_20261203",
+      "theme": "マーケティング戦略 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "しまむら新ロゴから「ファッションセンター」消滅 Xで惜しむ声も「シマムラーの感想聞きたい」",
+          "source": "Zakzak",
+          "trust_score": 7.0
+        },
+        {
+          "title": "フォード、ドイツ工場での乗用車生産を2028年に終了へ…約100年続いてきた自動車生産に幕(レスポンス)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "フォード、ドイツ工場での乗用車生産を2028年に終了へ…約100年続いてきた自動車生産に幕",
+          "source": "Response",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【12/14開催】インバウンド人気ホテルランキング2年連続全国1位！ ホテルプラザオーサカが実践する、訪日客に「選ばれる仕組み」",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ゲーミフィケーションの最新事例が集結。国内最大級のカンファレンス「Gamification Conference QUEST'26」レポート",
+          "source": "4gamer.net",
+          "trust_score": 7.5
+        },
+        {
+          "title": "データで紐解く「選ばれるアプリ」の条件とデジタルギフト活用術",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ワイドレジャー、デジタルガレージグループ、Nayaxが協業し、業界初のアミューズメント統合DXプラットフォームを構築へ",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ_20261203",
+      "theme": "skill おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "マニュアルテストが支えていた層をintegration testで埋める",
+          "source": "Askul Corporation Engineering Blog",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【re:Invent 2026】Shared Kiro Crew: how to work with shared coding agents on your team セッションレポート",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Skill作りからClaude Codeの自動化まで半日単位で──株式会社if、「単発研修 Claude・Claude Code編」5コースを提供開始、ツール別14コースが出そろう",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "TOKIUM、「プロダクトマネージャーカンファレンス2026」にゴールドスポンサーとして協賛・登壇",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "メール・議事録からCodexの自動化まで、ChatGPTを2～3時間の1回で──株式会社if、「単発研修 ChatGPT・Codex編」3コースを提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "学習塾「ミライ式」、西武新宿線沿線の住宅エリア・中野区に新校舎「野方校」を開校--オンライン含む31校目、中野区初進出",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "シン・freee生活、始めました。〜出戻りQAのAI活用、ほぼゼロからの再スタート〜",
+          "source": "Freee Developer Portal",
           "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_バイブコーディング おすすめ_20261202",
-      "theme": "バイブコーディング おすすめ",
+      "name": "episode_哲学 おすすめ_20261203",
+      "theme": "哲学 おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "誰が作っても同じ品質に。Claude×Figmaで組む「映像デザインハーネス」の作り方",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIコーディングが当たり前になった先の2027年",
-          "source": "Base Developer Blog",
+          "title": "「今の日本のレトルト欧風カレーの到達点」セブンイレブンの「金のブラックカレー」がガチで美味しいと話題…「700円もするから当然」の声も",
+          "source": "Togetter [トゥギャッター]",
           "trust_score": 7.0
         },
         {
-          "title": "【Expert Cross #8・後編】次の世代から教わり、次の世代へ届ける GMOペパボ・武田 大佑が語る、AI時代のエキスパート像",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
+          "title": "PARCO出版より、アーティスト「ano」の衣装の魅力を詰め込んだ全編撮り下ろしのスタイルブック『ano 50+1 LOOKS』出版決定 さらに記念展覧会を1月22日(金)から池袋PARCOにて開催！",
+          "source": "Pr Times",
+          "trust_score": 8.5
         },
         {
-          "title": "【Expert Cross #8・前編】憧れた先輩の背中を追って GMOペパボ・武田 大佑がつなぐ、「グループの顔」というバトン",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
+          "title": "【追悼ウォーレン・バフェット】バフェットが語った「課税されずインフレにも負けない」投資(Forbes JAPAN)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         },
         {
-          "title": "Pega、AWSと連携し、レガシートランスフォーメーションをエンドツーエンドで加速",
+          "title": "青森県に1億1470万円の賠償命令 三本木農業高校牛舎事故 損害賠償訴訟(ABA青森朝日放送)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "世界6か国から過去最多4,267名の子どもたちが参加 「すらら国際デジタル算数・数学コンテスト2026」 表彰式＆交流イベントを開催",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Wix、「Wix Studio Two」を発表：オープンなAIネイティブビジュアルエディタがプロの一気通貫した制作を支援",
+          "title": "世界6か国から過去最多4,267名の子どもたちが参加 「すらら国際デジタル算数・数学コンテスト2026」 表彰式＆交流イベントを開催",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【阪急メンズ大阪】限定品や特別イベントが目白押し！全館で楽しむ「ホリデーギフトフェア」を開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 活用_20261203",
+      "theme": "エージェント 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Hi3D、ゲーム制作×AI 3Dセミナーを12月14日開催 ドリコム・アイディスと語る、AIを使いこなす制作現場の最前線",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Hi3D、ゲーム制作×AI 3Dセミナーを12月14日開催 ドリコム・アイディスと語る、AIを使いこなす制作現場の最前線",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "小学館の国語辞典『大辞泉』が選ぶ今年の新語は【○○疲れ】",
+          "title": "預金1000万円弱、投資ゼロ。52歳で会社を辞めて手にした「計上できない資産」と「手放したくない生活」",
+          "source": "Business Insider",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Aikido Security、評価額40億ドルで3億7,000万ドルのシリーズC資金調達を実施 自律型サイバーセキュリティ防御を加速",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "データから新たな価値を創り出す“錬金術師”がAI×ERPの可能性を切り開く――ビジネスエンジニアリングが見据えるAI時代の製造業におけるERPの存在意義とは",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ 理由_20261203",
+      "theme": "MCP おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ついに！待望の AWS Context が一般提供！〜ナレッジグラフ民主化時代突入なるか〜",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AWS DevOps Agent は1年で AWS Ops Agent になった",
+          "source": "Serverworks Corporation",
+          "trust_score": 6.5
+        },
+        {
+          "title": "株式会社メソドロジック、コンテキスト基盤「OpenMetadata」を開発する米Collateと提携",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "NE、AIから業務システムを利用する時代を見据え、ネクストエンジンで二段階認証を必須化",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Datadog、AIエージェント「Bits AI」の新機能と 「AI Control Plane」を発表、IT運用の完全自律化を実現",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "カラクリ、PC操作AIエージェントの「誤操作」を社内規程で防ぐガードレール構築・検証支援を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AI時代、最後に残す「人間だけの判断」とは？ — Human / AI Design Experiment 開催レポート",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code 活用_20261203",
+      "theme": "Claude Code 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "第7回 京大ミートアップ supported by GMO",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "OrcaRouter、Amazonのオープンウェイト推論モデル「Amazon Ergo 1.0」の提供を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【多店舗の経営者向け】いまある防犯カメラを「見張る」から「育て、称える」へ──AIが毎日スコアカードを届け、加点評価から時給アップまでつなぐ「EvaLive(TM)」の店舗向けページを公開",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "【多店舗の経営者向け】いまある防犯カメラを「見張る」から「育て、称える」へ──AIが毎日スコアカードを届け、加点評価から時給アップまでつなぐ「EvaLive(TM)」の店舗向けページを公開",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Science Aid、ロボティック・バイオロジー・インスティテュートと協業し、AIエージェントと実験ロボット「まほろ」をつなぐソフトウェアの開発を開始",
           "source": "Pr Times",
           "trust_score": 8.0
         }
