@@ -1,185 +1,105 @@
 {
-  "generated_at": "2026-12-04T10:36:04.034421",
-  "total_episodes": 4,
+  "generated_at": "2026-12-04T12:58:16.780302",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_占い ランキング_20261204",
-      "theme": "占い ランキング",
+      "name": "episode_skill 比較_20261204",
+      "theme": "skill 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "上智大の合格率が高い「首都圏中高一貫校」ランキング 上位校に見られる共通点とは【2026年版】(AERA with Kids＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "「スポーツ施設」首位は梓設計、アール・アイ・エーは3桁増で躍進",
-          "source": "日経クロステック（xtech）",
-          "trust_score": 7.5
-        },
-        {
-          "title": "米津玄師「IRIS OUT」が10～40代で4冠! 「伯方の塩」は全世代トップ20入り JOYSOUND年代別カラオケ年間ランキング",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【2026年12月4日の運勢】12星座占いランキング(総合運・恋愛運・金運・仕事運・健康運)",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【四柱推命＊今月の運勢】2026年12月の運勢「1月生まれ」（誕生日：1月5日～2月3日生まれ）の運気は？ 恋愛運・仕事運【月運占い】(TOKYO FM＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【心理テスト】今の環境、合っていないかも…？ あなたの「才能が完全に腐ってしまうNGな生き方」(TOKYO FM＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【四柱推命＊今月の運勢】2026年12月の運勢「1月生まれ」（誕生日：1月5日～2月3日生まれ）の運気は？ 恋愛運・仕事運【月運占い】",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        }
-      ]
-    },
-    {
-      "name": "episode_占い 比較_20261204",
-      "theme": "占い 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「えっ、月3万円の積立だけ？ もったいない。僕はNISAの年間枠を埋めるつもりですよ」10歳下の独身後輩に焦った44歳会社員。預金600万円を一括投入した2カ月後の末路(THE GOLD ONLINE（ゴールドオンライン）)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "HYROX(ハイロックス)対応の低酸素ジム「ハイアルチ東日本橋」、リニューアル後の体験者数が7.25倍に。好評につき「体験料0円キャンペーン」を12/28まで延長",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "隣人の値段 ── 給与の透明化は、何を見えるようにするのか｜FUTURE of WORK",
-          "source": "Wired.jp",
-          "trust_score": 7.0
-        },
-        {
-          "title": "鈴木杏樹、亡き夫への変わらぬ尊敬と愛情「来世は外科医になりたい」 再婚への正直な心境も",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "スピーカー大手「フォスター電機」M＆Aで車載音響機器の世界首位固め 中国勢に劣るコスト競争力を強化",
-          "source": "M＆a Online",
-          "trust_score": 7.0
-        },
-        {
-          "title": "風力と太陽光は好相性、世界人口の4分の3の地域で安価な電力網が視野に",
-          "source": "Ascii",
-          "trust_score": 6.5
-        },
-        {
-          "title": "WILLERのバス運転手、平均年齢が3年で5歳も下がったのはなぜ？ 平山社長が語った人材育成と戦略(トラベル Watch)",
-          "source": "Yahoo Japan",
+          "title": "宿泊業界特化の生成AI研修「Hotel AI Academy」を本格展開。宿泊業界の現場・本部で活用できるAIエージェントを、最短2日で習得。",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
         }
       ]
     },
     {
-      "name": "episode_マーケティング戦略 比較_20261204",
-      "theme": "マーケティング戦略 比較",
+      "name": "episode_skill 活用_20261204",
+      "theme": "skill 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "[ITmedia ビジネスオンライン] サンリオ「なんとなく市場調査」から抜け出せたワケ リサーチャーは「たった2人」、何を変えた？",
-          "source": "Itmedia",
-          "trust_score": 7.0
+          "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた",
+          "source": "Nippon Telegraph And Telephone Developer Portal",
+          "trust_score": 9.7
         },
         {
-          "title": "ブランドを思い出す“きっかけ”はどうつくる？ 「知名度」と「独自性」から考えるブランド資産構築法を解説(AERA DIGITAL)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "カナコードがセールスフォースの目標株価を$300から$260に引き下げ",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "スポーツ一色から「体験・買い物」へ～AI時代の世界39カ国・地域検索動向、「神戸」が4カ国で急上昇・胃腸薬も再び注目～",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "スポーツ一色から「体験・買い物」へ～AI時代の世界39カ国・地域検索動向、「神戸」が4カ国で急上昇・胃腸薬も再び注目～",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【西日本200社AI検索調査】大阪・福岡・熊本・広島の中小企業62.0%がChatGPTで未出現",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【西日本200社AI検索調査】大阪・福岡・熊本・広島の中小企業62.0%がChatGPTで未出現",
+          "title": "学習塾「ミライ式」、西武池袋線沿線の住宅エリア・練馬区に新校舎「大泉学園校」を開校--オンライン含む30校目、練馬区初進出",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "Skill作りからClaude Codeの自動化まで半日単位で──株式会社if、「単発研修 Claude・Claude Code編」5コースを提供開始、ツール別14コースが出そろう",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "メール・議事録からCodexの自動化まで、ChatGPTを2～3時間の1回で──株式会社if、「単発研修 ChatGPT・Codex編」3コースを提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "学習塾「ミライ式」、西武新宿線沿線の住宅エリア・中野区に新校舎「野方校」を開校--オンライン含む31校目、中野区初進出",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "シン・freee生活、始めました。〜出戻りQAのAI活用、ほぼゼロからの再スタート〜",
+          "source": "Freee Developer Portal",
+          "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_占い おすすめ_20261204",
-      "theme": "占い おすすめ",
+      "name": "episode_MCP 活用_20261204",
+      "theme": "MCP 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "結婚記念日に『家族写真』を撮影→犬を真ん中にした結果…思っていたのと違う『辛辣な一枚』に6万いいね「かわいいｗｗ」「ちょっと悲しくて草」",
-          "source": "Wanchan Dog Information Portal",
-          "trust_score": 7.0
+          "title": "モコボイス、話者分離AIの新モデルをリリース。従来比26％エラー低減",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "防衛問題の専門家が警鐘を鳴らす「日本の頭脳と指令権を米国のテック企業が独占」という危機的未来",
-          "source": "現代ビジネス | 講談社",
+          "title": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
+          "source": "Atmarkit Itmedia",
           "trust_score": 7.5
         },
         {
-          "title": "60歳代おひとりさま「退職金も、十分な貯蓄もない老後が不安…」退職した後の生活費はどうしたらいいのか(LIMO)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "株式会社100、「HubSpotセキュリティ診断」の提供を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "【キオクシアHD／注目銘柄の最新決算を読む】第2四半期決算で主要指標がすべて過去最高益達成、2027年生産分「完売」も「株価8割下落」の背景を分析(マネーポストWEB)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "半年間の挑戦の集大成。未踏ジュニア成果報告会をGMO Yours・フクラスで開催",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
         },
         {
-          "title": "神様だったのは､投資だけ…バフェットが｢あれは防げたはずだった｣といつまでも後悔した\"人生最大の失敗\"(プレジデントオンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "IBM Bob 2.0はClaude CodeやCursorと何が違う？ AIコーディングからエージェンティックシステムへ",
+          "source": "Mynavi News",
+          "trust_score": 8.5
         },
         {
-          "title": "トリッド、2026年度第3四半期決算が予想を下回り株価23%急落",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
+          "title": "AIエージェントを乗っ取る「プロンプトインジェクション」とは？ 情報漏えいの手口と身を守る対策",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
         },
         {
-          "title": "フアンCEO「救済」で、露わになったエヌビディアの「長期的な弱点」…将来の企業価値にも暗雲(ニューズウィーク日本版)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "Wialon、ジャイテックス・グローバル2026（GITEX Global 2026）でAIエージェントとAI活用型車両管理ソリューションを披露",
+          "source": "Prニュースワイヤー",
+          "trust_score": 7.5
         }
       ]
     }
