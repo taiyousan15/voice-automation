@@ -1,105 +1,50 @@
 {
-  "generated_at": "2026-12-04T12:58:16.780302",
-  "total_episodes": 3,
+  "generated_at": "2026-12-05T06:01:45.357984",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 比較_20261204",
-      "theme": "skill 比較",
+      "name": "episode_MCP 方法_20261205",
+      "theme": "MCP 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "宿泊業界特化の生成AI研修「Hotel AI Academy」を本格展開。宿泊業界の現場・本部で活用できるAIエージェントを、最短2日で習得。",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 活用_20261204",
-      "theme": "skill 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "yomiyasuをAgent Builderでエージェント化して、文章を整えるスキルを社内に広めてみた",
-          "source": "Nippon Telegraph And Telephone Developer Portal",
-          "trust_score": 9.7
-        },
-        {
-          "title": "学習塾「ミライ式」、西武池袋線沿線の住宅エリア・練馬区に新校舎「大泉学園校」を開校--オンライン含む30校目、練馬区初進出",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "Skill作りからClaude Codeの自動化まで半日単位で──株式会社if、「単発研修 Claude・Claude Code編」5コースを提供開始、ツール別14コースが出そろう",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "メール・議事録からCodexの自動化まで、ChatGPTを2～3時間の1回で──株式会社if、「単発研修 ChatGPT・Codex編」3コースを提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "学習塾「ミライ式」、西武新宿線沿線の住宅エリア・中野区に新校舎「野方校」を開校--オンライン含む31校目、中野区初進出",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "シン・freee生活、始めました。〜出戻りQAのAI活用、ほぼゼロからの再スタート〜",
-          "source": "Freee Developer Portal",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 活用_20261204",
-      "theme": "MCP 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "モコボイス、話者分離AIの新モデルをリリース。従来比26％エラー低減",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIエージェントが増えるのに「人間向けAPIのまま」では何が問題か 約9000人調査で見えた実態",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "株式会社100、「HubSpotセキュリティ診断」の提供を開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "半年間の挑戦の集大成。未踏ジュニア成果報告会をGMO Yours・フクラスで開催",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "IBM Bob 2.0はClaude CodeやCursorと何が違う？ AIコーディングからエージェンティックシステムへ",
+          "title": "クラウド不要で産業機械にAIエージェントを実装、ボッシュ レックスロスとAMDが協業",
           "source": "Mynavi News",
           "trust_score": 8.5
         },
         {
-          "title": "AIエージェントを乗っ取る「プロンプトインジェクション」とは？ 情報漏えいの手口と身を守る対策",
-          "source": "Atmarkit Itmedia",
+          "title": "AWS Context のチュートリアルを試したら Chat が答えられなかった話 〜「data access role が設定されていない」の原因を切り分ける〜",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "Wialon、ジャイテックス・グローバル2026（GITEX Global 2026）でAIエージェントとAI活用型車両管理ソリューションを披露",
-          "source": "Prニュースワイヤー",
+          "title": "【re:Invent 2026】2日目Keynoteの全アップデートを漫画にしました",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
+        },
+        {
+          "title": "【re:Invent 2026】The Old Security Playbook Is Dead セッションレポート（後編）",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Pollo AI、クリスマス動画コンテストを12月4日より開催！賞金総額123,000円＋10,000クレジットを用意",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
