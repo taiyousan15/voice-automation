@@ -1,66 +1,16 @@
 {
-  "generated_at": "2026-12-05T02:50:15.109882",
-  "total_episodes": 5,
+  "generated_at": "2026-12-05T06:01:45.357984",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_バイブコーディング 方法_20261205",
-      "theme": "バイブコーディング 方法",
+      "name": "episode_MCP 方法_20261205",
+      "theme": "MCP 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
-        {
-          "title": "AI本格対応やグラフィックスサブシステムの一本化で刷新される「Unity 7」の姿とは。講演とUnity幹部へのインタビューから紐解く",
-          "source": "4gamer.net",
-          "trust_score": 7.5
-        },
-        {
-          "title": "Nyx Foundation、南砺市の送迎実証に参画。LINE連絡システムの保守・監査を担当(あたらしい経済)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Nyx Foundation、南砺市の送迎実証に参画。LINE連絡システムの保守・監査を担当",
-          "source": "New Economy Japan",
-          "trust_score": 9.7
-        },
-        {
-          "title": "「AI博覧会 Osaka 2027」 カンファレンス第1弾スピーカーを発表！ 中小企業の人手不足にAIエージェントはどう応えるか。",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「AI博覧会 Osaka 2027」 カンファレンス第1弾スピーカーを発表！ 中小企業の人手不足にAIエージェントはどう応えるか。",
-          "source": "Atpress",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「AI博覧会 Osaka 2027」 カンファレンス第1弾スピーカーを発表！ 中小企業の人手不足にAIエージェントはどう応えるか。",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "大辞泉2026年の新語大賞「○○疲れ」次点にドパガキ",
-          "source": "リセマム",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP おすすめ_20261205",
-      "theme": "MCP おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
-          "source": "Togetter [トゥギャッター]",
-          "trust_score": 7.0
-        },
         {
           "title": "クラウド不要で産業機械にAIエージェントを実装、ボッシュ レックスロスとAMDが協業",
           "source": "Mynavi News",
@@ -72,144 +22,29 @@
           "trust_score": 7.5
         },
         {
-          "title": "日本・米国・中国・欧州・韓国の5カ国の特許データベースに対応する知財AIエージェント「AI Samurai MCPサーバー」好評発売中",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "日本・米国・中国・欧州・韓国の5カ国の特許データベースに対応する知財AIエージェント「AI Samurai MCPサーバー」好評発売中",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【re:Invent 2026】AI時代にAWSパートナーはどう稼ぐのか？ パートナープログラム最新情報をMSP目線で整理",
+          "title": "【re:Invent 2026】2日目Keynoteの全アップデートを漫画にしました",
           "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "セールスフォース、企業向けAIエージェントの従量料金を公表―高度な操作は標準の10倍",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 方法_20261205",
-      "theme": "哲学 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "高齢者の重症熱中症歴、アルツハイマー病の診断オッズ2.2倍―京都大学など",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "高橋盾が語る、5年ぶりに復活したGYAKUSOUの哲学 「ランニングウェアはポジティブであるべき」(Numero TOKYO)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "2026年の「音の日」式典が開催。「音の匠」受賞のTOAが語る安心・安全を支える音づくり",
-          "source": "Phile Web",
+          "title": "【re:Invent 2026】The Old Security Playbook Is Dead セッションレポート（後編）",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "【2026年 労働市場総括】歴史的賃上げ5%でも止まらない人材流出。離職理由1位は給与ではなく「ワークライフバランス欠如（33%）」",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
         },
         {
-          "title": "ヤーマン氏、ハニトラ梅木氏ら著名トレーダー6名が自己資金でデイトレード対決！テスタ氏発案の新番組『デイトレ-1 グランプリ』を配信開始",
+          "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "堂珍嘉邦が語る“表現者としての現在地” 『ジャック・ザ・リッパー』からCHEMISTRY25周年まで",
-          "source": "Music Voice",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ジオ・エスコバルが語る「スタンディング・オン・ザ・コーナー（Standing on the Corner）の哲学」——「すべての表現は『偽りの歴史』に介入し、それをクリエイティブに実践すること」",
-          "source": "Wwd Japan",
-          "trust_score": 9.7
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 おすすめ_20261205",
-      "theme": "哲学 おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "フェラーリ 2027年型WECハイパーカーの名称を「499 P2」と正式発表",
-          "source": "F1-gate",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「しっかり仕上げてから売る！」マセラティからいすゞまで、横浜の旧車専門店のこだわりがすごい(FORZA STYLE)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【ヤクルト】ドラ１藤沢涼介「緊張はそんなに」 会見で強心臓ぶり発揮…人生で最も緊張した瞬間も告白 | 記事 | 東スポWEB",
-          "source": "東スポweb",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2ページ目 【特集】蛯原アナ親子インタビュー① 息子の誕生と重なる実況人生～蛯原家が箱根駅伝と歩んだ30年～",
-          "source": "日テレnews Nnn",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【特集】蛯原アナ親子インタビュー① 息子の誕生と重なる実況人生～蛯原家が箱根駅伝と歩んだ30年～",
-          "source": "日テレnews Nnn",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_スピリチュアル 方法_20261205",
-      "theme": "スピリチュアル 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "CAST+（キャスタス）が、展示会ブースに“ネクストスター”芸人を日替わりで招へい！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
-        },
-        {
-          "title": "【ムー】宇宙の謎が、あなたの手に？！「UFO」「宇宙人」「ブラックホール」の香水が当たる！Xキャンペーンを12月7日（月）まで開催",
+          "title": "Pollo AI、クリスマス動画コンテストを12月4日より開催！賞金総額123,000円＋10,000クレジットを用意",
           "source": "Pr Times",
           "trust_score": 8.0
-        },
-        {
-          "title": "【大阪・箕面】最期までその人らしく暮らすために。医師と臨床スピリチュアルケア師が緩和ケアについて講演",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "乳がん経験者が戸惑った“標準治療”というコトバ「その上にスペシャル治療があるかと思った」ネーミングが誤解生む？ハーバード大准教授・内田舞氏「科学的に最も推奨される最良の治療」(ABEMA TIMES)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "檀家数を100倍以上に増やした天明寺、新刊『寺が潰れる！ 日本人の「死に場所」が消える日』発売",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「どれだけ邪気が…」辛酸なめ子が初心者向け風水セミナーに参加。教わった通りに玄関に観葉植物を置いてみたら…(婦人公論.jp)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
         }
       ]
     }
