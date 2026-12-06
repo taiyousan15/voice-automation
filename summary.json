@@ -1,95 +1,95 @@
 {
-  "generated_at": "2026-12-06T02:12:07.185863",
+  "generated_at": "2026-12-06T05:51:37.154419",
   "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_哲学 活用_20261206",
-      "theme": "哲学 活用",
+      "name": "episode_エージェント 比較_20261206",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【先人に学ぶ人生の仕舞い方】川端龍子・80歳没「画人生涯筆一管」",
-          "source": "Sarai.jp",
+          "title": "エクスペディア最高法務責任者、約89万4千ドル相当の自社株を売却",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "【AWS re:Invent 2026】AWS Transform を利用して OU・AWS アカウントの設計と作成を自動化してみた（MAM408）",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "999名限定の最高峰クレジットカード会員だけが知る“ダイナースクラブの世界”とは？ 特別な一夜を体験できるディナーに潜入",
-          "source": "Wwd Japan",
-          "trust_score": 9.7
+          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "超私的な“好き”を伝えたい！ 牧野真莉愛、パンサー向井らの偏愛♡チーム論",
-          "source": "Ananweb",
-          "trust_score": 7.5
-        },
-        {
-          "title": "資本主義はどこへ向かうのか？ 『人新世の「資本論」』の斎藤幸平が語る、これからの生き方【Penクリエイター・アワード2026受賞】(Pen Online)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "「性暴力の圧倒的多数は男性によるもの」仏パリ市、子ども指導員281人を停職処分 108人は性的虐待疑い",
-          "source": "Afpbb News",
+          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
+          "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "小椋藍も愛用するクシタニが新パターン採用の『K-0088XX レフトフィールドスーツ』のオーダー受注を開始",
-          "source": "Auto Sport",
+          "title": "インフラエンジニアが運用保守から抜け出すには｜「いつか構築を」と言われ続けた人が最初にやること",
+          "source": "Tenshoku Stories",
           "trust_score": 7.5
         },
         {
-          "title": "榛葉氏、会館パーティー「責任は全て浅野議員」 役職辞任評価、関氏に「やっていないね」(産経新聞)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "【新機能】株式会社WellSkate、AIがファイルを直接編集・記憶する新世代ワークスペース",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI時代の決断疲れ、よりよいビジネス判断を下すには | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "source": "Forbes Japan Official Site",
+          "trust_score": 9.7
         }
       ]
     },
     {
-      "name": "episode_マーケティング戦略 方法_20261206",
-      "theme": "マーケティング戦略 方法",
+      "name": "episode_エージェント 活用_20261206",
+      "theme": "エージェント 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "2027年はセルフケアを取り巻く制度が大きく変わる！エスエス製薬の元島陽子社長に聞く「今後のセルフケアのあり方」",
-          "source": "@dime アットダイム",
+          "title": "AI時代、子供たちは何をどう学ぶべきなのか？",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
+          "source": "Ascii",
           "trust_score": 7.5
         },
         {
-          "title": "女子高生×登録者11万人YouTubeコラボ決定！アルバイト採用に続き“演者”としても活躍へ。シブジョ第4回授業でEMOLVA代表・榊原清一が直接オファー、高校の教室から生まれる次世代の挑戦",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "正解のない時代をどう生きる？仕事・人間関係・自分らしさ・人生設計を考える「Design My Life Summit 2026」神戸に250名超が集結",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【SAK University】2027年度春入学 一般選抜（第４期）の出願受付を開始 AI・ITを日本語で学び、英国学士号取得を目指す",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
-        },
-        {
-          "title": "【楽天スーパーSALE】最大62％OFF！GMKtecの人気ミニPC5機種が半額以下に！",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "2026年12月版【ディズニープラス】おすすめ韓国ドラマ新作・配信予定",
+          "source": "Yomuno",
           "trust_score": 7.5
         },
         {
-          "title": "【1月20日(水)19:00～・渋谷】ディップのマーケティング本部長と元ナイキ・アダストリアのマーケ責任者が登壇！2027年のブランド戦略を学ぶ事業会社マーケター限定勉強会を開催！！",
+          "title": "メタのCTO、Muse向けのスマホ型端末に言及―AIを軸に複数の機器を展開へ",
           "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【re:Invent 2026】AI-assisted incident response: preparing for AI-assisted offensive（SEC335）聴講レポート",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "【1月20日(水)19:00～・渋谷】ディップのマーケティング本部長と元ナイキ・アダストリアのマーケ責任者が登壇！2027年のブランド戦略を学ぶ事業会社マーケター限定勉強会を開催！！",
-          "source": "Pr Times",
-          "trust_score": 8.5
+          "title": "バラバラなNotionを「知識が増える仕組み」に整える、月額24万円の「業務改善パック」を提供開始 ── 棚卸しから構築、運用の伴走まで",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIに見つけてもらえるサイトへ。診断から問い合わせの計測まで運用する月額24万円の「マーケ改善パック（AI検索対策）」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
