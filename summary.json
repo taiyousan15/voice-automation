@@ -1,50 +1,95 @@
 {
-  "generated_at": "2026-12-05T06:01:45.357984",
-  "total_episodes": 1,
+  "generated_at": "2026-12-06T02:12:07.185863",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 方法_20261205",
-      "theme": "MCP 方法",
+      "name": "episode_哲学 活用_20261206",
+      "theme": "哲学 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "クラウド不要で産業機械にAIエージェントを実装、ボッシュ レックスロスとAMDが協業",
-          "source": "Mynavi News",
+          "title": "【先人に学ぶ人生の仕舞い方】川端龍子・80歳没「画人生涯筆一管」",
+          "source": "Sarai.jp",
+          "trust_score": 7.5
+        },
+        {
+          "title": "999名限定の最高峰クレジットカード会員だけが知る“ダイナースクラブの世界”とは？ 特別な一夜を体験できるディナーに潜入",
+          "source": "Wwd Japan",
+          "trust_score": 9.7
+        },
+        {
+          "title": "超私的な“好き”を伝えたい！ 牧野真莉愛、パンサー向井らの偏愛♡チーム論",
+          "source": "Ananweb",
+          "trust_score": 7.5
+        },
+        {
+          "title": "資本主義はどこへ向かうのか？ 『人新世の「資本論」』の斎藤幸平が語る、これからの生き方【Penクリエイター・アワード2026受賞】(Pen Online)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "「性暴力の圧倒的多数は男性によるもの」仏パリ市、子ども指導員281人を停職処分 108人は性的虐待疑い",
+          "source": "Afpbb News",
           "trust_score": 8.5
         },
         {
-          "title": "AWS Context のチュートリアルを試したら Chat が答えられなかった話 〜「data access role が設定されていない」の原因を切り分ける〜",
-          "source": "Serverworks Corporation",
+          "title": "小椋藍も愛用するクシタニが新パターン採用の『K-0088XX レフトフィールドスーツ』のオーダー受注を開始",
+          "source": "Auto Sport",
           "trust_score": 7.5
         },
         {
-          "title": "【re:Invent 2026】2日目Keynoteの全アップデートを漫画にしました",
-          "source": "Serverworks Corporation",
+          "title": "榛葉氏、会館パーティー「責任は全て浅野議員」 役職辞任評価、関氏に「やっていないね」(産経新聞)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_マーケティング戦略 方法_20261206",
+      "theme": "マーケティング戦略 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "2027年はセルフケアを取り巻く制度が大きく変わる！エスエス製薬の元島陽子社長に聞く「今後のセルフケアのあり方」",
+          "source": "@dime アットダイム",
           "trust_score": 7.5
         },
         {
-          "title": "【re:Invent 2026】The Old Security Playbook Is Dead セッションレポート（後編）",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応",
+          "title": "女子高生×登録者11万人YouTubeコラボ決定！アルバイト採用に続き“演者”としても活躍へ。シブジョ第4回授業でEMOLVA代表・榊原清一が直接オファー、高校の教室から生まれる次世代の挑戦",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに",
+          "title": "正解のない時代をどう生きる？仕事・人間関係・自分らしさ・人生設計を考える「Design My Life Summit 2026」神戸に250名超が集結",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Pollo AI、クリスマス動画コンテストを12月4日より開催！賞金総額123,000円＋10,000クレジットを用意",
+          "title": "【SAK University】2027年度春入学 一般選抜（第４期）の出願受付を開始 AI・ITを日本語で学び、英国学士号取得を目指す",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "【楽天スーパーSALE】最大62％OFF！GMKtecの人気ミニPC5機種が半額以下に！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【1月20日(水)19:00～・渋谷】ディップのマーケティング本部長と元ナイキ・アダストリアのマーケ責任者が登壇！2027年のブランド戦略を学ぶ事業会社マーケター限定勉強会を開催！！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【1月20日(水)19:00～・渋谷】ディップのマーケティング本部長と元ナイキ・アダストリアのマーケ責任者が登壇！2027年のブランド戦略を学ぶ事業会社マーケター限定勉強会を開催！！",
           "source": "Pr Times",
-          "trust_score": 8.0
+          "trust_score": 8.5
         }
       ]
     }
