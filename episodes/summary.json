@@ -1,50 +1,95 @@
 {
-  "generated_at": "2026-12-05T06:01:45.357984",
-  "total_episodes": 1,
+  "generated_at": "2026-12-06T05:51:37.154419",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 方法_20261205",
-      "theme": "MCP 方法",
+      "name": "episode_エージェント 比較_20261206",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "クラウド不要で産業機械にAIエージェントを実装、ボッシュ レックスロスとAMDが協業",
-          "source": "Mynavi News",
-          "trust_score": 8.5
+          "title": "エクスペディア最高法務責任者、約89万4千ドル相当の自社株を売却",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
         },
         {
-          "title": "AWS Context のチュートリアルを試したら Chat が答えられなかった話 〜「data access role が設定されていない」の原因を切り分ける〜",
+          "title": "【AWS re:Invent 2026】AWS Transform を利用して OU・AWS アカウントの設計と作成を自動化してみた（MAM408）",
           "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "【re:Invent 2026】2日目Keynoteの全アップデートを漫画にしました",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
+          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "【re:Invent 2026】The Old Security Playbook Is Dead セッションレポート（後編）",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "MagicPod、AIエージェントにテスト自動化のノウハウを追加できる「MagicPod公式Agent Skills」を公開。Claude Code、Codex、Grok Buildなどに対応",
+          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "インフラエンジニアが運用保守から抜け出すには｜「いつか構築を」と言われ続けた人が最初にやること",
+          "source": "Tenshoku Stories",
+          "trust_score": 7.5
         },
         {
-          "title": "Pollo AI、クリスマス動画コンテストを12月4日より開催！賞金総額123,000円＋10,000クレジットを用意",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "【新機能】株式会社WellSkate、AIがファイルを直接編集・記憶する新世代ワークスペース",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI時代の決断疲れ、よりよいビジネス判断を下すには | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "source": "Forbes Japan Official Site",
+          "trust_score": 9.7
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 活用_20261206",
+      "theme": "エージェント 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AI時代、子供たちは何をどう学ぶべきなのか？",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "16型・RTX 5060搭載なのに、厚さ2cm未満、重さ2kg切り！ GIGABYTEのゲーミングノートPCが約8万5000円引き",
+          "source": "Ascii",
+          "trust_score": 7.5
+        },
+        {
+          "title": "2026年12月版【ディズニープラス】おすすめ韓国ドラマ新作・配信予定",
+          "source": "Yomuno",
+          "trust_score": 7.5
+        },
+        {
+          "title": "メタのCTO、Muse向けのスマホ型端末に言及―AIを軸に複数の機器を展開へ",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【re:Invent 2026】AI-assisted incident response: preparing for AI-assisted offensive（SEC335）聴講レポート",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "バラバラなNotionを「知識が増える仕組み」に整える、月額24万円の「業務改善パック」を提供開始 ── 棚卸しから構築、運用の伴走まで",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIに見つけてもらえるサイトへ。診断から問い合わせの計測まで運用する月額24万円の「マーケ改善パック（AI検索対策）」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
