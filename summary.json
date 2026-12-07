@@ -1,21 +1,16 @@
 {
-  "generated_at": "2026-12-07T02:23:18.014461",
-  "total_episodes": 4,
+  "generated_at": "2026-12-07T06:16:08.760650",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 方法_20261207",
-      "theme": "MCP 方法",
+      "name": "episode_MCP 活用_20261207",
+      "theme": "MCP 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
-        {
-          "title": "ウォーターフォール開発の各工程と2026年12月現在のAWSサービスを関連づけてみた",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
         {
           "title": "サービス基盤エンジニアリングを支える AI",
           "source": "Freee Developer Portal",
@@ -25,62 +20,57 @@
           "title": "グーグル、医療AI「MedGemma 2」を公開―スマホでオフライン動作、量子化版の精度は未公表",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
-        },
-        {
-          "title": "Normantics、いつものAIによる自律的な法律調査と思考を支援する検索基盤「法レンズ」を提供開始",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
         }
       ]
     },
     {
-      "name": "episode_エージェント ランキング_20261207",
-      "theme": "エージェント ランキング",
+      "name": "episode_エージェント おすすめ 理由_20261207",
+      "theme": "エージェント おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "ウォーハンマー世界選手権がバルセロナで開幕―40Kは約1,000人から決勝進出32人へ",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
-          "source": "Atmarkit Itmedia",
+          "title": "【re:Invent 2026】AWSが示した自律型セキュリティの考え方と現場での当てはめ方（SEC001）",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
+          "title": "Ai2が3D視覚モデル「Molmo 3」を公開―独自の深度評価でGemini 4 Argonを上回る",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "AIに見つけてもらえるサイトへ。診断から問い合わせの計測まで運用する月額24万円の「マーケ改善パック（AI検索対策）」を提供開始",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "IT土方とは？職種ではなく「状態」を指す言葉の意味と、抜け出すための順番【年収・末路も解説】",
+          "source": "Tenshoku Stories",
+          "trust_score": 7.5
         },
         {
-          "title": "バラバラなNotionを「知識が増える仕組み」に整える、月額24万円の「業務改善パック」を提供開始 ── 棚卸しから構築、運用の伴走まで",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "AWS、新設の非GPU基盤の大半にフラットネットワーク「RNG」―大規模AI学習は研究課題",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "「転職エージェントのおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはdodaエージェントサービス（言及率100%）【2026年11月調査】",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "【AWS re:Invent 2026】初めてのre:Inventをふりかえってみました－「マシンスピード」への対応が共通のキーワード",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI時代、子供たちは何をどう学ぶべきなのか？",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "2026年12月版【ディズニープラス】おすすめ韓国ドラマ新作・配信予定",
+          "source": "Yomuno",
+          "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_skill 方法_20261207",
-      "theme": "skill 方法",
+      "name": "episode_skill 活用_20261207",
+      "theme": "skill 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -90,21 +80,11 @@
           "title": "「知る」から「使いこなす」へ。AI勉強会とAI合宿を通じて、チームのAIとの向き合い方が変わった1年",
           "source": "Freee Developer Portal",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_Claude Code 方法_20261207",
-      "theme": "Claude Code 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "米NSAが耐量子暗号への移行加速を要請―OpenAIとアンソロピックは2027年上期に前倒し",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "KAILAS 9aチャレンジ決勝大会（KAILAS 9a Challenge Finals）、広州で世界トップレベルのクライミング競技を展開",
+          "source": "Prニュースワイヤー",
+          "trust_score": 7.5
         }
       ]
     }
