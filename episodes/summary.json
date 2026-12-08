@@ -1,90 +1,100 @@
 {
-  "generated_at": "2026-12-07T06:16:08.760650",
-  "total_episodes": 3,
+  "generated_at": "2026-12-08T09:51:31.197138",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 活用_20261207",
-      "theme": "MCP 活用",
+      "name": "episode_MCP 方法_20261208",
+      "theme": "MCP 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "サービス基盤エンジニアリングを支える AI",
-          "source": "Freee Developer Portal",
+          "title": "Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "グーグル、医療AI「MedGemma 2」を公開―スマホでオフライン動作、量子化版の精度は未公表",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "これだけ知っていればOK！AIのプロが選んだ2026年のAI関連ニュースまとめ",
+          "source": "@dime アットダイム",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Aurora MobileのGPTBots.ai、「すべての従業員のためのエンタープライズAIワークスペース」GWorkを提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【AWS re:Invent 2026】developer preview として公開されている AWS Credential Daemon を Amazon Linux 2023 で試してみる",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "国内を襲う“サイバー絨毯爆撃”はまだ序盤戦 次に流行する「Low and Slow」攻撃とは？",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ContractSとＮＸワンビシアーカイブズ、協業範囲を拡大 契約管理から法務AI活用支援まで、企業の法務DXを一体で支援",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AVEVA、スウェーデン・マルメで「Next Generation Marine Design to Build Launch」を開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_エージェント おすすめ 理由_20261207",
-      "theme": "エージェント おすすめ 理由",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261208",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【re:Invent 2026】AWSが示した自律型セキュリティの考え方と現場での当てはめ方（SEC001）",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "Ai2が3D視覚モデル「Molmo 3」を公開―独自の深度評価でGemini 4 Argonを上回る",
+          "title": "3年連続！東芝ルームエアコンが「2026年度省エネ大賞」を受賞",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "IT土方とは？職種ではなく「状態」を指す言葉の意味と、抜け出すための順番【年収・末路も解説】",
-          "source": "Tenshoku Stories",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AWS、新設の非GPU基盤の大半にフラットネットワーク「RNG」―大規模AI学習は研究課題",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【AWS re:Invent 2026】初めてのre:Inventをふりかえってみました－「マシンスピード」への対応が共通のキーワード",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AI時代、子供たちは何をどう学ぶべきなのか？",
-          "source": "産経ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2026年12月版【ディズニープラス】おすすめ韓国ドラマ新作・配信予定",
-          "source": "Yomuno",
           "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_skill 活用_20261207",
-      "theme": "skill 活用",
+      "name": "episode_skill おすすめ 理由_20261208",
+      "theme": "skill おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "「知る」から「使いこなす」へ。AI勉強会とAI合宿を通じて、チームのAIとの向き合い方が変わった1年",
-          "source": "Freee Developer Portal",
+          "title": "ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件",
+          "source": "Gmo Developers",
           "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ 理由_20261208",
+      "theme": "MCP おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "エンジニアでなくても、AIと日本語で会話しながら自社の業務システムを構築できる「Biz-inAI」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "KAILAS 9aチャレンジ決勝大会（KAILAS 9a Challenge Finals）、広州で世界トップレベルのクライミング競技を展開",
-          "source": "Prニュースワイヤー",
-          "trust_score": 7.5
+          "title": "“CVE未登録”の脆弱性が3分の2超 フロンティアAIの脅威にPalo Altoが警鐘",
+          "source": "Itmedia",
+          "trust_score": 7.0
         }
       ]
     }
