@@ -1,236 +1,56 @@
 {
-  "generated_at": "2026-12-08T07:02:11.360871",
-  "total_episodes": 6,
+  "generated_at": "2026-12-08T09:51:31.197138",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_哲学 方法_20261208",
-      "theme": "哲学 方法",
+      "name": "episode_MCP 方法_20261208",
+      "theme": "MCP 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
-        {
-          "title": "ZipRecruiter、レイモンド・ジェームズ会議でAIが成長を牽引と説明",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "12月の新月は来年の目標を定める絶好期！ 2027年の始動を変えるアクションとは？",
-          "source": "Vogue",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【佐藤優】残クレ1年半で新車に乗り変え続ける男性が陥った「ヘドニック・トレッドミル」",
-          "source": "Business Insider",
-          "trust_score": 7.5
-        },
-        {
-          "title": "1日10時間超の受験勉強から“社会人No.1打者”へ 国立大出身の異色のドラ1・藤澤涼介、独自の「考える力」【GET SPORTS】",
-          "source": "テレ朝new",
-          "trust_score": 6.5
-        },
-        {
-          "title": "不同意性交疑いの県警巡査 検察が起訴し実名公表「悪質で社会的関心高い」 県警はきょう付で巡査を懲戒免職 富山県",
-          "source": "日テレnews Nnn",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「原爆投下は人類が体験した最も残酷な行為」 ニューヨークで被爆者が訴え 核兵器禁止条約初の再検討会議が閉幕 「核抑止は誤り」 政治宣言を採択(RCC中国放送)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "2026年12月版【U-NEXT】おすすめ韓国ドラマ新作・配信予定（随時更新中）",
-          "source": "Yomuno",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 ランキング_20261208",
-      "theme": "思想 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【2026年12月8日の運勢】12星座占いランキング(総合運・恋愛運・金運・仕事運・健康運)",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "当日限りのプレミアム企画！クリスマスイルミネーションと澄んだ冬の夜空に映えるミュージック花火鑑賞さんぽ♪幻想的な場所で出会える♡ライトアップ散歩コン！『出会った日が記念日♡』",
-          "source": "Machicon",
-          "trust_score": 6.5
-        },
-        {
-          "title": "【迷言】「接客業だよ!?」風呂キャンセル3カ月のトンデモ派遣！客も逃げ出す異臭を注意したらまさかの返答が…「私、体臭薄いんで」",
-          "source": "Walker Plus",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「どうしてあの子ばかり」。強気な新人と上司の態度にもやもやするバリキャリ女子。日常にある葛藤と、それでも1人ひとり違うドラマを描く物語",
-          "source": "Walker Plus",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIでラブドール・セックスドールはどのように変わってきているのか？",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ダイソンのドライヤーが半額以下に？Amazonブラックフライデー最終日の狙い目家電10選",
-          "source": "Lettuce Club",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ヤン・ミー×シュー・カイの胸キュンが止まらない！中国ドラマ『マリアージュ・ブラン～嘘つき弁護士の愛の法則～』Netflix配信開始！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_マーケティング戦略 ランキング_20261208",
-      "theme": "マーケティング戦略 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「広告運用代行会社のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアナグラム（言及率57.6%）【2026年11月調査】",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「広告運用代行会社のおすすめは？」とChatGPT・Geminiに144回質問、最も多く挙がったのはアナグラム（言及率57.6%）【2026年11月調査】",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【12月24日(木)19:00～渋谷】クリスマス・イブはビジネスの新たな出会いを！マーケター・起業家が集い、2027年の協業につながる交流会を開催！！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【1月26日(火)17:00～無料ウェビナー】なぜ大企業に選ばれないのか？AI時代のエンタープライズ営業を変える「紹介×ナラティブ」実践戦略を公開！！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "1/20(水) にウェビナー「中長期で成果を出し続けるためのAIO・LLMO戦略 ― 小手先テクニックに惑わされない、ゴールから逆算する基盤づくり」を開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "1/20(水) にウェビナー「中長期で成果を出し続けるためのAIO・LLMO戦略 ― 小手先テクニックに惑わされない、ゴールから逆算する基盤づくり」を開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ソフトクリエイトホールディングス、27年3月期増収増益予想に上振れ余地、EC・IT両事業が順調に拡大",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント 方法_20261208",
-      "theme": "エージェント 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "スーパーマイクロ、レイモンド・ジェームズ会議でAI需要は初期段階と主張",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "EXLがTD Cowenサミットで発表：AI推進が成長と利益率のバランスを牽引",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "コムキャスト、2027年に向けた大規模な事業再編計画を発表",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "共有フォルダを、AI検索。「CodeSense」がPDF・Wordの添付に対応予定",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【AWS re:Invent 2026】Amazon Ergo 1.0 にイタズラを仕掛けてみた（Amazon Bedrock 編）",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "食品卸の受発注入力をAIで自動化―三菱商事、漁師、マッキンゼーを経たAsakana 創業者 Yudai Matsuoka氏がTranspose Founders' Day 2026 にライブ登壇決定",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
         {
           "title": "Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】",
           "source": "Serverworks Corporation",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント ランキング_20261208",
-      "theme": "エージェント ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "【年収951万円】クラウドエンジニア案件2026年12月最新｜フリーランス調査【フリーランスボード調べ】",
+          "title": "これだけ知っていればOK！AIのプロが選んだ2026年のAI関連ニュースまとめ",
+          "source": "@dime アットダイム",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Aurora MobileのGPTBots.ai、「すべての従業員のためのエンタープライズAIワークスペース」GWorkを提供開始",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "新時代の営業を提案するEmooove、人事責任者向けオンラインフォーラム『INNOVATION LEADERS FORUM For HR 2027 winter』を1月27日（水）に開催",
-          "source": "Pr Times",
-          "trust_score": 8.5
+          "title": "【AWS re:Invent 2026】developer preview として公開されている AWS Credential Daemon を Amazon Linux 2023 で試してみる",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
         },
         {
-          "title": "新時代の営業を提案するEmooove、人事責任者向けオンラインフォーラム『INNOVATION LEADERS FORUM For HR 2027 winter』を1月27日（水）に開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "国内を襲う“サイバー絨毯爆撃”はまだ序盤戦 次に流行する「Low and Slow」攻撃とは？",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
         },
         {
-          "title": "「シロ」が社長交代 今井浩恵会長が約5年半ぶりに社長復帰",
-          "source": "Wwd Japan",
-          "trust_score": 9.7
-        },
-        {
-          "title": "【技術動向レポート】資源の安定調達に向けたレアアース再資源化の特許動向 -MyTokkyo. Ai",
+          "title": "ContractSとＮＸワンビシアーカイブズ、協業範囲を拡大 契約管理から法務AI活用支援まで、企業の法務DXを一体で支援",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "「NPBの方が絶対もうかる。ただ…」ロッキーズ西田陸浮、横浜・織田翔希に言及 試算も披露",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "AIコーディングエージェントを、チームで指揮する――元OpenAI、Linzumi 創業者・CEO Sean Grove 氏が Transpose Founders' Day 2026 に登壇決定",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "AVEVA、スウェーデン・マルメで「Next Generation Marine Design to Build Launch」を開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 2026_20261208",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 2026",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261208",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -240,6 +60,41 @@
           "title": "3年連続！東芝ルームエアコンが「2026年度省エネ大賞」を受賞",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ 理由_20261208",
+      "theme": "skill おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ 理由_20261208",
+      "theme": "MCP おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "エンジニアでなくても、AIと日本語で会話しながら自社の業務システムを構築できる「Biz-inAI」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "“CVE未登録”の脆弱性が3分の2超 フロンティアAIの脅威にPalo Altoが警鐘",
+          "source": "Itmedia",
+          "trust_score": 7.0
         }
       ]
     }
