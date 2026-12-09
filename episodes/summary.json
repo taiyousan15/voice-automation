@@ -1,100 +1,90 @@
 {
-  "generated_at": "2026-12-08T09:51:31.197138",
-  "total_episodes": 4,
+  "generated_at": "2026-12-09T09:41:17.865557",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 方法_20261208",
-      "theme": "MCP 方法",
+      "name": "episode_MCP 活用_20261209",
+      "theme": "MCP 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】",
-          "source": "Serverworks Corporation",
+          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
         },
         {
-          "title": "これだけ知っていればOK！AIのプロが選んだ2026年のAI関連ニュースまとめ",
-          "source": "@dime アットダイム",
+          "title": "OpenAIら4社がAIエージェントの相互運用で協力 / 世界の広告費、AI関連投資が牽引",
+          "source": "Logmi",
           "trust_score": 7.5
         },
         {
-          "title": "Aurora MobileのGPTBots.ai、「すべての従業員のためのエンタープライズAIワークスペース」GWorkを提供開始",
+          "title": "無料OSSオフィススイートibisOffice 0.8.10をリリース ～ChatGPTからも文書を操作できるようにMCPを拡充、DocuWorks・一太郎の文書や法令の新旧対照表にも対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "OpenAI、Microsoft、NVIDIA、Notionが共同声明 - AIエージェント間の知識共有を標準化へ",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "2027年はAIエージェントが企業ITの中心的なワークロードに。デル・テクノロジーズが6つの技術予測を発表",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "【AWS re:Invent 2026】developer preview として公開されている AWS Credential Daemon を Amazon Linux 2023 で試してみる",
-          "source": "Serverworks Corporation",
+          "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
+          "source": "Gigazine",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ_20261209",
+      "theme": "MCP おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
+          "source": "Itmedia",
           "trust_score": 7.5
         },
         {
-          "title": "国内を襲う“サイバー絨毯爆撃”はまだ序盤戦 次に流行する「Low and Slow」攻撃とは？",
+          "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング 方法_20261209",
+      "theme": "バイブコーディング 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「プログラミングを学ぶ」はもう古い？ 検索行動から見えた“時代の変化”",
           "source": "Atmarkit Itmedia",
           "trust_score": 7.5
         },
         {
-          "title": "ContractSとＮＸワンビシアーカイブズ、協業範囲を拡大 契約管理から法務AI活用支援まで、企業の法務DXを一体で支援",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AVEVA、スウェーデン・マルメで「Next Generation Marine Design to Build Launch」を開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261208",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "3年連続！東芝ルームエアコンが「2026年度省エネ大賞」を受賞",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill おすすめ 理由_20261208",
-      "theme": "skill おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件",
+          "title": "近畿圏の若手テック人材が集結！42の挑戦が交わった、AKATSUKI 関西 中間発表会 2026 午後の部レポート",
           "source": "Gmo Developers",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP おすすめ 理由_20261208",
-      "theme": "MCP おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "エンジニアでなくても、AIと日本語で会話しながら自社の業務システムを構築できる「Biz-inAI」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "“CVE未登録”の脆弱性が3分の2超 フロンティアAIの脅威にPalo Altoが警鐘",
-          "source": "Itmedia",
-          "trust_score": 7.0
         }
       ]
     }
