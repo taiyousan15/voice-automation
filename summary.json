@@ -1,56 +1,11 @@
 {
-  "generated_at": "2026-12-08T09:51:31.197138",
-  "total_episodes": 4,
+  "generated_at": "2026-12-09T05:24:40.847869",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 方法_20261208",
-      "theme": "MCP 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "Claude Code更新 自動圧縮400K・REVIEW.md【11/27〜12/3】",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "これだけ知っていればOK！AIのプロが選んだ2026年のAI関連ニュースまとめ",
-          "source": "@dime アットダイム",
-          "trust_score": 7.5
-        },
-        {
-          "title": "Aurora MobileのGPTBots.ai、「すべての従業員のためのエンタープライズAIワークスペース」GWorkを提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【AWS re:Invent 2026】developer preview として公開されている AWS Credential Daemon を Amazon Linux 2023 で試してみる",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "国内を襲う“サイバー絨毯爆撃”はまだ序盤戦 次に流行する「Low and Slow」攻撃とは？",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ContractSとＮＸワンビシアーカイブズ、協業範囲を拡大 契約管理から法務AI活用支援まで、企業の法務DXを一体で支援",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AVEVA、スウェーデン・マルメで「Next Generation Marine Design to Build Launch」を開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261208",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261209",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -64,37 +19,17 @@
       ]
     },
     {
-      "name": "episode_skill おすすめ 理由_20261208",
-      "theme": "skill おすすめ 理由",
+      "name": "episode_スピリチュアル 活用_20261209",
+      "theme": "スピリチュアル 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "ソフトウェアファクトリーを目指したら、シンプルな開発フローにたどり着いた件",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP おすすめ 理由_20261208",
-      "theme": "MCP おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "エンジニアでなくても、AIと日本語で会話しながら自社の業務システムを構築できる「Biz-inAI」を提供開始",
+          "title": "【1月8日(金)19:00～渋谷】希少ブランド牛「五島牛」と本格江戸前寿司が集結！炙り握り・焼肉・クラフトビールを楽しむ「Nameless Tour経営者新年会」を開催！！",
           "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "“CVE未登録”の脆弱性が3分の2超 フロンティアAIの脅威にPalo Altoが警鐘",
-          "source": "Itmedia",
-          "trust_score": 7.0
+          "trust_score": 8.5
         }
       ]
     }
