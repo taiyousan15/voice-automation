@@ -1,10 +1,110 @@
 {
-  "generated_at": "2026-12-09T09:41:17.865557",
-  "total_episodes": 3,
+  "generated_at": "2026-12-10T13:00:52.648361",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 活用_20261209",
+      "name": "episode_エージェント おすすめ_20261210",
+      "theme": "エージェント おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "LegalscapeとLegoraが提携、日本法のリサーチ機能を海外の法律専門家に提供へ",
+          "source": "Mynavi News",
+          "trust_score": 8.0
+        },
+        {
+          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
+          "source": "Atpress",
+          "trust_score": 8.5
+        },
+        {
+          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "LLMO・AI検索対策会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを使ったことがある人は58.8%に",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
+          "source": "Zuu Online",
+          "trust_score": 7.5
+        },
+        {
+          "title": "水星探査機「みお」 欧州機と分離",
+          "source": "Yahoo Japan",
+          "trust_score": 8.7
+        },
+        {
+          "title": "「Copilotを入れたのに使われない」を脱却。業務の棚卸しからAIエージェントを作る「Copilot FDE」と月額の相談室「Copilot・Power Platformよろず相談室」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 比較_20261210",
+      "theme": "skill 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock で PoC した設計と実測",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261210",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "音声プラットフォームを運営するVoicy、Zoho CRMを軸とした業務システムの見直しで、年間システム費を75％削減",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "営業の“次の一手”をAIが提案 自社専用AIソリューション「AI エージェント for SFA」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【AWS re:Invent 2026】AI エージェントは速読を必要とするのか？",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「JUnitを抜いた」 2026年最も使われているテスト自動化フレームワークは？ JetBrains調査",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "生成AI上のブランド評価を可視化し、改善策まで提示する「awoo GEO Suite」、ASPIC AI・クラウドアワード2026「AI先進ビジネスモデル賞」を受賞",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 活用_20261210",
       "theme": "MCP 活用",
       "status": "failed",
       "audio_url": null,
@@ -12,78 +112,53 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
+          "title": "AI対応のビジュアルエディターを作る",
+          "source": "Gmo Developers",
+          "trust_score": 7.0
         },
         {
-          "title": "OpenAIら4社がAIエージェントの相互運用で協力 / 世界の広告費、AI関連投資が牽引",
-          "source": "Logmi",
-          "trust_score": 7.5
+          "title": "ACI Worldwide、AI購買向けエージェンティックコマーススイートを発表",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
         },
         {
-          "title": "無料OSSオフィススイートibisOffice 0.8.10をリリース ～ChatGPTからも文書を操作できるようにMCPを拡充、DocuWorks・一太郎の文書や法令の新旧対照表にも対応",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "OpenAI、Microsoft、NVIDIA、Notionが共同声明 - AIエージェント間の知識共有を標準化へ",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "2027年はAIエージェントが企業ITの中心的なワークロードに。デル・テクノロジーズが6つの技術予測を発表",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "ワンバンク、日本初*のAIエージェント専用プリペイドカード「AIカード」を提供開始",
+          "title": "Nothing、フラッグシップイヤホンの「Ear (note)」と「Essential」の新AI機能を発表",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "異なるAIエージェントで同じ文脈やワークフローを流用できるシステム作りをOpenAI・NVIDIA・Microsoft・Notionが宣言",
-          "source": "Gigazine",
-          "trust_score": 7.0
+          "title": "Eclipse Foundation、AIエージェントの信頼性判断を支援する「AI Registry」ベータ版を公開",
+          "source": "Mynavi News",
+          "trust_score": 8.0
+        },
+        {
+          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "source": "株式会社 共同通信",
+          "trust_score": 7.5
+        },
+        {
+          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_MCP おすすめ_20261209",
-      "theme": "MCP おすすめ",
+      "name": "episode_skill 活用_20261210",
+      "theme": "skill 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "OpenAI、Notionらツール間のコンテキスト共有に向けグループ発足 「サイロ間の連携に過ぎない」とObsidianが反論",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIにクレカ番号、渡せますか？ “日本初”、AIの買い物専用カード、家計簿アプリのスマートバンクが開発",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング 方法_20261209",
-      "theme": "バイブコーディング 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「プログラミングを学ぶ」はもう古い？ 検索行動から見えた“時代の変化”",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "近畿圏の若手テック人材が集結！42の挑戦が交わった、AKATSUKI 関西 中間発表会 2026 午後の部レポート",
-          "source": "Gmo Developers",
+          "title": "低賃金探偵エージェント「sherlock」の誕生秘話",
+          "source": "Yayoi Company Incorporated",
           "trust_score": 7.5
         }
       ]
