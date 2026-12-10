@@ -1,223 +1,8 @@
 {
-  "generated_at": "2026-12-10T09:18:00.924150",
-  "total_episodes": 7,
+  "generated_at": "2026-12-10T13:00:52.648361",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
-    {
-      "name": "episode_哲学 おすすめ 理由_20261210",
-      "theme": "哲学 おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AIエージェントのキルスイッチ、本当に効く？ 1時間で止められる企業は21％",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "シゴデキな人との組み方を「サンクチュアリ-聖域-」シリーズ脚本家が語る (編集Yの「話が長くてすみません」)",
-          "source": "日経クロステック（xtech）",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「『知好楽』が武蔵の価値観。本当の知性や学問はすぐに役立つものばかりではない！」男子御三家・武蔵校長と教員が思う真の「探究学習」とは？【鼎談後編】 - 探究学習の虚実――名門校の教育理念は「探究」でわかる",
-          "source": "ダイヤモンド・オンライン",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「名探偵コナン」×「秘密のケンミンSHOW 極」コラボ特番決定！ 原作者・青山剛昌オススメの鳥取グルメやコナンチーム制作のスペシャルOPムービーも！",
-          "source": "アニメ！アニメ！",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【ネタバレ】「相棒」亀山薫、ついに次週ラスト 美和子が危機…不吉な予感に悲鳴「心臓に悪い」",
-          "source": "Cinema Today: Movie Information Updated Daily!",
-          "trust_score": 7.5
-        },
-        {
-          "title": "｢腰抜け｣と罵られても…｢汚れ役･悪役･憎まれ役｣を引き受け徳川260年の礎を築いた\"無私の武将\"の名【損な役回り3選】",
-          "source": "President Online",
-          "trust_score": 7.0
-        },
-        {
-          "title": "Timberland x FRGMT、約1年越しの発売 ── 藤原ヒロシがスリーアイに込めた“ミリ単位の美学” | Interviews",
-          "source": "Hypebeast. Jp",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill おすすめ 理由_20261210",
-      "theme": "skill おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "Claude Managed Agents for Amazon Bedrock で PoC した設計と実測",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "低賃金探偵エージェント「sherlock」の誕生秘話",
-          "source": "Yayoi Company Incorporated",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_占い 方法_20261210",
-      "theme": "占い 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「男か女かわからんやつに選挙区は渡せない」尾辻かな子前衆議院議員が明かす政界の壁と“比例31議席削減”で消える「真面目な議員」",
-          "source": "女性自身",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「今度まとめてPayPayするね」コストコのついで買いを頼んで支払いをスルーする40代義姉。もう無理…と断ったときの「まさかの反論」【専門家解説】(FORZA STYLE)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "北海道産エゾシカの肉・骨・角を活用。「カムイの恵み」が新商品3種を2027年1月より発売、全7商品へ拡充",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "北海道産エゾシカの肉・骨・角を活用。「カムイの恵み」が新商品3種を2027年1月より発売、全7商品へ拡充",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「地球全体を循環する水」、じつは、常に総量は一定…それでも起こる「理不尽な局地的不均衡」。今も続く、「数十万人の命が失われている危機」",
-          "source": "現代ビジネス | 講談社",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「食べログ投稿したら全員出禁」都内の焼き鳥店に貼り紙…飲食業界で広がるグルメサイト不信の必然と残された選択肢(東洋経済オンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "自民党「第3子以降1000万円」案に反発した人が気づいた…日本の少子化が止まらない“本当の理由”(東洋経済オンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 最新_20261210",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 最新",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "営業の“次の一手”をAIが提案 自社専用AIソリューション「AI エージェント for SFA」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP おすすめ 理由_20261210",
-      "theme": "MCP おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
-          "source": "株式会社 共同通信",
-          "trust_score": 7.5
-        },
-        {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "生成AIを導入しても成果が見えないのはなぜか? カギを握る「攻めのデータ基盤」",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "競馬AI全盛時代の攻略論 奥野憲一氏の著書『間違いだらけのAI競馬 儲かるAIを育てる大切なルール』が12月10日発売",
-          "source": "Netkeiba",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ワークフローシステム「承認TIME」、AIチャットツールとの対話から申請・承認・文書検索を行えるAI連携オプション（MCP対応）を本日より提供開始！",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "Salesforce、AIforceを拡張し、新世代のAIアプリケーションを支援",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIエージェント、内に置くか、外に置くか",
-          "source": "Base Developer Blog",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_Claude Code おすすめ_20261210",
-      "theme": "Claude Code おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "OrcaRouter、無料・オープンソースのデスクトップ版AIゲートウェイ「OrcaRouter Lite」を公開",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「Windows Update」2026年12月版の修正対象はゼロデイ脆弱性4件を含む過去最多の1541件、OpenAIのDaybreakモデルを使用して見つかった脆弱性も",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "OrcaRouter、無料・オープンソースのデスクトップ版AIゲートウェイ「OrcaRouter Lite」を公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「学んで終わらせない」MBA×AI実践プログラム。無限道場×やまがBASE×Growth Resourceが全5回の無料オンライン講座と熊本・廃校校舎での2泊3日越境合宿を開講",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "OrcaRouter、オープンソースのAIコーディングエージェント「OpenCode」のネイティブBYOKプロバイダーに",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "自社製品にローコード機能を組み込めるCodeer. LowCode. Blazorを遠藤照明「Smart LEDZ Fit Plus」のフロアマップ機能に採用",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
     {
       "name": "episode_エージェント おすすめ_20261210",
       "theme": "エージェント おすすめ",
@@ -227,38 +12,153 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "[ITmedia Mobile] ソフトバンクの5G SAが人口カバー率約90％に到達 iPhoneで認知拡大、Y!mobileとLINEMOへの提供も視野に",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "OpenAIが示すAI時代のサイバー防御、「Daybreak」で脆弱性の発見から修正まで自動化へ",
+          "title": "LegalscapeとLegoraが提携、日本法のリサーチ機能を海外の法律専門家に提供へ",
           "source": "Mynavi News",
           "trust_score": 8.0
         },
         {
-          "title": "半導体の設計から製造までAIとデジタルツインで最適化、Rapidusが「DREAM」を発表",
-          "source": "Mynavi News",
+          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
+          "source": "Atpress",
           "trust_score": 8.5
         },
         {
-          "title": "AWS、Microsoft、Googleが競う「AIエージェント防衛」最前線、2027年のセキュリティ戦略",
-          "source": "Itmedia",
+          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
         },
         {
-          "title": "2027年のAIは「運用コスト」が焦点に 経営層の問いはこう変わる",
-          "source": "Itmedia",
+          "title": "LLMO・AI検索対策会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを使ったことがある人は58.8%に",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
+          "source": "Zuu Online",
           "trust_score": 7.5
         },
         {
-          "title": "[ITmedia PC USER] HPが法人向けPCの新モデルを発表 最軽量1kg切りの14型「HP EliteBook X G3」シリーズと、13型タブレット「HP ElitePad G2i」",
-          "source": "Itmedia",
+          "title": "水星探査機「みお」 欧州機と分離",
+          "source": "Yahoo Japan",
+          "trust_score": 8.7
+        },
+        {
+          "title": "「Copilotを入れたのに使われない」を脱却。業務の棚卸しからAIエージェントを作る「Copilot FDE」と月額の相談室「Copilot・Power Platformよろず相談室」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 比較_20261210",
+      "theme": "skill 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Claude Managed Agents for Amazon Bedrock で PoC した設計と実測",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261210",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "音声プラットフォームを運営するVoicy、Zoho CRMを軸とした業務システムの見直しで、年間システム費を75％削減",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "営業の“次の一手”をAIが提案 自社専用AIソリューション「AI エージェント for SFA」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【AWS re:Invent 2026】AI エージェントは速読を必要とするのか？",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "エージェンティックな世界の推進：HuaweiがGITEX GLOBAL 2026で最新イノベーションを披露",
-          "source": "Prニュースワイヤー",
+          "title": "「JUnitを抜いた」 2026年最も使われているテスト自動化フレームワークは？ JetBrains調査",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "生成AI上のブランド評価を可視化し、改善策まで提示する「awoo GEO Suite」、ASPIC AI・クラウドアワード2026「AI先進ビジネスモデル賞」を受賞",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 活用_20261210",
+      "theme": "MCP 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AI対応のビジュアルエディターを作る",
+          "source": "Gmo Developers",
+          "trust_score": 7.0
+        },
+        {
+          "title": "ACI Worldwide、AI購買向けエージェンティックコマーススイートを発表",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "Nothing、フラッグシップイヤホンの「Ear (note)」と「Essential」の新AI機能を発表",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Eclipse Foundation、AIエージェントの信頼性判断を支援する「AI Registry」ベータ版を公開",
+          "source": "Mynavi News",
+          "trust_score": 8.0
+        },
+        {
+          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "source": "株式会社 共同通信",
+          "trust_score": 7.5
+        },
+        {
+          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 活用_20261210",
+      "theme": "skill 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "低賃金探偵エージェント「sherlock」の誕生秘話",
+          "source": "Yayoi Company Incorporated",
           "trust_score": 7.5
         }
       ]
