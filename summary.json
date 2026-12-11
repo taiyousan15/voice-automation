@@ -1,10 +1,115 @@
 {
-  "generated_at": "2026-12-10T13:00:52.648361",
-  "total_episodes": 5,
+  "generated_at": "2026-12-11T10:50:54.682608",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261210",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 有料_20261211",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 有料",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "インフォマート、BtoBプラットフォームの利用企業数増加でストック収益拡大、26年12月期は大幅増収増益予想",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ 理由_20261211",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "マルチエージェントハーネスを試してみた",
+          "source": "Gmo Developers",
+          "trust_score": 7.0
+        },
+        {
+          "title": "KOMOJU、「2026年 オンライン購買者実態調査レポート」公開 希望の決済方法がないと62％がECサイトから離脱(日本ネット経済新聞)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "AIに負けない人間になるためにおすすめの本5選(日経BOOKプラス)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "デジタル政府の次段階 「意思決定インテリジェンス」を目指す理由",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "休暇中の社員名義で「Slack」に投稿 AIエージェントの“暴走”3事例",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "モンゴDB、バークレイズ技術カンファレンスでAtlasの堅調な成長を報告",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        }
+      ]
+    },
+    {
+      "name": "episode_マーケティング戦略 活用_20261211",
+      "theme": "マーケティング戦略 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "[ITmedia ビジネスオンライン] 「データを持たない選択」は広がるのか？ 企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【専門家に聞く】個人情報の危機 「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "現場を知らないのに、なぜ？企業が「新卒社員」を人事部に配属する「意外な理由」",
+          "source": "現代ビジネス | 講談社",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「マーケター」→「社長」へ ミツカン・ヘイリオンのトップが語る“経営に生きた経験”(ITmedia ビジネスオンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "ZoomInfo、バークレイズ・テック会議でGTM Oneを発表",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "アリスタ・ネットワークス、バークレイズ会議で2027年も強い成長を見込む",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "ザ・リアルリアル、KeyBancカンファレンスで成長と利益率改善を説明",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ_20261211",
       "theme": "エージェント おすすめ",
       "status": "failed",
       "audio_url": null,
@@ -12,154 +117,29 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "LegalscapeとLegoraが提携、日本法のリサーチ機能を海外の法律専門家に提供へ",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
-          "source": "Atpress",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "LLMO・AI検索対策会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを使ったことがある人は58.8%に",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
-          "source": "Zuu Online",
-          "trust_score": 7.5
-        },
-        {
-          "title": "水星探査機「みお」 欧州機と分離",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
-        },
-        {
-          "title": "「Copilotを入れたのに使われない」を脱却。業務の棚卸しからAIエージェントを作る「Copilot FDE」と月額の相談室「Copilot・Power Platformよろず相談室」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 比較_20261210",
-      "theme": "skill 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "Claude Managed Agents for Amazon Bedrock で PoC した設計と実測",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 比較_20261210",
-      "theme": "MCP 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "音声プラットフォームを運営するVoicy、Zoho CRMを軸とした業務システムの見直しで、年間システム費を75％削減",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "営業の“次の一手”をAIが提案 自社専用AIソリューション「AI エージェント for SFA」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【AWS re:Invent 2026】AI エージェントは速読を必要とするのか？",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「JUnitを抜いた」 2026年最も使われているテスト自動化フレームワークは？ JetBrains調査",
+          "title": "ARTEXはたった“30秒”で顧客データを奪う 警報も役に立たず、4時間後に何が起きた？",
           "source": "Atmarkit Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
-          "source": "Gmo Developers",
           "trust_score": 7.5
         },
         {
-          "title": "生成AI上のブランド評価を可視化し、改善策まで提示する「awoo GEO Suite」、ASPIC AI・クラウドアワード2026「AI先進ビジネスモデル賞」を受賞",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 活用_20261210",
-      "theme": "MCP 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI対応のビジュアルエディターを作る",
-          "source": "Gmo Developers",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ACI Worldwide、AI購買向けエージェンティックコマーススイートを発表",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "Nothing、フラッグシップイヤホンの「Ear (note)」と「Essential」の新AI機能を発表",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "Eclipse Foundation、AIエージェントの信頼性判断を支援する「AI Registry」ベータ版を公開",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
-          "source": "株式会社 共同通信",
-          "trust_score": 7.5
-        },
-        {
-          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "title": "ギックス、投資有価証券売却益3300万円を特別利益に計上へ",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 活用_20261210",
-      "theme": "skill 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "低賃金探偵エージェント「sherlock」の誕生秘話",
-          "source": "Yayoi Company Incorporated",
+          "title": "Adobe、AIエージェント連携を拡大 Meta「Muse」に対応、Claudeの画像編集も強化",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "鳥肌モノの没入感！映画館で観ないと後悔する年末年始の激推し映画6選",
+          "source": "Cinema Today: Movie Information Updated Daily!",
           "trust_score": 7.5
+        },
+        {
+          "title": "アマゾン、脱「MSオフィス」へAI業務アプリ投入 クラウド首位防衛と投資回収の布石 AWS「Quick」に文書・表計算・スライド機能、HPとのハイブリッドAIや業界特化で差別化図る",
+          "source": "Jbpress (ジェイビープレス) ｜ リアルな知性で世界に勝つ",
+          "trust_score": 8.5
         }
       ]
     }
