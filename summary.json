@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T10:50:54.682608",
-  "total_episodes": 4,
+  "generated_at": "2026-12-11T13:42:56.145983",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 有料_20261211",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 有料",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261211",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -19,127 +19,47 @@
       ]
     },
     {
-      "name": "episode_エージェント おすすめ 理由_20261211",
-      "theme": "エージェント おすすめ 理由",
+      "name": "episode_エージェント ランキング_20261211",
+      "theme": "エージェント ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
-        {
-          "title": "マルチエージェントハーネスを試してみた",
-          "source": "Gmo Developers",
-          "trust_score": 7.0
-        },
-        {
-          "title": "KOMOJU、「2026年 オンライン購買者実態調査レポート」公開 希望の決済方法がないと62％がECサイトから離脱(日本ネット経済新聞)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "AIに負けない人間になるためにおすすめの本5選(日経BOOKプラス)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "デジタル政府の次段階 「意思決定インテリジェンス」を目指す理由",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "休暇中の社員名義で「Slack」に投稿 AIエージェントの“暴走”3事例",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
         {
           "title": "モンゴDB、バークレイズ技術カンファレンスでAtlasの堅調な成長を報告",
           "source": "Investing- Fx",
           "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_マーケティング戦略 活用_20261211",
-      "theme": "マーケティング戦略 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "[ITmedia ビジネスオンライン] 「データを持たない選択」は広がるのか？ 企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
-          "source": "Itmedia",
+          "title": "株式会社Kiva、書籍『AX MODEL シリコンバレー式 最先端 上場企業のAI活用 実践書』を12月25日に刊行。発売前にAmazon売れ筋ランキング11カテゴリーで第1位を獲得",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "新時代の営業を提案するEmooove、展示会・セミナーに出展する企業の決裁者を開拓する営業代行サービス『イベントハント』をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "2026年にApp Storeで最も人気だったアプリは「ChatGPT」で2年連続トップ",
+          "source": "Gigazine",
           "trust_score": 7.0
         },
         {
-          "title": "【専門家に聞く】個人情報の危機 「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
-          "source": "Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "現場を知らないのに、なぜ？企業が「新卒社員」を人事部に配属する「意外な理由」",
-          "source": "現代ビジネス | 講談社",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「マーケター」→「社長」へ ミツカン・ヘイリオンのトップが語る“経営に生きた経験”(ITmedia ビジネスオンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "ZoomInfo、バークレイズ・テック会議でGTM Oneを発表",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "アリスタ・ネットワークス、バークレイズ会議で2027年も強い成長を見込む",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "ザ・リアルリアル、KeyBancカンファレンスで成長と利益率改善を説明",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント おすすめ_20261211",
-      "theme": "エージェント おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ARTEXはたった“30秒”で顧客データを奪う 警報も役に立たず、4時間後に何が起きた？",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ギックス、投資有価証券売却益3300万円を特別利益に計上へ",
+          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
           "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
+          "source": "Zuu Online",
           "trust_score": 7.5
-        },
-        {
-          "title": "Adobe、AIエージェント連携を拡大 Meta「Muse」に対応、Claudeの画像編集も強化",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "鳥肌モノの没入感！映画館で観ないと後悔する年末年始の激推し映画6選",
-          "source": "Cinema Today: Movie Information Updated Daily!",
-          "trust_score": 7.5
-        },
-        {
-          "title": "アマゾン、脱「MSオフィス」へAI業務アプリ投入 クラウド首位防衛と投資回収の布石 AWS「Quick」に文書・表計算・スライド機能、HPとのハイブリッドAIや業界特化で差別化図る",
-          "source": "Jbpress (ジェイビープレス) ｜ リアルな知性で世界に勝つ",
-          "trust_score": 8.5
         }
       ]
     }
