@@ -1,164 +1,64 @@
 {
-  "generated_at": "2026-12-10T13:00:52.648361",
-  "total_episodes": 5,
+  "generated_at": "2026-12-11T13:42:56.145983",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261210",
-      "theme": "エージェント おすすめ",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261211",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "LegalscapeとLegoraが提携、日本法のリサーチ機能を海外の法律専門家に提供へ",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
-          "source": "Atpress",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「AIエージェント博 2026 byAI博覧会」いよいよ開幕！",
+          "title": "インフォマート、BtoBプラットフォームの利用企業数増加でストック収益拡大、26年12月期は大幅増収増益予想",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
-        },
-        {
-          "title": "LLMO・AI検索対策会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを使ったことがある人は58.8%に",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
-          "source": "Zuu Online",
-          "trust_score": 7.5
-        },
-        {
-          "title": "水星探査機「みお」 欧州機と分離",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
-        },
-        {
-          "title": "「Copilotを入れたのに使われない」を脱却。業務の棚卸しからAIエージェントを作る「Copilot FDE」と月額の相談室「Copilot・Power Platformよろず相談室」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.5
         }
       ]
     },
     {
-      "name": "episode_skill 比較_20261210",
-      "theme": "skill 比較",
+      "name": "episode_エージェント ランキング_20261211",
+      "theme": "エージェント ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Claude Managed Agents for Amazon Bedrock で PoC した設計と実測",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 比較_20261210",
-      "theme": "MCP 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "音声プラットフォームを運営するVoicy、Zoho CRMを軸とした業務システムの見直しで、年間システム費を75％削減",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "営業の“次の一手”をAIが提案 自社専用AIソリューション「AI エージェント for SFA」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【AWS re:Invent 2026】AI エージェントは速読を必要とするのか？",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「JUnitを抜いた」 2026年最も使われているテスト自動化フレームワークは？ JetBrains調査",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【大解剖】Claude Codeは裏で何をしている？Opus/Sonnet 5.5でトークン効率が向上した理由",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "生成AI上のブランド評価を可視化し、改善策まで提示する「awoo GEO Suite」、ASPIC AI・クラウドアワード2026「AI先進ビジネスモデル賞」を受賞",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 活用_20261210",
-      "theme": "MCP 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI対応のビジュアルエディターを作る",
-          "source": "Gmo Developers",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ACI Worldwide、AI購買向けエージェンティックコマーススイートを発表",
+          "title": "モンゴDB、バークレイズ技術カンファレンスでAtlasの堅調な成長を報告",
           "source": "Investing- Fx",
           "trust_score": 6.5
         },
         {
-          "title": "Nothing、フラッグシップイヤホンの「Ear (note)」と「Essential」の新AI機能を発表",
+          "title": "株式会社Kiva、書籍『AX MODEL シリコンバレー式 最先端 上場企業のAI活用 実践書』を12月25日に刊行。発売前にAmazon売れ筋ランキング11カテゴリーで第1位を獲得",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "新時代の営業を提案するEmooove、展示会・セミナーに出展する企業の決裁者を開拓する営業代行サービス『イベントハント』をリリース",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Eclipse Foundation、AIエージェントの信頼性判断を支援する「AI Registry」ベータ版を公開",
-          "source": "Mynavi News",
-          "trust_score": 8.0
+          "title": "2026年にApp Storeで最も人気だったアプリは「ChatGPT」で2年連続トップ",
+          "source": "Gigazine",
+          "trust_score": 7.0
         },
         {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
-          "source": "株式会社 共同通信",
-          "trust_score": 7.5
-        },
-        {
-          "title": "CES 2027：dSPACE、AIによる開発とテストの加速を展示",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "FossIDは、FossID for VS Codeを使ってIDE内の開発者にエージェントSCAを提供します",
+          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 活用_20261210",
-      "theme": "skill 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+          "trust_score": 6.5
+        },
         {
-          "title": "低賃金探偵エージェント「sherlock」の誕生秘話",
-          "source": "Yayoi Company Incorporated",
+          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
+          "source": "Zuu Online",
           "trust_score": 7.5
         }
       ]
