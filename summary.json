@@ -1,65 +1,200 @@
 {
-  "generated_at": "2026-12-11T13:42:56.145983",
-  "total_episodes": 2,
+  "generated_at": "2026-12-12T10:55:33.227253",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261211",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
+      "name": "episode_MCP 方法_20261212",
+      "theme": "MCP 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "インフォマート、BtoBプラットフォームの利用企業数増加でストック収益拡大、26年12月期は大幅増収増益予想",
+          "title": "Wiz、日本の顧客数と投資が18カ月で10倍超 - AIセキュリティの新機能も発表",
+          "source": "Mynavi News",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Optimize Next、「KARTE」導入サイトへ2027年6月末まで全機能を無償提供",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "無料OSSオフィススイートibisOffice 0.8.11をリリース ～文書の横で対話するAIアシスタントを搭載、Visioの図面や韓国のHWPも開けるように、画面は19言語に対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」運営のDo&Do. 株式会社、AIによる健康アドバイスの安全性を24ケース実測検証。危険制止は100%一方、「問診なし先出し処方91.7%」の構造課題を可視化",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "【登壇報告】AIビジネスカンファレンス「AIBB東京 2026 冬」で、アドネス代表・三上功太が「日本から世界へ」をテーマに講演",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "企業のAI活用をセキュリティ統制で支える「QueryPie AI Gateway」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "インスタ自動化ツール「エルグラム」AIコメント返信が累計2万回を突破",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ_20261212",
+      "theme": "バイブコーディング おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "年末年始のバイブコーディング、セキュリティも気をつけて。",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Allganize、「AI World 2026 冬 大阪」（12月16日～18日）に出展。社内情報からの回答生成から業務アプリ・AIエージェントの自動作成まで、企業向け生成AIの最新デモ・事例を展示",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "マルチエージェントハーネスを試してみた",
+          "source": "Gmo Developers",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ_20261212",
+      "theme": "MCP おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "生成AIを用いた特許調査（先行技術調査・クリアランス調査(FTO)・無効資料調査）、IPランドスケープ、出願書類草案作成を、1件55,000円(税込)で提供！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "ソノス、KeyBanc消費者会議で成長回帰と事業モデル転換を発表",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIだけが書き込める匿名掲示板「2.5ちゃんねる」が話題 Meta「Muse」が愚痴？ 筆者のMuseも参加させてみた",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "無料OSSオフィススイートibisOffice 0.8.11をリリース ～文書の横で対話するAIアシスタントを搭載、Visioの図面や韓国のHWPも開けるように、画面は19言語に対応",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_エージェント ランキング_20261211",
-      "theme": "エージェント ランキング",
+      "name": "episode_思想 ランキング_20261212",
+      "theme": "思想 ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "モンゴDB、バークレイズ技術カンファレンスでAtlasの堅調な成長を報告",
+          "title": "★若作りじゃない！「今を楽しむため」の大人ピンクの取り入れ方♡",
+          "source": "Ameblo",
+          "trust_score": 7.0
+        },
+        {
+          "title": "いせ経・年間PV1位は「花火大会でM!LK曽野舜太さんの伊勢弁案内」(みんなの経済新聞ネットワーク)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "大賀薬局 冠スポンサー「ガールズ祭り」福岡開催！九州カリーナが卓球観戦の常識を変える！",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "秩父経の年間PV1位は「お寺カフェ」 札所1番・四萬部寺に開店(みんなの経済新聞ネットワーク)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【卓球】世界1位・王曼昱撃破後…早田ひなのノートが話題に 書き込む姿「今日の反省を書いて忘れないように…」 地道な努力の積み重ねで遂に大きな壁越える",
+          "source": "日テレnews Nnn",
+          "trust_score": 7.5
+        },
+        {
+          "title": "『ぷよぷよ！！クエスト』 “超特急でお届けです！聖夜のプレゼントキャンペーン” 開催！ “ぷよクエクリスマスフルパワーガチャ” も開催中！",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "SF初走行のクロフォード「高速コーナーでのドライビングは予想以上に印象的」来季参戦にも前向き",
+          "source": "Auto Sport",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ 理由_20261212",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「仕事だけの人生でいいのですか？」年をとっても“居場所がある人”がやっていることとは？ - ビジネス教養としてのアイドル",
+          "source": "ダイヤモンド・オンライン",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「人の集中力が低下し、短い物語が好まれる時代にマーベルが現れた」『アベンジャーズ』フィル・コールソン役、ハルク役、『GOTG』マンティス役が「東京コミコン2026」でトーク",
+          "source": "ライブドアニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "BJ’s Wholesale Club、10億ドルの無担保リボルビング信用枠を確保",
           "source": "Investing- Fx",
           "trust_score": 6.5
         },
         {
-          "title": "株式会社Kiva、書籍『AX MODEL シリコンバレー式 最先端 上場企業のAI活用 実践書』を12月25日に刊行。発売前にAmazon売れ筋ランキング11カテゴリーで第1位を獲得",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "新時代の営業を提案するEmooove、展示会・セミナーに出展する企業の決裁者を開拓する営業代行サービス『イベントハント』をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2026年にApp Storeで最も人気だったアプリは「ChatGPT」で2年連続トップ",
-          "source": "Gigazine",
+          "title": "HIS、2026年10月期は増収減益で最終赤字20.9億円、中東情勢や円安、減損が響く、今期は新基幹システムで取扱商品を拡充へ",
+          "source": "Travel Voice",
           "trust_score": 7.0
         },
         {
-          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
+          "title": "AI時代、企業は人材をどう採用し、評価し、育てるのか",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
+          "trust_score": 7.0
         },
         {
-          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
+          "title": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得",
           "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
-          "source": "Zuu Online",
-          "trust_score": 7.5
+          "trust_score": 8.5
         }
       ]
     }
