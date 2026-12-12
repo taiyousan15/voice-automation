@@ -1,11 +1,126 @@
 {
-  "generated_at": "2026-12-11T13:42:56.145983",
-  "total_episodes": 2,
+  "generated_at": "2026-12-12T13:42:35.653490",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261211",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
+      "name": "episode_エージェント 活用_20261212",
+      "theme": "エージェント 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "【本田望結さんをイメージキャラクターに起用】累計登録者100万人超えの就活サービス「ジョブコミット」アドトラック走行開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【国際協力に挑む学生の未来を英語で支援】ネイティブキャンプ、ラオスの文化を伝える学生イベント「LAOS NIGHT OUT」に英会話レッスンを提供",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "インターナショナル・ペーパー、7億ドルの再生可能エネルギー融資枠を追加",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "AIで生産性は向上するがストレスは2倍に 2027年の「AIと職場」その光と影 | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "source": "Forbes Japan Official Site",
+          "trust_score": 9.7
+        },
+        {
+          "title": "FTC Solar、信用契約を修正し214万ドルのタームローンを確保",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "AIに話しかけながら歩くの？…テック業界が推す「音声AI時代」に私たちが感じる違和感の正体",
+          "source": "Business Insider",
+          "trust_score": 7.0
+        },
+        {
+          "title": "内閣府の“神エクセル“は「0点」 デジタル庁公式ツールを試して分かった「使えないデータ」脱却のポイント(ITmedia ビジネスオンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ_20261212",
+      "theme": "skill おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "2Shellの価値は / She said, “Don’t make others suffer for your personal clout.”",
+          "source": "Nippon Telegraph And Telephone Developer Portal",
+          "trust_score": 9.7
+        },
+        {
+          "title": "舞台ヒプマイ『ヒプノシスマイク -Division Rap Battle-』 Rule the Stage《Division Jam Tour》vol.3 Blu-rayダイジェスト映像公開！ ジャケット写真と収録内容も公開！",
+          "source": "スマートニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "災害対応、設備復旧の腕競う 中電PGが技術大会 5県から132人参加 三重(伊勢新聞)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261212",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Optimize Next、「KARTE」導入サイトへ2027年6月末まで全機能を無償提供",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "統合経営管理「Finseer」、経営管理AIエージェント構想「Finseer AI: Insight to Outcome」を発表",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【ブラックフライデー分析】「PR配信は再生数が落ちる」は本当か？ TubeSakuがVTuberのライブ配信約36.7万件と業種別のPR動向を分析",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Axelidea株式会社から、AIによる特許情報探索の特許（特許第7162871号）について専用実施権の設定を受けました",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【株式会社アセンド】AI電話自動化「AgenFlow（エージェンフロー）」が12月アップデート。A/Bテスト・失注分析に加えLINEとSMS、受けられる内線だけを呼ぶ転送に対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "マルチエージェントハーネスを試してみた",
+          "source": "Gmo Developers",
+          "trust_score": 7.0
+        },
+        {
+          "title": "約3万2000台の端末に「3週間でパッチを当てろ」 CTCが情シスのお願い運用を捨てたワケ",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門_20261212",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -19,47 +134,47 @@
       ]
     },
     {
-      "name": "episode_エージェント ランキング_20261211",
-      "theme": "エージェント ランキング",
+      "name": "episode_エージェント 比較_20261212",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "モンゴDB、バークレイズ技術カンファレンスでAtlasの堅調な成長を報告",
+          "title": "外注先のうち料金を公式サイトに載せる会社の割合は、12の領域で3.2%～85.3% ゴムマリが調査",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ジェフリーズが選ぶ米国ソフトウェア株トップ5",
           "source": "Investing- Fx",
           "trust_score": 6.5
         },
         {
-          "title": "株式会社Kiva、書籍『AX MODEL シリコンバレー式 最先端 上場企業のAI活用 実践書』を12月25日に刊行。発売前にAmazon売れ筋ランキング11カテゴリーで第1位を獲得",
+          "title": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【日本初】「絶対に破られない壁」を作る発想こそ日本で個人情報流出が止まらない最大の原因。50件程の登録特許群で「侵入されても盗めない」 ”次世代データ保護トラスト基盤” を全産業へ展開可能な特許を取得",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "新時代の営業を提案するEmooove、展示会・セミナーに出展する企業の決裁者を開拓する営業代行サービス『イベントハント』をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2026年にApp Storeで最も人気だったアプリは「ChatGPT」で2年連続トップ",
-          "source": "Gigazine",
-          "trust_score": 7.0
-        },
-        {
-          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
-        },
-        {
-          "title": "Anfini、関西大学人間健康学部にて10月に続き2度目の特別講義",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "医療の効率化は人を減らすことではない、患者と向き合う時間を生む技術",
-          "source": "Zuu Online",
+          "title": "マツダ×OpenAIがクルマの部品設計を自動化 / 日立、送電網不要のAIデータセンターモデル策定",
+          "source": "Logmi",
           "trust_score": 7.5
+        },
+        {
+          "title": "【三里河中国経済観察】海外企業の生産拠点、中国回帰の動き",
+          "source": "Afpbb News",
+          "trust_score": 8.0
+        },
+        {
+          "title": "クラウドサイン、全国の自治体における累計送信件数が60万件を突破",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
