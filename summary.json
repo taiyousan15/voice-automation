@@ -1,94 +1,24 @@
 {
-  "generated_at": "2026-12-13T09:01:39.976694",
-  "total_episodes": 5,
+  "generated_at": "2026-12-13T11:43:23.339831",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_占い おすすめ 理由_20261213",
-      "theme": "占い おすすめ 理由",
+      "name": "episode_MCP おすすめ_20261213",
+      "theme": "MCP おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "採用AIは「下書き係」から「実行役」へ…自律型エージェント時代の人事の新しい役割",
-          "source": "Business Journal",
-          "trust_score": 7.5
-        },
-        {
-          "title": "バンス米副大統領、マイアミG20前にCEOらへ「グローバリズムの時代は終わった」と訴える",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "「どうすれば日本女子に勝てる？」“最強ママ”イグナトワはこの直球質問になんと答えた？ 競技後にはまさかの新事実を告白「私はなんてバカなんだろう」【GPファイナル】",
-          "source": "The Digest",
+          "title": "実用的なAIエージェントがイヤホンに。会議のタスクも予定も整理する「Plaud One」使ってみた",
+          "source": "Gizmodo",
           "trust_score": 7.0
         },
         {
-          "title": "【表彰台独占の言葉】島田麻央「４回転、諦めず続けた」中井亜美＆千葉百音と快挙喜ぶ",
-          "source": "Nikkan Sports",
-          "trust_score": 7.5
-        },
-        {
-          "title": "横浜流星「山田さんだからです」と即答 プロデュース業にも挑戦する今、追いかける山田孝之の背中",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "山田孝之の俳優オーディション、1万4,000人の応募から映画メインキャスト3人決定「嫌になるぐらい上手くて、本当に悩みました」",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "手遅れになる前にリニア中央新幹線計画は中止すべきではないか／樫田秀樹氏（フリージャーナリスト）(ビデオニュース・ドットコム)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_Claude Code おすすめ 理由_20261213",
-      "theme": "Claude Code おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "OpenAI、フロンティアモデル「GPT-6.3 Astra」を発表 ――映像と音を直接認識、Codexには持続モードを追加",
-          "source": "Gijutsu Hyohron Company",
-          "trust_score": 7.5
-        },
-        {
-          "title": "無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_Claude Code 活用_20261213",
-      "theme": "Claude Code 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "カルチャーの強い freee に転職した私を救ったのは「あえて、共有する」だった",
-          "source": "Freee Developer Portal",
+          "title": "New Relicのノートブックで調査の経緯をデータと一緒に残す",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
@@ -102,74 +32,79 @@
           "trust_score": 7.0
         },
         {
-          "title": "生成AIツール×伴走支援で業務課題を解決するアプリケーションを3週間で開発！SWX主催ハッカソンイベント『SavCraft』開催レポート",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_skill おすすめ_20261213",
-      "theme": "skill おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "2Shellの価値は / She said, “Don’t make others suffer for your personal clout.”",
-          "source": "Nippon Telegraph And Telephone Developer Portal",
-          "trust_score": 9.7
+          "title": "生成AIを用いた特許調査（先行技術調査・クリアランス調査(FTO)・無効資料調査）、IPランドスケープ、出願書類草案作成を、1件55,000円(税込)で提供！",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
         },
         {
-          "title": "舞台ヒプマイ『ヒプノシスマイク -Division Rap Battle-』 Rule the Stage《Division Jam Tour》vol.3 Blu-rayダイジェスト映像公開！ ジャケット写真と収録内容も公開！",
-          "source": "スマートニュース",
+          "title": "Axelidea株式会社から、AIによる特許情報探索の特許（特許第7162871号）について専用実施権の設定を受けました",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "ソノス、KeyBanc消費者会議で成長回帰と事業モデル転換を発表",
+          "source": "Investing- Fx",
           "trust_score": 6.5
         }
       ]
     },
     {
-      "name": "episode_マーケティング戦略 方法_20261213",
-      "theme": "マーケティング戦略 方法",
+      "name": "episode_MCP おすすめ 理由_20261213",
+      "theme": "MCP おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "株式会社Vaxivが展開する「AnkRouge(ハート)Petit」が、株式会社しまむらのカジュアル＆シューズ「アベイル」とのコラボレーションバッグ5型を発売",
+          "title": "イレブンラボ、『ElevenAgents』に「Memory」と「Routines」をベータ版として追加",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 方法_20261213",
+      "theme": "エージェント 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記）",
+          "source": "Nippon Telegraph And Telephone Developer Portal",
+          "trust_score": 9.7
+        },
+        {
+          "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Wii発売から20年、今なお任天堂にとってもっとも重要なゲーム機",
-          "source": "Ign Japan",
-          "trust_score": 9.7
-        },
-        {
-          "title": "リクルート→TGC→吉本興業→地域創生へ。「まだバレてない秋田県。」仕掛け人の仕事術",
-          "source": "Business Insider",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【『AI×リリースライティング講座』が大好評につき、いつでも受講できる常設開設講座へ】先行でオンライン講座開講！さらに、理解を深めるAIアシスタント機能も付いて、パワーアップしました！",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【『AI×リリースライティング講座』が大好評につき、いつでも受講できる常設開設講座へ】先行でオンライン講座開講！さらに、理解を深めるAIアシスタント機能も付いて、パワーアップしました！",
+          "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "【福岡大学】薬学部の学生が開発したクラフトコーラを販売",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "採用AIは「下書き係」から「実行役」へ…自律型エージェント時代の人事の新しい役割",
+          "source": "Business Journal",
           "trust_score": 7.5
         },
         {
-          "title": "IKIGAI万博が12月12日に開幕！ヒトもローカルも組織も。6つのアクションから\"生きがい\"を感じる100日間！",
+          "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIを「導入して終わり」にしない。株式会社Meta AX、現場に入り込んで実装・定着まで担う「FDE型AI導入支援」を提供",
           "source": "Pr Times",
           "trust_score": 8.0
+        },
+        {
+          "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+          "source": "Gigazine",
+          "trust_score": 7.5
         }
       ]
     }
