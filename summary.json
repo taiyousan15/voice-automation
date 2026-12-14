@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T09:25:48.373953",
+  "generated_at": "2026-12-14T12:29:00.941665",
   "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用_20261214",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 注意点_20261214",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 注意点",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -19,67 +19,62 @@
       ]
     },
     {
-      "name": "episode_マーケティング戦略 おすすめ 理由_20261214",
-      "theme": "マーケティング戦略 おすすめ 理由",
+      "name": "episode_MCP 比較_20261214",
+      "theme": "MCP 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "人生に「生きがいを感じる人」だけが知っている、“尊い”という感情の正体 - ビジネス教養としてのアイドル",
-          "source": "ダイヤモンド・オンライン",
-          "trust_score": 7.5
-        },
-        {
-          "title": "書籍「体験型エンタメのつくりかた 没入体験・ARGのしくみから企画・プロデュースまで」12月15日発売著者は「大戦略」シリーズのゲームクリエイター石川 淳一氏とほぼ日CTOの清木 昌氏",
-          "source": "Game Watch",
+          "title": "もう件数は指標にならない AI時代の脆弱性は「エクスポージャー」で管理すべし",
+          "source": "Itmedia",
           "trust_score": 7.0
-        },
-        {
-          "title": "その「道」の「プロ」が「伝授」！旅先での充電や撮影、翻訳に。デジタル時代の必携品、最新「旅ガジェット」5選【旅モノグランプリ2026】(GoodsPress Web)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "AIアシスタント機能を学びに、格段に受講者の理解力を高めるのはなぜか？一流講師が語る、ココがポイント！【広報・PR主要講座にAIアシスタント機能を導入】問い合わせ多数のため、体験モニター募集中",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "独立しても「仕事が途切れない人」が会社員時代から始めている3つの準備(ダイヤモンド・オンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
         }
       ]
     },
     {
-      "name": "episode_Claude Code 活用_20261214",
-      "theme": "Claude Code 活用",
+      "name": "episode_エージェント おすすめ 理由_20261214",
+      "theme": "エージェント おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【12月14日開催】工務店の社長のための無料ウェビナー「AI社員の60分」――建築AI経営研究会（LIFEFUND）がAI駆動開発協会（サイバーフリークス）と共催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "IIJのサービスからCisco/FortiGate/ヤマハ/アライドテレシス機器を一元管理できる仕組み",
+          "source": "Internet Initiative Japan",
+          "trust_score": 9.7
         },
         {
-          "title": "【12月14日開催】工務店の社長のための無料ウェビナー「AI社員の60分」――建築AI経営研究会（LIFEFUND）がAI駆動開発協会（サイバーフリークス）と共催",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
+          "title": "【Algomatic】AIを前提に会社をまるごと変革する「組織AX」を本格展開し、第1弾としてパーソルマーケティングとの組織変革の取り組みを公開",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
+          "title": "ゴムマリの専門業務AI-BPO『文書チェック』、広告審査の11種を提供開始。チラシやネット広告に対応",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "「信頼は、耕すべき土壌」問い、確かめ、直せる社会へ | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "source": "Forbes Japan Official Site",
+          "trust_score": 9.7
+        },
+        {
+          "title": "ヤマハに学ぶBI＋AI活用、分析エージェント開発の進め方",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "「インターネットに信頼を取り戻す」人を信じる想いを社会の仕組みに | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+          "source": "Forbes Japan Official Site",
+          "trust_score": 9.7
+        },
+        {
+          "title": "「東北AI野心会議 2026」を仙台で開催 5つの問いを語り合い、浮かび上がったのは「経験×AI」と「仲間」",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
