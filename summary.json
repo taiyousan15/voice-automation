@@ -1,110 +1,85 @@
 {
-  "generated_at": "2026-12-13T11:43:23.339831",
+  "generated_at": "2026-12-14T09:25:48.373953",
   "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP おすすめ_20261213",
-      "theme": "MCP おすすめ",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用_20261214",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "実用的なAIエージェントがイヤホンに。会議のタスクも予定も整理する「Plaud One」使ってみた",
-          "source": "Gizmodo",
-          "trust_score": 7.0
-        },
-        {
-          "title": "New Relicのノートブックで調査の経緯をデータと一緒に残す",
-          "source": "Serverworks Corporation",
+          "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+          "source": "Atmarkit Itmedia",
           "trust_score": 7.5
-        },
-        {
-          "title": "年末年始のバイブコーディング、セキュリティも気をつけて。",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "生成AIを用いた特許調査（先行技術調査・クリアランス調査(FTO)・無効資料調査）、IPランドスケープ、出願書類草案作成を、1件55,000円(税込)で提供！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "生成AIを用いた特許調査（先行技術調査・クリアランス調査(FTO)・無効資料調査）、IPランドスケープ、出願書類草案作成を、1件55,000円(税込)で提供！",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Axelidea株式会社から、AIによる特許情報探索の特許（特許第7162871号）について専用実施権の設定を受けました",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "ソノス、KeyBanc消費者会議で成長回帰と事業モデル転換を発表",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
         }
       ]
     },
     {
-      "name": "episode_MCP おすすめ 理由_20261213",
-      "theme": "MCP おすすめ 理由",
+      "name": "episode_マーケティング戦略 おすすめ 理由_20261214",
+      "theme": "マーケティング戦略 おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "イレブンラボ、『ElevenAgents』に「Memory」と「Routines」をベータ版として追加",
-          "source": "Infoseek Japan",
+          "title": "人生に「生きがいを感じる人」だけが知っている、“尊い”という感情の正体 - ビジネス教養としてのアイドル",
+          "source": "ダイヤモンド・オンライン",
+          "trust_score": 7.5
+        },
+        {
+          "title": "書籍「体験型エンタメのつくりかた 没入体験・ARGのしくみから企画・プロデュースまで」12月15日発売著者は「大戦略」シリーズのゲームクリエイター石川 淳一氏とほぼ日CTOの清木 昌氏",
+          "source": "Game Watch",
+          "trust_score": 7.0
+        },
+        {
+          "title": "その「道」の「プロ」が「伝授」！旅先での充電や撮影、翻訳に。デジタル時代の必携品、最新「旅ガジェット」5選【旅モノグランプリ2026】(GoodsPress Web)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "AIアシスタント機能を学びに、格段に受講者の理解力を高めるのはなぜか？一流講師が語る、ココがポイント！【広報・PR主要講座にAIアシスタント機能を導入】問い合わせ多数のため、体験モニター募集中",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "独立しても「仕事が途切れない人」が会社員時代から始めている3つの準備(ダイヤモンド・オンライン)",
+          "source": "Yahoo Japan",
           "trust_score": 9.2
         }
       ]
     },
     {
-      "name": "episode_エージェント 方法_20261213",
-      "theme": "エージェント 方法",
+      "name": "episode_Claude Code 活用_20261214",
+      "theme": "Claude Code 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記）",
-          "source": "Nippon Telegraph And Telephone Developer Portal",
-          "trust_score": 9.7
-        },
-        {
-          "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "ゴムマリの専門業務AI-BPO、『予実管理レポート』など経理・人事・購買などの新メニュー9種を提供開始",
+          "title": "【12月14日開催】工務店の社長のための無料ウェビナー「AI社員の60分」――建築AI経営研究会（LIFEFUND）がAI駆動開発協会（サイバーフリークス）と共催",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "採用AIは「下書き係」から「実行役」へ…自律型エージェント時代の人事の新しい役割",
-          "source": "Business Journal",
-          "trust_score": 7.5
+          "title": "【12月14日開催】工務店の社長のための無料ウェビナー「AI社員の60分」――建築AI経営研究会（LIFEFUND）がAI駆動開発協会（サイバーフリークス）と共催",
+          "source": "Pr Times",
+          "trust_score": 8.5
         },
         {
-          "title": "MicrosoftがAIの安全性確保に向けた5つの提言入りホワイトペーパーを公開／Anthropicがサイバーセーフガードを拡充して利用規約を更新 暗号解読利用を禁止に",
-          "source": "Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "AIを「導入して終わり」にしない。株式会社Meta AX、現場に入り込んで実装・定着まで担う「FDE型AI導入支援」を提供",
+          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
-          "source": "Gigazine",
-          "trust_score": 7.5
+          "title": "AI活用の「本当のところ」を経営者同士で情報交換。「生成AI Night」を1月14日(木)参謀BAR新宿で開催",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
