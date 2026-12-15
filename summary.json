@@ -1,80 +1,35 @@
 {
-  "generated_at": "2026-12-15T15:20:29.412979",
-  "total_episodes": 5,
+  "generated_at": "2026-12-15T18:20:56.339413",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP ランキング_20261215",
-      "theme": "MCP ランキング",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 価格_20261215",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 価格",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "AI時代の企業活動に、食品の販売データを。KSP-SPがMCPサーバーで無償利用できるデータを大幅拡充",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "ONE COMPATH、電子チラシ「Shufoo!」のデータをAIから直接分析可能に - MCP対応へ",
-          "source": "Mynavi News",
-          "trust_score": 8.0
-        },
-        {
-          "title": "Shufoo!AIがMCP対応を開始 Shufoo!が保有するチラシデータをClaudeから直接分析可能に",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「IBM Bobセミナー」開講！AIに指示するだけの開発・業務自動化を2日間で実践習得",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "AIの熱でエビを育て、年数千万円の商機に？NTT参入で現実味を帯びるデータセンター「廃熱ビジネス」",
+          "source": "Business Journal",
+          "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_思想 方法_20261215",
-      "theme": "思想 方法",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料_20261215",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "ダイハツ新型「ミライース」まもなく登場!? “10 年ぶりフルモデルチェンジ”でどんなモデルになるのか",
-          "source": "Car News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【大学受験2027】開門界隈・共テぼけ・AIから慰め…東大1年生に聞く昨年の直前期から本番まで",
-          "source": "リセマム",
+          "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
+          "source": "Atmarkit Itmedia",
           "trust_score": 7.5
-        },
-        {
-          "title": "『ファミリーの思い出応援プロジェクト』！「チームラボ バイオヴォルテックス 京都 - 大成建設」の無料チケットを20組40名様にプレゼント！",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「進研ゼミ」会員の小学生が選ぶ2026年「今年の漢字®」：「楽」が3年連続1位、「滅」「熱」が新たにトップ10入り(ベネッセ教育情報)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "YADOKARI VILLAGE 北軽井沢、草津温泉の入浴チケットが付いた冬の2泊3日プラン「軽井沢と草津のあいだで。」を5組限定で募集開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "子どもに本をプレゼントできる「ブックサンタ」、子どもと本とのミスマッチを目撃して以来複雑な感情に→おすすめの本や多彩すぎる動機が集まる",
-          "source": "Togetter [トゥギャッター]",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ムロツヨシ主演ドラマ『アンガー0～怒曜ワイド劇場～』共演者3人一挙発表",
-          "source": "産経ニュース",
-          "trust_score": 7.0
         }
       ]
     },
@@ -86,6 +41,16 @@
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "XAION DATA、企業・人物データと商談データをAIから直接活用できる「XAION Sales MCP機能」を提供開始。営業現場に、AI Nativeな環境を。",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "社内データと連携した生成AI・AIエージェントの活用は36.5％へ拡大AIに業務を任せるためのデータ整備・統制が新たな焦点へ『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
         {
           "title": "調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化",
           "source": "Digital Media Market Inside",
@@ -110,51 +75,51 @@
           "title": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
           "source": "Gigazine",
           "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ 理由_20261215",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "サカナAI、ソフト開発AIエージェント「Sakana Code」提供開始",
+          "source": "New Economy Japan",
+          "trust_score": 9.7
         },
         {
-          "title": "AIパーソナルトレーナー「エアトレ」、提案前に不足条件を確かめる「前提確認（Premise Check）」＆構造化返信を実装。生成AIの“問診なし先出し処方91.7%”課題を解決",
+          "title": "「合格しなければ、勉強は無駄になる」を終わらせたい 公認会計士を目指す学生の「学びを無駄にしない」キャリア支援へ 全国の大学会計サークルとつながる一般社団法人Linklopと業務提携",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "競馬専門サイト「馬トク」が書籍プレゼントキャンペーンを開催！",
+          "title": "ダークトレース、2026年Gartner(R) Email Security部門のMagic Quadrant(TM)においてLeaderの1社に2年連続で評価",
           "source": "Pr Times",
           "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 比較_20261215",
-      "theme": "skill 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AlphaFold Kinome、6種のキナーゼ予測1億5000万件超を公開―ヒトの評価で既知キナーゼは中央値12位",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 使い方_20261215",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 使い方",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AIの熱でエビを育て、年数千万円の商機に？NTT参入で現実味を帯びるデータセンター「廃熱ビジネス」",
-          "source": "Business Journal",
-          "trust_score": 7.5
         },
         {
-          "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
+          "title": "AMBL（アンブル）、「AI導入が進まない」企業の課題解決へ、自社バックオフィスのAX推進から生まれたAIエージェントをKID2027で公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "社労士事務所の業務を効率化するAIエージェント「AI社労夢」で社労士の給与計算前後の業務を効率化。給与の変動理由の解析や他社給与計算システムの賃金データ取込にも対応へ",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "ナハト、インフルエンサーやタレント・ストリーマーまで幅広く支援する新プロダクション「株式会社Bati（バティ）」を本格始動",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "頼れる社員が、もう一人増える。企業向けAIエージェント「MyTH」提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
