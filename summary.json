@@ -1,56 +1,11 @@
 {
-  "generated_at": "2026-12-16T09:29:01.501271",
-  "total_episodes": 5,
+  "generated_at": "2026-12-16T11:00:27.828214",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_哲学 ランキング_20261216",
-      "theme": "哲学 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「悩みがあるなら聞こうか？」まるで彫刻のようにたたずむ「考える犬」に4.3万いいねの大反響！【著者に聞く】",
-          "source": "Lettuce Club",
-          "trust_score": 7.0
-        },
-        {
-          "title": "東洋大学とアルバルク東京が指導者・選手育成に関する連携協定を締結～ プロスポーツチームと大学の連携による持続可能な人材育成モデルの構築へ ～",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「家庭用エネルギー機器の最適制御」の実現に向けてNextDriveとShizen Connectがパートナー契約を締結",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "北川景子さんが“日常の中の特別”を語る！ ハーゲンダッツ初のビデオPodcast番組12月15日（火）より配信",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "震災が起きた冬に開く「もうひとつのお盆」。福島・富岡町夜の森で、影絵と唄で町を練り歩く「たまゆらの盆 2027」を1月30日（土）に開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "郡山・白河の空き家は計2万7,190戸。2027年1月9日、空き家を「収益を生む資産」に変える物件見学ツアー開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2027年の主役はワタシたちだメェ〜：記者談話室vol.248",
-          "source": "Wwd Japan",
-          "trust_score": 9.7
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 使ってみた_20261216",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 使ってみた",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ_20261216",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -64,137 +19,47 @@
       ]
     },
     {
-      "name": "episode_哲学 方法_20261216",
-      "theme": "哲学 方法",
+      "name": "episode_MCP 比較_20261216",
+      "theme": "MCP 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【AWS STS】OIDC のトークンで、引き受けられるロールとセッション名・長さを IdP が決められるようになったので試してみた",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「kolor（カラー）」と「Zara（ザラ）」のコラボコレクションが登場！(MEN’S NON-NO WEB)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Workato、国内AI先進企業5社の事例を公開",
+          "title": "LIRIS CLM、MCP連携に対応。普段利用している生成AIから自社の契約データを活用可能に",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "地元の魅力やまちづくりについて意見を交わす 宮城・七ヶ浜町で未来をテーマに座談会(khb東日本放送)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【追悼・辰巳芳子さん】“いのちのスープ”の原点となった父の介護「食べることを諦めないでほしい」 活動を通じて伝えたかった「あなたのために」という思い(女性セブンプラス)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "化粧品研究専門誌「Cosmetic Science」12月号発刊のお知らせ",
+          "title": "「LAWGUE」がMicrosoft Copilot Chatのエージェントに",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "【開催速報】「AIエージェント博 2026」が開幕！「AIを使う」から「業務が変わる」へ、実装事例と最新AIエージェントが新宿に集結",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント 方法_20261216",
-      "theme": "エージェント 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "5万台を守っても1台が突破される現実。AI時代のサプライチェーンセキュリティ動向を読み解く",
-          "source": "Mynavi News",
+          "title": "社内データと連携した生成AI・AIエージェントの活用は36.5％へ拡大AIに業務を任せるためのデータ整備・統制が新たな焦点へ『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売",
+          "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "AIエージェントが買い物をする時代に備える。大手ブランドが新設した「エージェンティック・コマース」担当職",
-          "source": "Business Insider",
-          "trust_score": 7.0
+          "title": "『B2B調達／エージェント型B2Bの潮流白書2027』 発刊のお知らせ",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "なぜIT部門は「パスワード」を捨てられない？ 87％がパスキーを知っているのに",
-          "source": "Itmedia",
-          "trust_score": 7.0
+          "title": "UiPath、 アナリスト評価による「Adaptive Process Orchestration Software」レポートにおいてリーダーに選出",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "ソフトウェアエンジニアは本当に“終わった”のか？ AI開発への期待を砕く現実",
-          "source": "Itmedia",
-          "trust_score": 7.0
+          "title": "【Wrap Up】Snowflake、「Agentic Enterprise」を実現する最新機能を解説",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "2026年“外れたIT予測”反省会 マルチエージェントAIやNaaSはなぜ停滞したのか",
-          "source": "Itmedia",
+          "title": "調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化",
+          "source": "Digital Media Market Inside",
           "trust_score": 7.5
-        },
-        {
-          "title": "スウィートグリーン株が本日上昇している理由とは",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "Aurora Mobileの「Modellix.ai」、コンテンツの評価・判断を支援する「Modellix Decisions」を提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 おすすめ_20261216",
-      "theme": "思想 おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「部下の気持ちがわからない上司」が今すぐやるべきこと・ベスト1(ダイヤモンド・オンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "下田舞台の電子小説3作品を刊行 吉佐美で幼少期過ごした加藤達也さん(みんなの経済新聞ネットワーク)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "人生がどん底のときに救われる、たった一言 - 人生の経営戦略",
-          "source": "ダイヤモンド・オンライン",
-          "trust_score": 7.0
-        },
-        {
-          "title": "人生に「生きがいを感じる人」だけが知っている、“尊い”という感情の正体(ダイヤモンド・オンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【1万人調査】億り人が「しない」こと・ベスト1 - 13歳からの億万長者入門",
-          "source": "ダイヤモンド・オンライン",
-          "trust_score": 7.5
-        },
-        {
-          "title": "メルセデスAMG「GT 4ドアクーペ」ドイツで新仕様を発表！ まもなく日本でも登場予定の「4ドアスポーツカー」に注目(くるまのニュース)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "トヨタ「クラウン」級の新型「“4ドア”スポーツカー」に“新仕様”発表！ 全長5.1mの流麗ボディに“ド派手オレンジ”！ まもなく日本登場のメルセデスAMG「GT 4ドアクーペ」とは",
-          "source": "Car News",
-          "trust_score": 8.5
         }
       ]
     }
