@@ -1,11 +1,56 @@
 {
-  "generated_at": "2026-12-15T18:20:56.339413",
-  "total_episodes": 4,
+  "generated_at": "2026-12-16T09:29:01.501271",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 価格_20261215",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 価格",
+      "name": "episode_哲学 ランキング_20261216",
+      "theme": "哲学 ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「悩みがあるなら聞こうか？」まるで彫刻のようにたたずむ「考える犬」に4.3万いいねの大反響！【著者に聞く】",
+          "source": "Lettuce Club",
+          "trust_score": 7.0
+        },
+        {
+          "title": "東洋大学とアルバルク東京が指導者・選手育成に関する連携協定を締結～ プロスポーツチームと大学の連携による持続可能な人材育成モデルの構築へ ～",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「家庭用エネルギー機器の最適制御」の実現に向けてNextDriveとShizen Connectがパートナー契約を締結",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "北川景子さんが“日常の中の特別”を語る！ ハーゲンダッツ初のビデオPodcast番組12月15日（火）より配信",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "震災が起きた冬に開く「もうひとつのお盆」。福島・富岡町夜の森で、影絵と唄で町を練り歩く「たまゆらの盆 2027」を1月30日（土）に開催",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "郡山・白河の空き家は計2万7,190戸。2027年1月9日、空き家を「収益を生む資産」に変える物件見学ツアー開催",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "2027年の主役はワタシたちだメェ〜：記者談話室vol.248",
+          "source": "Wwd Japan",
+          "trust_score": 9.7
+        }
+      ]
+    },
+    {
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 使ってみた_20261216",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 使ってみた",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -19,107 +64,137 @@
       ]
     },
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料_20261215",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料",
+      "name": "episode_哲学 方法_20261216",
+      "theme": "哲学 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "多重下請け構造は「10年持たない」 AIが破壊するSIerの序列とエンジニアの価値",
-          "source": "Atmarkit Itmedia",
+          "title": "【AWS STS】OIDC のトークンで、引き受けられるロールとセッション名・長さを IdP が決められるようになったので試してみた",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP おすすめ 理由_20261215",
-      "theme": "MCP おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "XAION DATA、企業・人物データと商談データをAIから直接活用できる「XAION Sales MCP機能」を提供開始。営業現場に、AI Nativeな環境を。",
+          "title": "「kolor（カラー）」と「Zara（ザラ）」のコラボコレクションが登場！(MEN’S NON-NO WEB)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Workato、国内AI先進企業5社の事例を公開",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "社内データと連携した生成AI・AIエージェントの活用は36.5％へ拡大AIに業務を任せるためのデータ整備・統制が新たな焦点へ『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売",
+          "title": "地元の魅力やまちづくりについて意見を交わす 宮城・七ヶ浜町で未来をテーマに座談会(khb東日本放送)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【追悼・辰巳芳子さん】“いのちのスープ”の原点となった父の介護「食べることを諦めないでほしい」 活動を通じて伝えたかった「あなたのために」という思い(女性セブンプラス)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "化粧品研究専門誌「Cosmetic Science」12月号発刊のお知らせ",
           "source": "Pr Times",
-          "trust_score": 8.5
+          "trust_score": 8.0
         },
         {
-          "title": "調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化",
-          "source": "Digital Media Market Inside",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIを「試す」から、現場で「使われる仕組み」へ。マーケターとエンジニアが現場に入り、戦略から業務改革、AIの実装・定着までを一貫して支援する「FDE/FDM支援」の本格提供を開始",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "生成AIが業界の中で「どのブランドを、なぜ勧めているか」が毎月分かる「AI Industry Archive」の提供を開始。自社と競合の現在地を、データで確かめられる",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "Mac miniで動くAI秘書が、会社のメールや会議を覚えて先回り。PlanitAIが「Yadokari Agent」を提供",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "リモート会議をボット不要で録音しローカルだけで文字起こし・要約できるアプリ「Yogurt」",
-          "source": "Gigazine",
+          "title": "【開催速報】「AIエージェント博 2026」が開幕！「AIを使う」から「業務が変わる」へ、実装事例と最新AIエージェントが新宿に集結",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_エージェント おすすめ 理由_20261215",
-      "theme": "エージェント おすすめ 理由",
+      "name": "episode_エージェント 方法_20261216",
+      "theme": "エージェント 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "サカナAI、ソフト開発AIエージェント「Sakana Code」提供開始",
-          "source": "New Economy Japan",
-          "trust_score": 9.7
-        },
-        {
-          "title": "「合格しなければ、勉強は無駄になる」を終わらせたい 公認会計士を目指す学生の「学びを無駄にしない」キャリア支援へ 全国の大学会計サークルとつながる一般社団法人Linklopと業務提携",
-          "source": "Pr Times",
+          "title": "5万台を守っても1台が突破される現実。AI時代のサプライチェーンセキュリティ動向を読み解く",
+          "source": "Mynavi News",
           "trust_score": 8.5
         },
         {
-          "title": "ダークトレース、2026年Gartner(R) Email Security部門のMagic Quadrant(TM)においてLeaderの1社に2年連続で評価",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "AIエージェントが買い物をする時代に備える。大手ブランドが新設した「エージェンティック・コマース」担当職",
+          "source": "Business Insider",
+          "trust_score": 7.0
         },
         {
-          "title": "AMBL（アンブル）、「AI導入が進まない」企業の課題解決へ、自社バックオフィスのAX推進から生まれたAIエージェントをKID2027で公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "なぜIT部門は「パスワード」を捨てられない？ 87％がパスキーを知っているのに",
+          "source": "Itmedia",
+          "trust_score": 7.0
         },
         {
-          "title": "社労士事務所の業務を効率化するAIエージェント「AI社労夢」で社労士の給与計算前後の業務を効率化。給与の変動理由の解析や他社給与計算システムの賃金データ取込にも対応へ",
-          "source": "Pr Times",
+          "title": "ソフトウェアエンジニアは本当に“終わった”のか？ AI開発への期待を砕く現実",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "2026年“外れたIT予測”反省会 マルチエージェントAIやNaaSはなぜ停滞したのか",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "スウィートグリーン株が本日上昇している理由とは",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "Aurora Mobileの「Modellix.ai」、コンテンツの評価・判断を支援する「Modellix Decisions」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 おすすめ_20261216",
+      "theme": "思想 おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「部下の気持ちがわからない上司」が今すぐやるべきこと・ベスト1(ダイヤモンド・オンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "下田舞台の電子小説3作品を刊行 吉佐美で幼少期過ごした加藤達也さん(みんなの経済新聞ネットワーク)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "人生がどん底のときに救われる、たった一言 - 人生の経営戦略",
+          "source": "ダイヤモンド・オンライン",
+          "trust_score": 7.0
+        },
+        {
+          "title": "人生に「生きがいを感じる人」だけが知っている、“尊い”という感情の正体(ダイヤモンド・オンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【1万人調査】億り人が「しない」こと・ベスト1 - 13歳からの億万長者入門",
+          "source": "ダイヤモンド・オンライン",
+          "trust_score": 7.5
+        },
+        {
+          "title": "メルセデスAMG「GT 4ドアクーペ」ドイツで新仕様を発表！ まもなく日本でも登場予定の「4ドアスポーツカー」に注目(くるまのニュース)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "トヨタ「クラウン」級の新型「“4ドア”スポーツカー」に“新仕様”発表！ 全長5.1mの流麗ボディに“ド派手オレンジ”！ まもなく日本登場のメルセデスAMG「GT 4ドアクーペ」とは",
+          "source": "Car News",
           "trust_score": 8.5
-        },
-        {
-          "title": "ナハト、インフルエンサーやタレント・ストリーマーまで幅広く支援する新プロダクション「株式会社Bati（バティ）」を本格始動",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "頼れる社員が、もう一人増える。企業向けAIエージェント「MyTH」提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
         }
       ]
     }
