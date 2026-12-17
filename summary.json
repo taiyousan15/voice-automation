@@ -1,65 +1,230 @@
 {
-  "generated_at": "2026-12-16T11:00:27.828214",
-  "total_episodes": 2,
+  "generated_at": "2026-12-17T01:45:10.796553",
+  "total_episodes": 6,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ_20261216",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ",
+      "name": "episode_マーケティング戦略 おすすめ 理由_20261217",
+      "theme": "マーケティング戦略 おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "AIの熱でエビを育て、年数千万円の商機に？NTT参入で現実味を帯びるデータセンター「廃熱ビジネス」",
-          "source": "Business Journal",
+          "title": "SBCメディカルグループ、独立社外取締役2名を選任",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "SBCメディカルグループ、独立社外取締役2名を選任",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
+        },
+        {
+          "title": "訪日客を地方へどう呼び込む？ ニューズウィークが東京サミットを開催、地域の体験づくりと宿泊・交通の課題、AI時代のホテル戦略を取材した",
+          "source": "Travel Voice",
+          "trust_score": 7.0
+        },
+        {
+          "title": "企業の創造性をたたえる「Creative Advantage Award」を創設。審査委員に山口周、佐藤卓、中路隼輔",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "企業の創造性をたたえる「Creative Advantage Award」を創設。審査委員に山口周、佐藤卓、中路隼輔",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "【EC事業者1,004名調査】MAツールの機能を「十分活用できている」のは3割台。満足の裏に潜む“運用の天井”とは",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "JR横浜駅で新春イベント「和の奏(かなで)」を開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_MCP 比較_20261216",
-      "theme": "MCP 比較",
+      "name": "episode_マーケティング戦略 おすすめ_20261217",
+      "theme": "マーケティング戦略 おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "LIRIS CLM、MCP連携に対応。普段利用している生成AIから自社の契約データを活用可能に",
+          "title": "《あのニュースの今2026》W杯・サッカー・バスケ・小林利徠斗選手 県民を熱くしたスポーツ 山形(さくらんぼテレビ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "《あのニュースの今2026》W杯・サッカー・バスケ・小林利徠斗選手 県民を熱くしたスポーツ 山形",
+          "source": "Fnnプライムオンライン",
+          "trust_score": 7.5
+        },
+        {
+          "title": "創業118年の老舗印刷会社が欧州サッカービジネスに挑戦！フィンランド2部「PK-35 Helsinki」とオフィシャルパートナー契約",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "「ゼンレスゾーンゼロ」Ver3.4アップデート記念配信「『廻れ。』in ゼンレスゾーンゼロ ～天国も、地獄も、この一振りで。～」【12月18日20:00開催】",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【モニター募集】矯正歯科の「モニター医院」を10院だけ募集。集患支援の費用を最大半額で。枠が埋まりしだい終了",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "「LAWGUE」がMicrosoft Copilot Chatのエージェントに",
+          "title": "AIガバナンスは「守り」から「攻め」へ。AIガバナンス協会・森開汰氏が、AI活用を経営戦略につなげる意思決定の枠組みを、協会の戦略レポートをもとに解説＜イプロスAI 2027 冬・1/28・聴講無料＞",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "富士ソフト、2027年はAI事業の本格展開へ - フィジカルAIやAI-BPRの実装を加速",
+          "source": "Mynavi News",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 方法_20261217",
+      "theme": "MCP 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Pollo AI、東京でのクリスマスクリエイター交流会を終え、日本公式アンバサダーの募集を開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "Pollo AI、東京でのクリスマスクリエイター交流会を終え、日本公式アンバサダーの募集を開始",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "社内データと連携した生成AI・AIエージェントの活用は36.5％へ拡大AIに業務を任せるためのデータ整備・統制が新たな焦点へ『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売",
+          "title": "主役は人、AI は右腕。業務支援 AI「DragonAI」パーソナル版を公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "J-SOX担当者の4割超が兼務体制、課題1位は属人化。半数弱はすでに生成AIを業務で活用",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "GitHub、プルリクエストの「Artifacts」タブをパブリックプレビューで提供開始 ——デモやレビュー結果をまとめて確認可能に",
+          "source": "Gijutsu Hyohron Company",
+          "trust_score": 7.5
+        },
+        {
+          "title": "メンバーズnu. Designカンパニー、Figma公式「サービスパートナー」に認定～デザイン・UXの知見を活かし、AI時代における企業のプロダクト開発と組織変革、AX推進を支援～",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "一般法人・人事労務向け「エアトレ.biz」、導入後1年間で90%以上が継続した動機づけ設計と不調・離脱サインの早期発見を両立。AI「MAI」が健康経営を支援",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 ランキング_20261217",
+      "theme": "思想 ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "【2026年調査】「推し俳優ランキング」総合部門！ 2位「堺雅人」を抑えた1位は？",
+          "source": "All Abou",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「家のカレーといえばこれ」 40代が選ぶ“最高にうまいと思うカレールー”ランキング1位に「子どものころから食べ慣れている」「家族みんなが喜ぶ味」の声(ねとらぼ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "文化勲章受章の日本画家・池田遙邨(倉敷市出身)の展覧会「いきもの いきいき」 倉敷市立美術館 2027年1月17日まで(KSB瀬戸内海放送)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "推し芸人ランキング2026発表！総合・急上昇ともに1位はドンデコルテ",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "井上尚弥と交渉決裂のバム、元世界王者は「プロモーターが金に汚い」と辛辣...11億円超のファイトマネーを拒否",
+          "source": "J-cast ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI半導体の戻りはキオクシアが主導!?年末年始相場で期待の逆襲高銘柄【兜町ブラザーズのお宝銘柄】 | 記事 | 東スポWEB",
+          "source": "東スポweb",
+          "trust_score": 6.5
+        },
+        {
+          "title": "車業界「部素材」共通化 産業構造の高度化につなげたい(日刊工業新聞電子版)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 活用_20261217",
+      "theme": "skill 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "『プロサッカークラブをつくろう! ロード・トゥ・ワールド』★5選手がレベルMAXの即戦力で登場する “SKILL SELECTION SCOUT” 開催！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ServiceNow、オープンソースの「Craft Sharing Protocol」を公開 人とAIエージェントが課題を解決するたびに、企業がスマートに成長する環境を実現",
           "source": "Pr Times",
           "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ_20261217",
+      "theme": "MCP おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ゴルフダイジェスト・オンライン、Contentsquare×Claudeで人の作業時間を約40時間から約4時間に A/BテストでCVR約26%向上",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
-          "title": "『B2B調達／エージェント型B2Bの潮流白書2027』 発刊のお知らせ",
+          "title": "ゴルフダイジェスト・オンライン、Contentsquare×Claudeで人の作業時間を約40時間から約4時間に A/BテストでCVR約26%向上",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "UiPath、 アナリスト評価による「Adaptive Process Orchestration Software」レポートにおいてリーダーに選出",
+          "title": "メンバーズnu. Designカンパニー、Figma公式「サービスパートナー」に認定～デザイン・UXの知見を活かし、AI時代における企業のプロダクト開発と組織変革、AX推進を支援～",
           "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【Wrap Up】Snowflake、「Agentic Enterprise」を実現する最新機能を解説",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化",
-          "source": "Digital Media Market Inside",
-          "trust_score": 7.5
+          "trust_score": 8.5
         }
       ]
     }
