@@ -1,65 +1,50 @@
 {
-  "generated_at": "2026-12-16T11:00:27.828214",
-  "total_episodes": 2,
+  "generated_at": "2026-12-17T04:41:17.897700",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ_20261216",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 まとめ",
+      "name": "episode_エージェント ランキング_20261217",
+      "theme": "エージェント ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "AIの熱でエビを育て、年数千万円の商機に？NTT参入で現実味を帯びるデータセンター「廃熱ビジネス」",
-          "source": "Business Journal",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 比較_20261216",
-      "theme": "MCP 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
         {
-          "title": "LIRIS CLM、MCP連携に対応。普段利用している生成AIから自社の契約データを活用可能に",
+          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "「LAWGUE」がMicrosoft Copilot Chatのエージェントに",
+          "title": "『VALORANT』世界切符を懸けた日本決勝が「伝説vs伝説」で熱すぎた。“紙一重の3-0”となった「QTD」対「ムラッシュ」決勝戦の様子を、会場の熱狂とともに振り返る現地レポート",
+          "source": "電ファミニコゲーマー – ゲームの面白い記事読んでみない？",
+          "trust_score": 7.0
+        },
+        {
+          "title": "新時代の営業を提案するEmooove、エンド企業・プライム企業の発注責任者を開拓する営業代行サービス『エンド／プライムハント』をリリース",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "社内データと連携した生成AI・AIエージェントの活用は36.5％へ拡大AIに業務を任せるためのデータ整備・統制が新たな焦点へ『AI時代のデータマネジメント調査報告書2027』12月17日（木）発売",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "『B2B調達／エージェント型B2Bの潮流白書2027』 発刊のお知らせ",
+          "title": "「コスト削減で終わらせない。電話から始める、AIネイティブマーケティングの設計」――『電話AIエージェントの革命』刊行記念ウェビナーを1月28日に開催",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "UiPath、 アナリスト評価による「Adaptive Process Orchestration Software」レポートにおいてリーダーに選出",
+          "title": "【2026→2027年 マーケター1,001人調査】施策の優先順位はどう変わる？ 「AIO・LLMO対策」は実施14位から注力1位に",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "【Wrap Up】Snowflake、「Agentic Enterprise」を実現する最新機能を解説",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "調査効率10倍アップ！軽量ポータブルなRedash MCPによるDB調査の自動化",
-          "source": "Digital Media Market Inside",
-          "trust_score": 7.5
+          "title": "フリーランス案件の平均単価75.6万円、2026年12月市場動向【フリーランスボード調査】（INSTANTROOM株式会社）(Yahoo!ニュース PR［PR］)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         }
       ]
     }
