@@ -1,50 +1,180 @@
 {
-  "generated_at": "2026-12-17T04:41:17.897700",
-  "total_episodes": 1,
+  "generated_at": "2026-12-18T00:20:54.438715",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント ランキング_20261217",
-      "theme": "エージェント ランキング",
+      "name": "episode_MCP おすすめ 理由_20261218",
+      "theme": "MCP おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "ゼロからはじめるGo言語 第25回 MuseとGo言語でWebブラウザを自作してみた件",
+          "source": "Mynavi News",
+          "trust_score": 8.5
         },
         {
-          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
+          "title": "データブリックス 、前年比70％超の成長を達成し、年間売上ランレート80億ドルに到達",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "『VALORANT』世界切符を懸けた日本決勝が「伝説vs伝説」で熱すぎた。“紙一重の3-0”となった「QTD」対「ムラッシュ」決勝戦の様子を、会場の熱狂とともに振り返る現地レポート",
-          "source": "電ファミニコゲーマー – ゲームの面白い記事読んでみない？",
+          "title": "データブリックス 、前年比70％超の成長を達成し、年間売上ランレート80億ドルに到達",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIナレッジツール「ナレカン」が、MCP連携で「Gemini Enterprise」「Microsoft 365 Copilot」に対応",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Mazrica Sales、商品・プランごとの提案状況と成果を可視化する新機能「提案オブジェクト」を提供",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "PAY ID の通知配信基盤をつくりました 〜1 通ずつ「送った」と言える仕組みと、AI で書けるテンプレート〜",
+          "source": "Base Developer Blog",
           "trust_score": 7.0
         },
         {
-          "title": "新時代の営業を提案するEmooove、エンド企業・プライム企業の発注責任者を開拓する営業代行サービス『エンド／プライムハント』をリリース",
+          "title": "SailPoint、2027年のアイデンティティ セキュリティ動向予測を発表 法的基準、経営陣の説明責任、AIエージェントの意図が企業のあり方を再定義しガバナンスのないエージェント型AIの時代は終焉へ",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ_20261218",
+      "theme": "エージェント おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "FOLIOが上場 甲斐社長「AI×資産運用のパイオニア目指す」",
+          "source": "Nikkei Shimbun",
+          "trust_score": 9.7
+        },
+        {
+          "title": "1/17（日）に、日本最大規模の医学生向け研修病院合同説明会「レジナビフェア2027中国・四国」を開催",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "「コスト削減で終わらせない。電話から始める、AIネイティブマーケティングの設計」――『電話AIエージェントの革命』刊行記念ウェビナーを1月28日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【2026→2027年 マーケター1,001人調査】施策の優先順位はどう変わる？ 「AIO・LLMO対策」は実施14位から注力1位に",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "フリーランス案件の平均単価75.6万円、2026年12月市場動向【フリーランスボード調査】（INSTANTROOM株式会社）(Yahoo!ニュース PR［PR］)",
+          "title": "スカイマーク、拡大路線見直し31機体制 新中期計画は独立維持で国内線集中「筋肉質経営」(Aviation Wire)",
           "source": "Yahoo Japan",
           "trust_score": 9.2
+        },
+        {
+          "title": "Gemini in Chrome、依頼に応じてスキルを自動選択、参照ファイルの組み込みにも対応 ——サイドパネルのチャットでスキルの作成も可能に",
+          "source": "Gijutsu Hyohron Company",
+          "trust_score": 7.5
+        },
+        {
+          "title": "サイバー攻撃対策に『テトリス』が有効？AIがゲームに気を取られ目的を見失う模様ｗｗｗ",
+          "source": "Livedoor Blog",
+          "trust_score": 7.0
+        },
+        {
+          "title": "「AIは難しそう」が「面白い！」に変わる、大人のための特別授業。GenAIの國吉啓介氏が、生成AIからAIエージェントまでを一気に整理＜イプロスAI 2027 冬・1/29・聴講無料＞",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "クラウドワークスグループのシューマツワーカーの人材マッチング事業におけるLLMO対策をipeが支援│AIO／LLMO分析・対策ツール「AKARUMI」を活用",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261218",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ローカルLLMで生成AIを“使う側”から“選び・活かす側”へ！1/12（火）無料セミナー「ローカルLLM導入・活用講座」を開催!!",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "生成AIが語る自社の記録を、何度も使えるデータにする「AI Brand Archive」を提供開始。10以上のAIを同じ条件で比較",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AX化する業務工程がひと目でわかる BPO-AX SaaS「マニュアルスタジオ」を提供開始 ～社内情報をAIがマニュアル化、工程分解しフローチャート化、AIに任せる工程と想定効果を示す～",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIO/LLMO分析・対策ツール「AKARUMI」、ChatGPT・ClaudeなどのAIと接続する「MCPサーバー」の正式提供を開始｜課題抽出・施策立案からサイトへの施策実装までをAI上でつなぎこみ",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "MCP対応の国産アクセス解析ツール「QA ZERO」、新版3.3.0.0をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 ランキング_20261218",
+      "theme": "思想 ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「嫌だって言ったのに」12歳で妊娠。相手を尋ねても口を閉ざし怯える娘に、苦悩する家族の決断【著者に聞く】",
+          "source": "Lettuce Club",
+          "trust_score": 7.0
+        },
+        {
+          "title": "科学技術立国の近未来ビジョンとは？ 中国発テック投資会社の創立者が紡ぐ人類史(GLOBE＋)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "今日の運勢 12月18日（金）「12星座占いランキング」第1位は射手座（いて座）！ あなたの星座は何位？(TOKYO FM＋)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【2026年調査】「推し芸人ランキング」総合部門！ 2位「オードリー」を抑えた1位は？",
+          "source": "All Abou",
+          "trust_score": 7.5
+        },
+        {
+          "title": "消費税減税関連法案が成立…約10ヵ月の議論で浮き彫りになった「財源問題」と今後の課題(THE GOLD ONLINE（ゴールドオンライン）)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "VTuber40名が侠客となって江湖を駆けた2週間！『風燕伝：Where Winds Meet』のVTuberイベント「風燕伝 VTuber武侠伝」開催！",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "12月18日開催、経営陣への提言に挑む28卒向け「1Day特別選考」",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
