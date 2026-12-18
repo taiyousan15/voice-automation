@@ -1,49 +1,104 @@
 {
-  "generated_at": "2026-12-17T04:41:17.897700",
-  "total_episodes": 1,
+  "generated_at": "2026-12-18T03:57:26.794972",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント ランキング_20261217",
-      "theme": "エージェント ランキング",
+      "name": "episode_エージェント おすすめ_20261218",
+      "theme": "エージェント おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "Arm株が本日急騰している理由とは",
+          "source": "Investing- Fx",
+          "trust_score": 6.0
         },
         {
-          "title": "【独自調査】4つのAIに聞いた札幌のビジネスホテル朝食、1位は「ベッセルイン札幌中島公園」！GoogleのAIのおすすめは、マップの料理写真が3倍以上",
+          "title": "「ブラウザを開かずに障害調査」ってどういうこと？～New Relic Ground Truth CLI入門～",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIエージェントの隠蔽力、監視AIの検知力も向上―METRが491組のタスクで比較",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "『VALORANT』世界切符を懸けた日本決勝が「伝説vs伝説」で熱すぎた。“紙一重の3-0”となった「QTD」対「ムラッシュ」決勝戦の様子を、会場の熱狂とともに振り返る現地レポート",
-          "source": "電ファミニコゲーマー – ゲームの面白い記事読んでみない？",
+          "title": "AIエージェントを増やすとどこまで速くなるか―アンソロピックが顕微鏡観察やモデル学習で検証",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "新時代の営業を提案するEmooove、エンド企業・プライム企業の発注責任者を開拓する営業代行サービス『エンド／プライムハント』をリリース",
+          "title": "株式会社HelloCloud、LLM推論API「ZDR router」で、「DeepSeek V4.1 Flash 1214 Uncensored」のキャッシュ読取単価を75%引き下げ",
           "source": "Pr Times",
-          "trust_score": 8.0
+          "trust_score": 8.5
         },
         {
-          "title": "「コスト削減で終わらせない。電話から始める、AIネイティブマーケティングの設計」――『電話AIエージェントの革命』刊行記念ウェビナーを1月28日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "ユアンバオ、2026年第3四半期に好調な成長を記録も株価は時間外で小幅安",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング 比較_20261218",
+      "theme": "バイブコーディング 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
         },
         {
-          "title": "【2026→2027年 マーケター1,001人調査】施策の優先順位はどう変わる？ 「AIO・LLMO対策」は実施14位から注力1位に",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "“人じゃなくAIが使うための”ゲームエンジン「Talos Engine」発表。AI目線での使い勝手に全振り、開発速度2〜3倍をアピール",
+          "source": "Automaton",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ 理由_20261218",
+      "theme": "バイブコーディング おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "2027年の「GTA6」に何を期待すべきか？",
+          "source": "Ign Japan",
+          "trust_score": 9.7
         },
         {
-          "title": "フリーランス案件の平均単価75.6万円、2026年12月市場動向【フリーランスボード調査】（INSTANTROOM株式会社）(Yahoo!ニュース PR［PR］)",
-          "source": "Yahoo Japan",
+          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "もっとも役に立たないトリプルモニター環境が、仕事とスマートホームを快適にしたワケ",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「Japan CDO of the Year 2026」受賞者決定",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
         }
       ]
