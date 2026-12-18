@@ -1,53 +1,8 @@
 {
-  "generated_at": "2026-12-18T00:20:54.438715",
-  "total_episodes": 4,
+  "generated_at": "2026-12-18T03:57:26.794972",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
-    {
-      "name": "episode_MCP おすすめ 理由_20261218",
-      "theme": "MCP おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ゼロからはじめるGo言語 第25回 MuseとGo言語でWebブラウザを自作してみた件",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "データブリックス 、前年比70％超の成長を達成し、年間売上ランレート80億ドルに到達",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "データブリックス 、前年比70％超の成長を達成し、年間売上ランレート80億ドルに到達",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIナレッジツール「ナレカン」が、MCP連携で「Gemini Enterprise」「Microsoft 365 Copilot」に対応",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "Mazrica Sales、商品・プランごとの提案状況と成果を可視化する新機能「提案オブジェクト」を提供",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "PAY ID の通知配信基盤をつくりました 〜1 通ずつ「送った」と言える仕組みと、AI で書けるテンプレート〜",
-          "source": "Base Developer Blog",
-          "trust_score": 7.0
-        },
-        {
-          "title": "SailPoint、2027年のアイデンティティ セキュリティ動向予測を発表 法的基準、経営陣の説明責任、AIエージェントの意図が企業のあり方を再定義しガバナンスのないエージェント型AIの時代は終焉へ",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        }
-      ]
-    },
     {
       "name": "episode_エージェント おすすめ_20261218",
       "theme": "エージェント おすすめ",
@@ -57,124 +12,94 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "FOLIOが上場 甲斐社長「AI×資産運用のパイオニア目指す」",
-          "source": "Nikkei Shimbun",
-          "trust_score": 9.7
+          "title": "Arm株が本日急騰している理由とは",
+          "source": "Investing- Fx",
+          "trust_score": 6.0
         },
         {
-          "title": "1/17（日）に、日本最大規模の医学生向け研修病院合同説明会「レジナビフェア2027中国・四国」を開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "スカイマーク、拡大路線見直し31機体制 新中期計画は独立維持で国内線集中「筋肉質経営」(Aviation Wire)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Gemini in Chrome、依頼に応じてスキルを自動選択、参照ファイルの組み込みにも対応 ——サイドパネルのチャットでスキルの作成も可能に",
-          "source": "Gijutsu Hyohron Company",
+          "title": "「ブラウザを開かずに障害調査」ってどういうこと？～New Relic Ground Truth CLI入門～",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "サイバー攻撃対策に『テトリス』が有効？AIがゲームに気を取られ目的を見失う模様ｗｗｗ",
-          "source": "Livedoor Blog",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「AIは難しそう」が「面白い！」に変わる、大人のための特別授業。GenAIの國吉啓介氏が、生成AIからAIエージェントまでを一気に整理＜イプロスAI 2027 冬・1/29・聴講無料＞",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "クラウドワークスグループのシューマツワーカーの人材マッチング事業におけるLLMO対策をipeが支援│AIO／LLMO分析・対策ツール「AKARUMI」を活用",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 比較_20261218",
-      "theme": "MCP 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "ローカルLLMで生成AIを“使う側”から“選び・活かす側”へ！1/12（火）無料セミナー「ローカルLLM導入・活用講座」を開催!!",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "生成AIが語る自社の記録を、何度も使えるデータにする「AI Brand Archive」を提供開始。10以上のAIを同じ条件で比較",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AX化する業務工程がひと目でわかる BPO-AX SaaS「マニュアルスタジオ」を提供開始 ～社内情報をAIがマニュアル化、工程分解しフローチャート化、AIに任せる工程と想定効果を示す～",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+          "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "AIO/LLMO分析・対策ツール「AKARUMI」、ChatGPT・ClaudeなどのAIと接続する「MCPサーバー」の正式提供を開始｜課題抽出・施策立案からサイトへの施策実装までをAI上でつなぎこみ",
+          "title": "AIエージェントの隠蔽力、監視AIの検知力も向上―METRが491組のタスクで比較",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIエージェントを増やすとどこまで速くなるか―アンソロピックが顕微鏡観察やモデル学習で検証",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "株式会社HelloCloud、LLM推論API「ZDR router」で、「DeepSeek V4.1 Flash 1214 Uncensored」のキャッシュ読取単価を75%引き下げ",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "『AI×ファイナンス／AI金融白書2027』 発刊のお知らせ",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "MCP対応の国産アクセス解析ツール「QA ZERO」、新版3.3.0.0をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "ユアンバオ、2026年第3四半期に好調な成長を記録も株価は時間外で小幅安",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
         }
       ]
     },
     {
-      "name": "episode_思想 ランキング_20261218",
-      "theme": "思想 ランキング",
+      "name": "episode_バイブコーディング 比較_20261218",
+      "theme": "バイブコーディング 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "「嫌だって言ったのに」12歳で妊娠。相手を尋ねても口を閉ざし怯える娘に、苦悩する家族の決断【著者に聞く】",
-          "source": "Lettuce Club",
-          "trust_score": 7.0
-        },
-        {
-          "title": "科学技術立国の近未来ビジョンとは？ 中国発テック投資会社の創立者が紡ぐ人類史(GLOBE＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "今日の運勢 12月18日（金）「12星座占いランキング」第1位は射手座（いて座）！ あなたの星座は何位？(TOKYO FM＋)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【2026年調査】「推し芸人ランキング」総合部門！ 2位「オードリー」を抑えた1位は？",
-          "source": "All Abou",
+          "title": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証",
+          "source": "Gmo Developers",
           "trust_score": 7.5
         },
         {
-          "title": "消費税減税関連法案が成立…約10ヵ月の議論で浮き彫りになった「財源問題」と今後の課題(THE GOLD ONLINE（ゴールドオンライン）)",
-          "source": "Yahoo Japan",
+          "title": "“人じゃなくAIが使うための”ゲームエンジン「Talos Engine」発表。AI目線での使い勝手に全振り、開発速度2〜3倍をアピール",
+          "source": "Automaton",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ 理由_20261218",
+      "theme": "バイブコーディング おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "2027年の「GTA6」に何を期待すべきか？",
+          "source": "Ign Japan",
+          "trust_score": 9.7
+        },
+        {
+          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "もっとも役に立たないトリプルモニター環境が、仕事とスマートホームを快適にしたワケ",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「Japan CDO of the Year 2026」受賞者決定",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
-        },
-        {
-          "title": "VTuber40名が侠客となって江湖を駆けた2週間！『風燕伝：Where Winds Meet』のVTuberイベント「風燕伝 VTuber武侠伝」開催！",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "12月18日開催、経営陣への提言に挑む28卒向け「1Day特別選考」",
-          "source": "Pr Times",
-          "trust_score": 8.0
         }
       ]
     }
