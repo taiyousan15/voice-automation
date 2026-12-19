@@ -1,11 +1,76 @@
 {
-  "generated_at": "2026-12-19T00:13:39.701334",
+  "generated_at": "2026-12-19T03:53:31.053998",
   "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_バイブコーディング 方法_20261219",
-      "theme": "バイブコーディング 方法",
+      "name": "episode_skill 方法_20261219",
+      "theme": "skill 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "推薦入試情報プラットフォーム「未来図」、明豊高等学校と進路指導体制の強化に向けて連携",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
+          "source": "4gamer.net",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 方法_20261219",
+      "theme": "MCP 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "【11月資本業務提携サマリー】ゆうちょ銀行、松井証券に2割出資｜出光興産はKeePer技研の2位株主に",
+          "source": "Zuu Online",
+          "trust_score": 7.5
+        },
+        {
+          "title": "『NAVITIME API』、AI共通規格「MCP」に対応…生成AIから経路探索エンジンを利用可能に",
+          "source": "Response",
+          "trust_score": 7.5
+        },
+        {
+          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027(レスポンス)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027",
+          "source": "Response",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ_20261219",
+      "theme": "バイブコーディング おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -27,6 +92,11 @@
           "trust_score": 7.5
         },
         {
+          "title": "【神機能】Muse「スペース」が凄い…話すだけで「自分専用アプリ」が完成する実力(ビジネス＋IT)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
           "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
           "source": "Gmo Developers",
           "trust_score": 7.5
@@ -40,146 +110,51 @@
           "title": "AI×ソロプレナー｜元LINEヤフー会長 川邊健太郎氏らが登壇する「第1回ソロプレナーサミット 2027」を1月11日に開催",
           "source": "Pr Times",
           "trust_score": 8.0
-        },
-        {
-          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-          "source": "産経ニュース",
-          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_思想 比較_20261219",
-      "theme": "思想 比較",
+      "name": "episode_エージェント 比較_20261219",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "高機能シャープペン全盛の今、あえての“ド直球”。芯40本内蔵のサンスター文具「シンドバット」が示す「本当の便利さ」(GetNavi web)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "米国株が急騰。うれしくてMuseで株価チャートをキャラクター化しました",
+          "source": "Gizmodo",
+          "trust_score": 7.0
         },
         {
-          "title": "新型ホンダ ZR-V e:HEVクロスツーリングは泥臭さゼロ！ 走りはプレミアム！(GQ JAPAN)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "韓国の名匠、イ・チャンドン監督作『もしもの愛』がゴールデン・グローブ受賞に近い5つの理由",
-          "source": "Vogue",
-          "trust_score": 7.5
-        },
-        {
-          "title": "2026年アパレル業界の採用動向 全体は緩やかに増加も、リユース企業はコロナ禍前から68％増",
-          "source": "Fashion Snap",
+          "title": "ノエトラ、AIモデル開発前倒し達成 性能は米中の25年一部モデル上回る",
+          "source": "Nikkei Shimbun",
           "trust_score": 9.7
         },
         {
-          "title": "【調査レポート】既存クライアントの50％が「AIを活用して営業業務が楽になった」と回答",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【調査レポート】既存クライアントの50％が「AIを活用して営業業務が楽になった」と回答",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "池尻大橋のワンルームにて、耳に残るは思い出の曲 『五十年目の両想い』／新堂冬樹",
-          "source": "日刊spa! | 働く世代のホンネ情報",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 ランキング_20261219",
-      "theme": "思想 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "森口博子の超ミニ丈姿に「これ、見えちゃいませんか？」「峰不二子みたい」ファン悶絶",
-          "source": "Buzzfeed",
-          "trust_score": 7.5
-        },
-        {
-          "title": "イワンコフの名言ランキング! 奇跡を信じる女王の変な語尾がクセになる!!",
+          "title": "AI需要で売上高4.7倍、Micronの2027会計年度第1四半期決算は636億ドルで過去最高を更新",
           "source": "Mynavi News",
           "trust_score": 8.5
         },
         {
-          "title": "アニメ化してほしいライトノベル・小説は？ 3位「グリムコネクト」、2位「不死探偵・冷堂紅葉」、1位は今年書籍化されたSFアクション！＜26年下半期版＞",
-          "source": "アニメ！アニメ！",
-          "trust_score": 7.0
-        },
-        {
-          "title": "5人の子どもを育てる辻希美が明かす！リアルな出産＆子育て奮闘記に、意外な反抗期＆離婚危機トークも【おかべろ】",
-          "source": "みよか −関西のええとこ、知って”みよか",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「楓ネーム」「実りの秋ネーム」が人気！ 2026年11月生まれの赤ちゃん《名前ランキング》女の子の1位は？(オトナンサー)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "クリスマスや年末年始を彩るワインギフトを。オーストラリアワイン専門店「G'day Wine」がAmazon冬ギフトセールに参加！",
+          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "うぉぉ〜！！この一杯を待ってた！【幸楽苑】ガチ勢も歓喜の叫び「ハマりすぎてやばい…」「ガツンと鬼ウマ」大当たり2選",
-          "source": "Yomuno",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_マーケティング戦略 おすすめ 理由_20261219",
-      "theme": "マーケティング戦略 おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "“自動車史の常識を覆す”1台…スズキ新型“軽ワゴン”「e SKY」！ 「軽とは思えない」上質すぎる実力とは",
-          "source": "Car News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "kubell、株式会社Acsportをグループ会社化",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "シクミ、イシンと業務提携 ～イシンの経営者ネットワークを通じて、不動産業界向けAI導入支援を紹介～",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "シャンプーの購入価格は『1,000円未満』が46.7%で最多！ |「BEAUTY INSIGHTS JOURNAL」＃6「ヘアケア購買」に関する調査",
+          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "ヘアケア購買に関する調査｜株式会社PA Communication × 株式会社ネオマーケティングによる「BEAUTY INSIGHTS JOURNAL」＃6",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "関西圏の高校生が株式会社ノーリツのリアルな経営課題に挑戦！ “おふろキャンセル界隈”など「お風呂」をテーマに新規事業を立案",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "関西圏の高校生が株式会社ノーリツのリアルな経営課題に挑戦！ “おふろキャンセル界隈”など「お風呂」をテーマに新規事業を立案",
+          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
+          "trust_score": 6.5
+        },
+        {
+          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
