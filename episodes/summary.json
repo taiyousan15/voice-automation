@@ -1,105 +1,160 @@
 {
-  "generated_at": "2026-12-18T03:57:26.794972",
-  "total_episodes": 3,
+  "generated_at": "2026-12-19T03:53:31.053998",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261218",
-      "theme": "エージェント おすすめ",
+      "name": "episode_skill 方法_20261219",
+      "theme": "skill 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Arm株が本日急騰している理由とは",
-          "source": "Investing- Fx",
-          "trust_score": 6.0
+          "title": "推薦入試情報プラットフォーム「未来図」、明豊高等学校と進路指導体制の強化に向けて連携",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "「ブラウザを開かずに障害調査」ってどういうこと？～New Relic Ground Truth CLI入門～",
-          "source": "Serverworks Corporation",
+          "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
+          "source": "4gamer.net",
           "trust_score": 7.5
-        },
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 方法_20261219",
+      "theme": "MCP 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
         {
-          "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIエージェントの隠蔽力、監視AIの検知力も向上―METRが491組のタスクで比較",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "AIエージェントを増やすとどこまで速くなるか―アンソロピックが顕微鏡観察やモデル学習で検証",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "株式会社HelloCloud、LLM推論API「ZDR router」で、「DeepSeek V4.1 Flash 1214 Uncensored」のキャッシュ読取単価を75%引き下げ",
+          "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "ユアンバオ、2026年第3四半期に好調な成長を記録も株価は時間外で小幅安",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
+          "title": "【11月資本業務提携サマリー】ゆうちょ銀行、松井証券に2割出資｜出光興産はKeePer技研の2位株主に",
+          "source": "Zuu Online",
+          "trust_score": 7.5
+        },
+        {
+          "title": "『NAVITIME API』、AI共通規格「MCP」に対応…生成AIから経路探索エンジンを利用可能に",
+          "source": "Response",
+          "trust_score": 7.5
+        },
+        {
+          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027(レスポンス)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027",
+          "source": "Response",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_バイブコーディング 比較_20261218",
-      "theme": "バイブコーディング 比較",
+      "name": "episode_バイブコーディング おすすめ_20261219",
+      "theme": "バイブコーディング おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証",
+          "title": "【協賛レポート・中編】Designship 2026｜共創とリフレーミングから考える、不確実な時代のデザイン",
           "source": "Gmo Developers",
           "trust_score": 7.5
         },
         {
-          "title": "“人じゃなくAIが使うための”ゲームエンジン「Talos Engine」発表。AI目線での使い勝手に全振り、開発速度2〜3倍をアピール",
-          "source": "Automaton",
+          "title": "【AIエージェント博 2026】最新動向と社会実装の双方に触れる2日間をレポート",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+          "source": "Itmedia",
           "trust_score": 7.5
+        },
+        {
+          "title": "【神機能】Muse「スペース」が凄い…話すだけで「自分専用アプリ」が完成する実力(ビジネス＋IT)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIエージェントは「ルールを知らない優秀な新人」 思わぬ情報漏洩を防ぐための権限設計",
+          "source": "Logmi",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI×ソロプレナー｜元LINEヤフー会長 川邊健太郎氏らが登壇する「第1回ソロプレナーサミット 2027」を1月11日に開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_バイブコーディング おすすめ 理由_20261218",
-      "theme": "バイブコーディング おすすめ 理由",
+      "name": "episode_エージェント 比較_20261219",
+      "theme": "エージェント 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "2027年の「GTA6」に何を期待すべきか？",
-          "source": "Ign Japan",
-          "trust_score": 9.7
-        },
-        {
-          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-          "source": "産経ニュース",
+          "title": "米国株が急騰。うれしくてMuseで株価チャートをキャラクター化しました",
+          "source": "Gizmodo",
           "trust_score": 7.0
         },
         {
-          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-          "source": "Itmedia",
-          "trust_score": 7.5
+          "title": "ノエトラ、AIモデル開発前倒し達成 性能は米中の25年一部モデル上回る",
+          "source": "Nikkei Shimbun",
+          "trust_score": 9.7
         },
         {
-          "title": "もっとも役に立たないトリプルモニター環境が、仕事とスマートホームを快適にしたワケ",
-          "source": "Lifehacker",
-          "trust_score": 7.5
+          "title": "AI需要で売上高4.7倍、Micronの2027会計年度第1四半期決算は636億ドルで過去最高を更新",
+          "source": "Mynavi News",
+          "trust_score": 8.5
         },
         {
-          "title": "「Japan CDO of the Year 2026」受賞者決定",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
