@@ -1,115 +1,50 @@
 {
-  "generated_at": "2026-12-19T03:53:31.053998",
-  "total_episodes": 4,
+  "generated_at": "2026-12-19T23:48:25.717461",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 方法_20261219",
-      "theme": "skill 方法",
+      "name": "episode_占い おすすめ_20261219",
+      "theme": "占い おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "推薦入試情報プラットフォーム「未来図」、明豊高等学校と進路指導体制の強化に向けて連携",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "カラバオ杯4強進出も45日間で14試合の過密日程…C・パレス指揮官が苛立ち「まさに大惨事」",
+          "source": "サッカーキング",
+          "trust_score": 7.0
         },
         {
-          "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
-          "source": "4gamer.net",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 方法_20261219",
-      "theme": "MCP 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【11月資本業務提携サマリー】ゆうちょ銀行、松井証券に2割出資｜出光興産はKeePer技研の2位株主に",
-          "source": "Zuu Online",
-          "trust_score": 7.5
-        },
-        {
-          "title": "『NAVITIME API』、AI共通規格「MCP」に対応…生成AIから経路探索エンジンを利用可能に",
-          "source": "Response",
-          "trust_score": 7.5
-        },
-        {
-          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027(レスポンス)",
+          "title": "重度の感染症で目も開きづらくなっていた仔猫… 保護団体で治療を受け「目や鼻がきれいになって体力も回復」し里親を待つ現在(LIMO)",
           "source": "Yahoo Japan",
           "trust_score": 9.2
         },
         {
-          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027",
-          "source": "Response",
-          "trust_score": 7.0
-        },
-        {
-          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング おすすめ_20261219",
-      "theme": "バイブコーディング おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【協賛レポート・中編】Designship 2026｜共創とリフレーミングから考える、不確実な時代のデザイン",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【AIエージェント博 2026】最新動向と社会実装の双方に触れる2日間をレポート",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【神機能】Muse「スペース」が凄い…話すだけで「自分専用アプリ」が完成する実力(ビジネス＋IT)",
+          "title": "30代販売員が「シェーディングとブロンザーの違い」を半顔メイクで解説→左右を見比べると……ガラリと変わる印象に「わかりやすい！」(LIMO)",
           "source": "Yahoo Japan",
           "trust_score": 9.2
         },
         {
-          "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
-          "source": "Gmo Developers",
+          "title": "介護保険制度を空洞化させないために今しなければならないこと／小島美里氏（「暮らしネット・えん」代表理事）(ビデオニュース・ドットコム)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【ボクシング】輪島功一氏の孫・磯谷広太、5回TKO勝ちで祖父に続く全日本新人王獲得 リング上から母に感謝「本当に大好きです」",
+          "source": "Sanspo",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【AI予想・朝日杯FS】今年の2歳王者決定戦は波乱の予感!? 人気薄でも侮れない人工知能の本命馬とは",
+          "source": "Netkeiba",
           "trust_score": 7.5
         },
         {
-          "title": "AIエージェントは「ルールを知らない優秀な新人」 思わぬ情報漏洩を防ぐための権限設計",
-          "source": "Logmi",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AI×ソロプレナー｜元LINEヤフー会長 川邊健太郎氏らが登壇する「第1回ソロプレナーサミット 2027」を1月11日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "「自分の心が『よくやった』と言える人生に」。他人からの期待と自分らしさの葛藤を卒業して【西村宏堂さん2027年の願い】(webマガジン mi-mollet)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         }
       ]
     },
@@ -122,19 +57,59 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "米国株が急騰。うれしくてMuseで株価チャートをキャラクター化しました",
-          "source": "Gizmodo",
+          "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "アンソロピック、Claudeが見いだした生物学の仮説270件を公開―検証に最大1億ドル",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "ノエトラ、AIモデル開発前倒し達成 性能は米中の25年一部モデル上回る",
-          "source": "Nikkei Shimbun",
-          "trust_score": 9.7
+          "title": "GitHub Next、形式検証を支援する「PDD Kit」をMITライセンスで公開 ――コードが仕様どおりに動くことをAIエージェントが証明し、仕様が開発者の意図に沿っているかも確認",
+          "source": "Gijutsu Hyohron Company",
+          "trust_score": 7.5
         },
         {
-          "title": "AI需要で売上高4.7倍、Micronの2027会計年度第1四半期決算は636億ドルで過去最高を更新",
-          "source": "Mynavi News",
-          "trust_score": 8.5
+          "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI に書かせるなら、言語ごと自分で作る ── Rust 並みに速い自作言語 Azwright",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIにNew Relicを聞いてみる～MCPで過去のノートブックと計測の抜けを探す～",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "米国株が急騰。うれしくてMuseで株価チャートをキャラクター化しました",
+          "source": "Gizmodo",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント ランキング_20261219",
+      "theme": "エージェント ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIモデリングもできる無償3D CADの話題が首位に！ 2026年の人気記事TOP10(MONOist)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "「ルーター2台が不要だった」「エンジニア不要論は昔話」 AI時代に変わるIT現場の常識",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.0
         },
         {
           "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
@@ -142,19 +117,104 @@
           "trust_score": 8.0
         },
         {
-          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
+          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【独自調査】AIがおすすめする名古屋駅のホテル、1位は「三井ガーデンホテル名古屋プレミア」｜上位2施設は1ポイント差の接戦に！",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "UiPath、Everest Group社の「Process Orchestration Products PEAK Matrix(R) Assessment 2026」リーダーとスターパフォーマーに認定",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
+          "title": "企業人事の役割は「雇用の管理」から「企業ケイパビリティの管理」へ。ランスタッド、AI時代の人事部門の役割を分析したグローバル調査を発表",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP ランキング_20261219",
+      "theme": "MCP ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AI議事録「Rimo」初のハードウェア。カード型AIボイスレコーダー「Rimo Recorder」を16,800円で発売",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "AIを替えても、同じ記憶から続きを始める。人とAIが共有する記憶プラットフォーム「Kagura AI（カグラエーアイ）」を正式公開",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」のDo&Do. 株式会社、2027年1月開始「無料オンラインAIセミナー」開催直前案内を公開。新公開「ChatGPT 公式プラグイン」実演をプログラム追加",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【事例紹介】SRJ、Questetraで小さな業務改善から約100アプリの全社基盤へ",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "ローカルLLMで生成AIを“使う側”から“選び・活かす側”へ！1/12（火）無料セミナー「ローカルLLM導入・活用講座」を開催!!",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code おすすめ_20261219",
+      "theme": "Claude Code おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "『異世界キッチン』の世界が協力クッキングゲームに！新作スマホゲーム『ごちそうギルド』12月15日配信開始",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 6.5
         },
         {
-          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "title": "建設会社の社員向け生成AI研修「Claude Code研修」、12月に第3回以降のカリキュラムを改訂。実習ごとに建設業の見本の業務か自社の業務かを選び、全5回で業務1本を自動化まで仕上げる",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった(ライフハッカー・ジャパン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Claudeに3万2000件の音楽再生履歴を渡したら、自分の好みがもっとよくわかった",
+          "source": "Lifehacker",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【12/23〜26限定】会員制の「焼かない焼肉屋」『29ON 新宿』がクリスマス限定コースを提供！前菜・デザート・日本酒が特別仕様に",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AIツール代は月約6万〜7万円…AI歴約4年で行き着いた、Claude CodeとCodexに月200ドルずつの課金の内訳(みんかぶマガジン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
+          "source": "Pr Times",
+          "trust_score": 8.5
         }
       ]
     }
