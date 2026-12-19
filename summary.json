@@ -1,105 +1,185 @@
 {
-  "generated_at": "2026-12-18T03:57:26.794972",
-  "total_episodes": 3,
+  "generated_at": "2026-12-19T00:13:39.701334",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261218",
-      "theme": "エージェント おすすめ",
+      "name": "episode_バイブコーディング 方法_20261219",
+      "theme": "バイブコーディング 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Arm株が本日急騰している理由とは",
-          "source": "Investing- Fx",
-          "trust_score": 6.0
-        },
-        {
-          "title": "「ブラウザを開かずに障害調査」ってどういうこと？～New Relic Ground Truth CLI入門～",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIエージェントの隠蔽力、監視AIの検知力も向上―METRが491組のタスクで比較",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "AIエージェントを増やすとどこまで速くなるか―アンソロピックが顕微鏡観察やモデル学習で検証",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "株式会社HelloCloud、LLM推論API「ZDR router」で、「DeepSeek V4.1 Flash 1214 Uncensored」のキャッシュ読取単価を75%引き下げ",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "ユアンバオ、2026年第3四半期に好調な成長を記録も株価は時間外で小幅安",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング 比較_20261218",
-      "theme": "バイブコーディング 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "Mac Studio（96GBメモリ）で5つのローカルLLMを検証",
+          "title": "【協賛レポート・中編】Designship 2026｜共創とリフレーミングから考える、不確実な時代のデザイン",
           "source": "Gmo Developers",
           "trust_score": 7.5
         },
         {
-          "title": "“人じゃなくAIが使うための”ゲームエンジン「Talos Engine」発表。AI目線での使い勝手に全振り、開発速度2〜3倍をアピール",
-          "source": "Automaton",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング おすすめ 理由_20261218",
-      "theme": "バイブコーディング おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+          "title": "【AIエージェント博 2026】最新動向と社会実装の双方に触れる2日間をレポート",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
         {
-          "title": "2027年の「GTA6」に何を期待すべきか？",
-          "source": "Ign Japan",
-          "trust_score": 9.7
+          "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIエージェントは「ルールを知らない優秀な新人」 思わぬ情報漏洩を防ぐための権限設計",
+          "source": "Logmi",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AI×ソロプレナー｜元LINEヤフー会長 川邊健太郎氏らが登壇する「第1回ソロプレナーサミット 2027」を1月11日に開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
           "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
           "source": "産経ニュース",
           "trust_score": 7.0
-        },
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 比較_20261219",
+      "theme": "思想 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
         {
-          "title": "AIは税理士事務所の仕事を奪うのか？ 業務システムを自作した税理士の答え",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "もっとも役に立たないトリプルモニター環境が、仕事とスマートホームを快適にしたワケ",
-          "source": "Lifehacker",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「Japan CDO of the Year 2026」受賞者決定",
-          "source": "Infoseek Japan",
+          "title": "高機能シャープペン全盛の今、あえての“ド直球”。芯40本内蔵のサンスター文具「シンドバット」が示す「本当の便利さ」(GetNavi web)",
+          "source": "Yahoo Japan",
           "trust_score": 9.2
+        },
+        {
+          "title": "新型ホンダ ZR-V e:HEVクロスツーリングは泥臭さゼロ！ 走りはプレミアム！(GQ JAPAN)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "韓国の名匠、イ・チャンドン監督作『もしもの愛』がゴールデン・グローブ受賞に近い5つの理由",
+          "source": "Vogue",
+          "trust_score": 7.5
+        },
+        {
+          "title": "2026年アパレル業界の採用動向 全体は緩やかに増加も、リユース企業はコロナ禍前から68％増",
+          "source": "Fashion Snap",
+          "trust_score": 9.7
+        },
+        {
+          "title": "【調査レポート】既存クライアントの50％が「AIを活用して営業業務が楽になった」と回答",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【調査レポート】既存クライアントの50％が「AIを活用して営業業務が楽になった」と回答",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "池尻大橋のワンルームにて、耳に残るは思い出の曲 『五十年目の両想い』／新堂冬樹",
+          "source": "日刊spa! | 働く世代のホンネ情報",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 ランキング_20261219",
+      "theme": "思想 ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "森口博子の超ミニ丈姿に「これ、見えちゃいませんか？」「峰不二子みたい」ファン悶絶",
+          "source": "Buzzfeed",
+          "trust_score": 7.5
+        },
+        {
+          "title": "イワンコフの名言ランキング! 奇跡を信じる女王の変な語尾がクセになる!!",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "アニメ化してほしいライトノベル・小説は？ 3位「グリムコネクト」、2位「不死探偵・冷堂紅葉」、1位は今年書籍化されたSFアクション！＜26年下半期版＞",
+          "source": "アニメ！アニメ！",
+          "trust_score": 7.0
+        },
+        {
+          "title": "5人の子どもを育てる辻希美が明かす！リアルな出産＆子育て奮闘記に、意外な反抗期＆離婚危機トークも【おかべろ】",
+          "source": "みよか −関西のええとこ、知って”みよか",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「楓ネーム」「実りの秋ネーム」が人気！ 2026年11月生まれの赤ちゃん《名前ランキング》女の子の1位は？(オトナンサー)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "クリスマスや年末年始を彩るワインギフトを。オーストラリアワイン専門店「G'day Wine」がAmazon冬ギフトセールに参加！",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "うぉぉ〜！！この一杯を待ってた！【幸楽苑】ガチ勢も歓喜の叫び「ハマりすぎてやばい…」「ガツンと鬼ウマ」大当たり2選",
+          "source": "Yomuno",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_マーケティング戦略 おすすめ 理由_20261219",
+      "theme": "マーケティング戦略 おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "“自動車史の常識を覆す”1台…スズキ新型“軽ワゴン”「e SKY」！ 「軽とは思えない」上質すぎる実力とは",
+          "source": "Car News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "kubell、株式会社Acsportをグループ会社化",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "シクミ、イシンと業務提携 ～イシンの経営者ネットワークを通じて、不動産業界向けAI導入支援を紹介～",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "シャンプーの購入価格は『1,000円未満』が46.7%で最多！ |「BEAUTY INSIGHTS JOURNAL」＃6「ヘアケア購買」に関する調査",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "ヘアケア購買に関する調査｜株式会社PA Communication × 株式会社ネオマーケティングによる「BEAUTY INSIGHTS JOURNAL」＃6",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "関西圏の高校生が株式会社ノーリツのリアルな経営課題に挑戦！ “おふろキャンセル界隈”など「お風呂」をテーマに新規事業を立案",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "関西圏の高校生が株式会社ノーリツのリアルな経営課題に挑戦！ “おふろキャンセル界隈”など「お風呂」をテーマに新規事業を立案",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
         }
       ]
     }
