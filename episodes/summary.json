@@ -1,61 +1,91 @@
 {
-  "generated_at": "2026-12-19T03:53:31.053998",
-  "total_episodes": 4,
+  "generated_at": "2026-12-20T03:41:33.622849",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 方法_20261219",
-      "theme": "skill 方法",
+      "name": "episode_MCP おすすめ_20261220",
+      "theme": "MCP おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "無料でやることリストを管理できる「OpenTodo」、iOS・AndroidアプリやWindows・macOS・LinuxのPWAに対応しオフライン起動・複数ユーザー同期・セルフホスト可能",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do.; 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "AI に書かせるなら、言語ごと自分で作る ── Rust 並みに速い自作言語 Azwright",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "PQShield、エンタープライズ領域での耐量子計算機暗号レジリエンスに対する前例のない需要を受け、「PQInsight」のアーリーアクセスを延長",
+          "source": "Prニュースワイヤー",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIにNew Relicを聞いてみる～MCPで過去のノートブックと計測の抜けを探す～",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ 理由_20261220",
+      "theme": "skill おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「牛は神聖な動物なのに…」ヒンドゥー教徒のネパール人が“すき家”で2年半バイトを続けられた理由「初日は絶望しました」(SPA!)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "「牛は神聖な動物なのに…」ヒンドゥー教徒のネパール人が“すき家”で2年半バイトを続けられた理由「初日は絶望しました」",
+          "source": "日刊spa! | 働く世代のホンネ情報",
+          "trust_score": 7.5
+        },
         {
           "title": "推薦入試情報プラットフォーム「未来図」、明豊高等学校と進路指導体制の強化に向けて連携",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "本日配信の「Fate/EXTRA Record」体験版インプレッション。プロローグから第1回戦までが丸ごと楽しめる，“月の聖杯戦争”のプロローグ［プレイレポ］",
-          "source": "4gamer.net",
-          "trust_score": 7.5
+          "title": "推薦入試情報プラットフォーム「未来図」、明豊高等学校と進路指導体制の強化に向けて連携",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
         }
       ]
     },
     {
-      "name": "episode_MCP 方法_20261219",
-      "theme": "MCP 方法",
+      "name": "episode_MCP おすすめ 理由_20261220",
+      "theme": "MCP おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
-        {
-          "title": "AIパーソナルトレーナー「エアトレ」を展開するDo&Do. 株式会社、管理ツール「エアトレ.tool」の画面を刷新。予約一覧からカルテへの音声吹き込み、役割別ホーム、AI分析「MAI」に対応",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【11月資本業務提携サマリー】ゆうちょ銀行、松井証券に2割出資｜出光興産はKeePer技研の2位株主に",
-          "source": "Zuu Online",
-          "trust_score": 7.5
-        },
-        {
-          "title": "『NAVITIME API』、AI共通規格「MCP」に対応…生成AIから経路探索エンジンを利用可能に",
-          "source": "Response",
-          "trust_score": 7.5
-        },
-        {
-          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027(レスポンス)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "dSPACE、AI活用の開発・テスト手法を展示へ…CES 2027",
-          "source": "Response",
-          "trust_score": 7.0
-        },
         {
           "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
           "source": "Pr Times",
@@ -65,11 +95,21 @@
           "title": "AIパーソナルトレーナー「エアトレ」、声で相談しながら記録、相談、ポイント獲得できるリアルタイム音声通話とタイムライン型「AIフィード」をテスト版として公開。話すだけで毎日の習慣化を支援",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "IIJ SafousでAIエージェントのアクセスを制御してみた",
+          "source": "Internet Initiative Japan",
+          "trust_score": 9.7
+        },
+        {
+          "title": "freee、ChatGPTおよびdots上での2026年分確定申告向け連携機能を本日より順次提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_バイブコーディング おすすめ_20261219",
+      "name": "episode_バイブコーディング おすすめ_20261220",
       "theme": "バイブコーディング おすすめ",
       "status": "failed",
       "audio_url": null,
@@ -77,84 +117,59 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "【協賛レポート・中編】Designship 2026｜共創とリフレーミングから考える、不確実な時代のデザイン",
-          "source": "Gmo Developers",
+          "title": "ゲームが完成しなくてもいいゲームジャムを。インディーゲームの文化祭「MIxJAM SHIBUYA」が本気で作る“目的のない場所”とは［インタビュー］",
+          "source": "4gamer.net",
           "trust_score": 7.5
         },
         {
-          "title": "【AIエージェント博 2026】最新動向と社会実装の双方に触れる2日間をレポート",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【神機能】Muse「スペース」が凄い…話すだけで「自分専用アプリ」が完成する実力(ビジネス＋IT)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Claudeのお供にCursorを使ってた人の、Grok Buildへの向き合い方",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIエージェントは「ルールを知らない優秀な新人」 思わぬ情報漏洩を防ぐための権限設計",
-          "source": "Logmi",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AI×ソロプレナー｜元LINEヤフー会長 川邊健太郎氏らが登壇する「第1回ソロプレナーサミット 2027」を1月11日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "AIブームを支える中国バイブコーディングの中心地",
+          "source": "Wired.jp",
+          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_エージェント 比較_20261219",
-      "theme": "エージェント 比較",
+      "name": "episode_エージェント 活用_20261220",
+      "theme": "エージェント 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "米国株が急騰。うれしくてMuseで株価チャートをキャラクター化しました",
-          "source": "Gizmodo",
-          "trust_score": 7.0
-        },
-        {
-          "title": "ノエトラ、AIモデル開発前倒し達成 性能は米中の25年一部モデル上回る",
-          "source": "Nikkei Shimbun",
-          "trust_score": 9.7
-        },
-        {
-          "title": "AI需要で売上高4.7倍、Micronの2027会計年度第1四半期決算は636億ドルで過去最高を更新",
-          "source": "Mynavi News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "「CES2027徹底解説 AIが変える産業構造と日本企業の事業戦略」と題して、（株）電通 森 直樹氏によるセミナーを2027年1月27日(水)に開催!!",
+          "title": "メタのAIエージェント「Muse」に逆風―エージェント型コマースに残る信頼の壁",
           "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+          "source": "Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ガイドワイア・ソフトウェアCFO、44万4千ドル超の自社株を売却",
+          "source": "Investing- Fx",
           "trust_score": 6.5
         },
         {
-          "title": "【SAK University】年明け早々！進路決定に向けたオープンキャンパス｜保護者向け入試相談・高校3年生向け個別相談も実施｜年内合否発表の締切も案内",
+          "title": "株式会社dotD、データ社会推進協議会（DSA）の機関誌「DSA Report 2025-2026」に寄稿",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "米国務省、一部システムを停止―NASAや司法省に続きサイバー攻撃の疑い",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "アンソロピック、Claudeが見いだした生物学の仮説270件を公開―検証に最大1億ドル",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "ガイドワイア・ソフトウェア役員、約27万6,000ドル相当の株式を売却",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
         }
       ]
     }
