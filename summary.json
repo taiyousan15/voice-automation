@@ -1,31 +1,11 @@
 {
-  "generated_at": "2026-12-21T00:18:52.691153",
-  "total_episodes": 5,
+  "generated_at": "2026-12-21T03:59:04.130337",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP ランキング_20261221",
-      "theme": "MCP ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AIO/LLMO分析・対策ツール「AKARUMI」、プロンプトのAI検索需要を数値化する「AI検索スコア」を正式リリース｜AI検索での露出を推定することでより高精度なプロンプト設計が可能に",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【無料コード配布中】VideoProc Converter AI V9.0リリース~UI全面刷新で操作性向上！超Xmas無料コード配布特典開催中【Nintendo Switch 2当選チャンス有り】",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_skill おすすめ 理由_20261221",
-      "theme": "skill おすすめ 理由",
+      "name": "episode_skill おすすめ_20261221",
+      "theme": "skill おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -35,116 +15,6 @@
           "title": "Claude Code の Plugin Marketplace について学ぼう",
           "source": "Serverworks Corporation",
           "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 方法_20261221",
-      "theme": "哲学 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "アーノルド・シュワルツェネッガーが警告！ SNS上の危険な筋トレのトレンド4選と本当に効く方法(MEN’S CLUB)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "サンタクロースライダーが集結！益田－浜田間をツーリングしながら子供たちにクリスマスプレゼント（島根）(TSKさんいん中央テレビ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "まずは「歩幅を10センチ変えてみる」 身体に注意を向けることからはじまる『休み考』(AERA DIGITAL)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "HANAの新曲“I’m not the Villain”が配信とCDでリリ－ス、TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」オープニングテーマに決定 - ニュース",
-          "source": "Mikiki",
-          "trust_score": 7.0
-        },
-        {
-          "title": "アニメ「ダンダダン」映画化決定",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
-        },
-        {
-          "title": "HANA、TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」のオープニングテーマに決定！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "HANA、TVアニメ「マッシュル-MASHLE- 三魔対争神覚者最終試験編」のオープニングテーマに決定！",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_スピリチュアル 活用_20261221",
-      "theme": "スピリチュアル 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【2月9日(火)19:00～渋谷】CAMPFIRE代表・中島真氏が登壇！単発集客から脱却し、熱狂的なファンを育てる「コミュニティ設計×場づくり」講演会付き交流会を開催！！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【2月9日(火)19:00～渋谷】CAMPFIRE代表・中島真氏が登壇！単発集客から脱却し、熱狂的なファンを育てる「コミュニティ設計×場づくり」講演会付き交流会を開催！！",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント 比較_20261221",
-      "theme": "エージェント 比較",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "SUNNYDAY株式会社（SUNNYDAYINC.）が中華民国（台湾）の教育機関と人材協定締結へ",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "SUNNYDAY株式会社（SUNNYDAYINC.）が中華民国（台湾）の教育機関と人材協定締結へ",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "買い物を代行するAIも偽情報にだまされる──隠された指示で商品選びを誤るリスク | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
-          "source": "Forbes Japan Official Site",
-          "trust_score": 9.7
-        },
-        {
-          "title": "AIでホスティングがまさかの復活？ 「AIインフラ」から考えるITインフラ“次の一手”",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.5
-        },
-        {
-          "title": "メタ、Muse Realtime Voiceを開発者に公開―無音を含め毎分0.02ドル、委任した推論は別料金",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "株式会社HelloCloud、プロンプトを保存しないLLM推論API「ZDR router」で、100万トークンの入力に対応した「Muse-Glimmer-1.5-30B」を国内最速で提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
         }
       ]
     }
