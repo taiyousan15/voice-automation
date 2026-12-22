@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-21T03:59:04.130337",
+  "generated_at": "2026-12-22T05:35:35.328669",
   "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill おすすめ_20261221",
-      "theme": "skill おすすめ",
+      "name": "episode_skill 活用_20261222",
+      "theme": "skill 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Claude Code の Plugin Marketplace について学ぼう",
-          "source": "Serverworks Corporation",
+          "title": "CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話",
+          "source": "Gmo Developers",
           "trust_score": 7.5
         }
       ]
