@@ -1,10 +1,125 @@
 {
-  "generated_at": "2026-12-22T05:35:35.328669",
-  "total_episodes": 1,
+  "generated_at": "2026-12-23T01:10:47.555605",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 活用_20261222",
+      "name": "episode_マーケティング戦略 方法_20261223",
+      "theme": "マーケティング戦略 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "2027年はセルフケアを取り巻く制度が大きく変わる！エスエス製薬の元島陽子社長に聞く「今後のセルフケアのあり方」(＠ＤＩＭＥ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "パーソナルジムは、人で決まる。全国約1.3万施設を掲載する「ジムピタ」が初のアワードを創設。2026年グランプリに恵比寿・都立大学の「Mind_Body」を選出",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "[ニュースリリース]組織変更と人事異動について",
+          "source": "Yamaha Motor Company",
+          "trust_score": 7.0
+        },
+        {
+          "title": "組織変更と人事異動について",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "新サービス『Lancers Pro Brain』を開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "新サービス『Lancers Pro Brain』を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "界隈マーケのKEEN、「フレネミー」発話6.7万件を分析。褒め言葉が違和感に変わる瞬間とは？",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_スピリチュアル おすすめ_20261223",
+      "theme": "スピリチュアル おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIで社会主義、音もなく沈む中国経済、FRB議長は正しいか、次のキーパーソンは？など2027年の世界を読み解く『ISSUES 2027』ニューズウィーク日本版12/29・1/5合併号は好評発売中！",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "波は、何ら神秘的でない。しかし、じつに奥深い…波が「世界がかくある上で本質的な要素」と言えるわけ",
+          "source": "現代ビジネス | 講談社",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【エッセイ】苦しいほど好きになったのは、絶対に私を愛してくれない男だった(クーリエ・ジャポン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 活用_20261223",
+      "theme": "思想 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "温暖化を逆転させることってできるの？専門家5人に聞いてみた",
+          "source": "Gizmodo",
+          "trust_score": 7.0
+        },
+        {
+          "title": "色彩がつなぐ東西の美意識。香港藝術館「色彩の対話」で、ジュエリーと美術工芸が出会う(美術手帖)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "『旧西堀ローサ』全面活用は「現実的ではない」有識者会議が結論 将来的な“全面廃止”も検討課題に 新潟市(新潟ニュースNST)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "古いAndroidスマホが、私のPCデスクで一番便利なガジェットになった",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "『旧西堀ローサ』全面活用は「現実的ではない」有識者会議が結論 将来的な“全面廃止”も検討課題に 新潟市",
+          "source": "Fnnプライムオンライン",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【初開催】子どもたちの笑顔が地域の未来をつくる！大阪・泉南市と門真市で「わくわく子ども移動教室」クリスマス特別企画",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "高校生が実習で育てたクルマエビの販売 天草郡苓北町(TKUテレビ熊本)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 活用_20261223",
       "theme": "skill 活用",
       "status": "failed",
       "audio_url": null,
@@ -12,8 +127,8 @@
       "audio_duration": null,
       "articles": [
         {
-          "title": "CLAUDE.md とskillの効果、定量化できていますか？ SWE-bench 形式の課題で Claude Code の設定を測る CLI「passk」を作った話",
-          "source": "Gmo Developers",
+          "title": "AI × UX ライティングで考える、文章表現とスキルの育み方",
+          "source": "Digital Media Market Inside",
           "trust_score": 7.5
         }
       ]
