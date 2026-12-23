@@ -1,135 +1,50 @@
 {
-  "generated_at": "2026-12-23T01:10:47.555605",
-  "total_episodes": 4,
+  "generated_at": "2026-12-23T04:49:21.148031",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_マーケティング戦略 方法_20261223",
-      "theme": "マーケティング戦略 方法",
+      "name": "episode_エージェント おすすめ_20261223",
+      "theme": "エージェント おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "2027年はセルフケアを取り巻く制度が大きく変わる！エスエス製薬の元島陽子社長に聞く「今後のセルフケアのあり方」(＠ＤＩＭＥ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "パーソナルジムは、人で決まる。全国約1.3万施設を掲載する「ジムピタ」が初のアワードを創設。2026年グランプリに恵比寿・都立大学の「Mind_Body」を選出",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "[ニュースリリース]組織変更と人事異動について",
-          "source": "Yamaha Motor Company",
-          "trust_score": 7.0
-        },
-        {
-          "title": "組織変更と人事異動について",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
-        },
-        {
-          "title": "新サービス『Lancers Pro Brain』を開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "新サービス『Lancers Pro Brain』を開始",
+          "title": "上場企業の96.9%は、AIに何も意思表示していない 東証3,639社を全数調査、AIの学習を断るのは1.5%、案内を置く企業はその3倍",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "界隈マーケのKEEN、「フレネミー」発話6.7万件を分析。褒め言葉が違和感に変わる瞬間とは？",
+          "title": "AIに「解約ページのURL」を聞くと、半数が開けなかった 記憶で答えるAIを調査、誰でも取得できる未登録ドメインも25件",
           "source": "Pr Times",
           "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_スピリチュアル おすすめ_20261223",
-      "theme": "スピリチュアル おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
+        },
         {
-          "title": "AIで社会主義、音もなく沈む中国経済、FRB議長は正しいか、次のキーパーソンは？など2027年の世界を読み解く『ISSUES 2027』ニューズウィーク日本版12/29・1/5合併号は好評発売中！",
+          "title": "「年収の壁」をAIに聞くと、検索を使わないAIの86%が改正前の金額を回答 正しい「178万円」は75回中2回だけ",
           "source": "Pr Times",
-          "trust_score": 8.5
+          "trust_score": 8.0
         },
         {
-          "title": "波は、何ら神秘的でない。しかし、じつに奥深い…波が「世界がかくある上で本質的な要素」と言えるわけ",
-          "source": "現代ビジネス | 講談社",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【エッセイ】苦しいほど好きになったのは、絶対に私を愛してくれない男だった(クーリエ・ジャポン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 活用_20261223",
-      "theme": "思想 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "温暖化を逆転させることってできるの？専門家5人に聞いてみた",
-          "source": "Gizmodo",
-          "trust_score": 7.0
-        },
-        {
-          "title": "色彩がつなぐ東西の美意識。香港藝術館「色彩の対話」で、ジュエリーと美術工芸が出会う(美術手帖)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "『旧西堀ローサ』全面活用は「現実的ではない」有識者会議が結論 将来的な“全面廃止”も検討課題に 新潟市(新潟ニュースNST)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "古いAndroidスマホが、私のPCデスクで一番便利なガジェットになった",
+          "title": "「どこに保存するか」で悩まない。NASを導入したら、写真も動画もためらわず残せるようになった",
           "source": "Lifehacker",
           "trust_score": 7.5
         },
         {
-          "title": "『旧西堀ローサ』全面活用は「現実的ではない」有識者会議が結論 将来的な“全面廃止”も検討課題に 新潟市",
-          "source": "Fnnプライムオンライン",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【初開催】子どもたちの笑顔が地域の未来をつくる！大阪・泉南市と門真市で「わくわく子ども移動教室」クリスマス特別企画",
+          "title": "同じAIに同じ質問でも、日本と中国では答えの根拠が違った DeepSeekが日本のサイトを引用した回答は、日本から約6割、中国本土から約1割",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "高校生が実習で育てたクルマエビの販売 天草郡苓北町(TKUテレビ熊本)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 活用_20261223",
-      "theme": "skill 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI × UX ライティングで考える、文章表現とスキルの育み方",
-          "source": "Digital Media Market Inside",
+          "title": "EY-Parthenon、戦略、取引、変革を結びつけ、クライアントの新たな競争優位性の源泉を引き出す次世代AI搭載プラットフォーム「OneEdge」を発表",
+          "source": "Prニュースワイヤー",
           "trust_score": 7.5
+        },
+        {
+          "title": "1ページから1冊の作品へ。AI漫画制作ツール「D+クリエイタースタジオ」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     }
