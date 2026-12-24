@@ -1,50 +1,80 @@
 {
-  "generated_at": "2026-12-23T04:49:21.148031",
-  "total_episodes": 1,
+  "generated_at": "2026-12-24T04:54:27.484344",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261223",
-      "theme": "エージェント おすすめ",
+      "name": "episode_skill 方法_20261224",
+      "theme": "skill 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "上場企業の96.9%は、AIに何も意思表示していない 東証3,639社を全数調査、AIの学習を断るのは1.5%、案内を置く企業はその3倍",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIに「解約ページのURL」を聞くと、半数が開けなかった 記憶で答えるAIを調査、誰でも取得できる未登録ドメインも25件",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「年収の壁」をAIに聞くと、検索を使わないAIの86%が改正前の金額を回答 正しい「178万円」は75回中2回だけ",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「どこに保存するか」で悩まない。NASを導入したら、写真も動画もためらわず残せるようになった",
-          "source": "Lifehacker",
+          "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+          "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "同じAIに同じ質問でも、日本と中国では答えの根拠が違った DeepSeekが日本のサイトを引用した回答は、日本から約6割、中国本土から約1割",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "EY-Parthenon、戦略、取引、変革を結びつけ、クライアントの新たな競争優位性の源泉を引き出す次世代AI搭載プラットフォーム「OneEdge」を発表",
-          "source": "Prニュースワイヤー",
+          "title": "Kiroの基礎を学ぶために、Skill Builderを使ってみる",
+          "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "1ページから1冊の作品へ。AI漫画制作ツール「D+クリエイタースタジオ」を提供開始",
+          "title": "35～44歳管理職は「個のプロ」志向と本業を保った社外挑戦が上位。みらいワークス、管理職とプロ人材のキャリア観を比較調査",
           "source": "Pr Times",
           "trust_score": 8.0
+        },
+        {
+          "title": "GitLab、GitLab 19.7をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 活用_20261224",
+      "theme": "MCP 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "米Figureがロボ400台施設を開設 / AnthropicがAI依存の思考力低下を警告",
+          "source": "Logmi",
+          "trust_score": 7.5
+        },
+        {
+          "title": "自治体の公募前案件、LobbyAI MCPの併用で発見数がGPT単体の平均12.9倍に",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "日本のクレーンゲーム文化が香港を席巻！3年で11店舗へ急拡大 タイトーステーション MCP店を12月１8日グランドオープン",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "産学共同研究から生まれたAIエージェント対応M&A研究基盤を学術研究者に無償提供",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "コムチュア、「Pleasanter」インプリムとの連携を強化 散在する業務データを集約・整備し、AI活用による業務変革を実現",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "G空間情報センター、新たなAIアシスタントの提供を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担",
+          "source": "Rakus Company",
+          "trust_score": 7.5
         }
       ]
     }
