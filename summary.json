@@ -1,50 +1,315 @@
 {
-  "generated_at": "2026-12-23T04:49:21.148031",
-  "total_episodes": 1,
+  "generated_at": "2026-12-24T01:16:41.647978",
+  "total_episodes": 7,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ_20261223",
-      "theme": "エージェント おすすめ",
+      "name": "episode_哲学 ランキング_20261224",
+      "theme": "哲学 ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "上場企業の96.9%は、AIに何も意思表示していない 東証3,639社を全数調査、AIの学習を断るのは1.5%、案内を置く企業はその3倍",
+          "title": "新時代の営業を提案するEmooove、人事責任者向けフォーラム『INNOVATION LEADERS FORUM For HR 2027 winter』にBREXA SOLVIAの漆島 卓弥 氏が登壇",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "【INNISFREE】広報担当が選ぶ、2026年の美容トレンドを映す注目アイテム5選",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "AIに「解約ページのURL」を聞くと、半数が開けなかった 記憶で答えるAIを調査、誰でも取得できる未登録ドメインも25件",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「年収の壁」をAIに聞くと、検索を使わないAIの86%が改正前の金額を回答 正しい「178万円」は75回中2回だけ",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「どこに保存するか」で悩まない。NASを導入したら、写真も動画もためらわず残せるようになった",
-          "source": "Lifehacker",
+          "title": "【紅白2年連続出場】超人気アイドルの名曲が映し出す「令和のトレンド」とは？ TikTok火付け役の作曲家に聞いた - ビジネス教養としてのアイドル",
+          "source": "ダイヤモンド・オンライン",
           "trust_score": 7.5
         },
         {
-          "title": "同じAIに同じ質問でも、日本と中国では答えの根拠が違った DeepSeekが日本のサイトを引用した回答は、日本から約6割、中国本土から約1割",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "EY-Parthenon、戦略、取引、変革を結びつけ、クライアントの新たな競争優位性の源泉を引き出す次世代AI搭載プラットフォーム「OneEdge」を発表",
-          "source": "Prニュースワイヤー",
+          "title": "「楽な道より、険しい道を」 錦織圭から子どもたちへ、成長への助言",
+          "source": "朝日新聞デジタル",
           "trust_score": 7.5
         },
         {
-          "title": "1ページから1冊の作品へ。AI漫画制作ツール「D+クリエイタースタジオ」を提供開始",
+          "title": "「PICKLEBALL AWARDS JAPAN 2026」受賞結果を発表",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "「PICKLEBALL AWARDS JAPAN 2026」受賞結果を発表",
           "source": "Pr Times",
           "trust_score": 8.0
+        },
+        {
+          "title": "【新発売】手のひらサイズで、部屋いっぱいに宇宙の世界を。6種類の天体映像を楽しめる小型「星空プロジェクター」をBONZ楽天市場店にて販売開始",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_哲学 比較_20261224",
+      "theme": "哲学 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "『VIVANT』で話題の“核融合”、京大の研究室から企業価値1,000億円超へ 生みの親は「会社をつくるVC」",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【人気No.1】2026年もっとも売れたキャンピングカーは、ハイエースベース「Porta Genova（ポルタ・ジェノヴァ）」【トイファクトリー】",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "「味道 -MIDO-」、エースコック「だしの旨みで減塩」シリーズのリニューアルで、料理人と商品開発をつなぐディレクションを担当",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "触媒の役割分担で、アミノ酸誘導体の“左右”を作り分け―アルコールがあっても、狙った窒素原子を反応させる手法―",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "筑波大がJ内定会見、昨夏プロ入りの水戸FW内野航太郎ら6人が登壇…恒例の卒論テーマも発表",
+          "source": "Gexaka",
+          "trust_score": 7.5
+        },
+        {
+          "title": "1月3日 東海道新幹線 過去最大の混雑予想(ABEMA TIMES)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【サッカーコラム】J1C大阪、苦戦のトップチームとは反対に成果残したアカデミー 雨野SDが言及した成果と理想の「アイデンティティー」",
+          "source": "Sanspo",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code 活用_20261224",
+      "theme": "Claude Code 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Kiroの基礎を学ぶために、Skill Builderを使ってみる",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「バイトル」のディップは、AIエージェントでどう年間約3億円を削減したのか。導入の裏の失敗談と回避策を公開＜イプロスAI 2027 冬・1/29・聴講無料＞",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "アンソロピック、Claude Opus 5.6とSonnet 5.6を公開―コーディングと視覚・空間認識を強化",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "400万トークを扱える低コスト推論モデル「SubQ Savant 1.5」が登場",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Claude Codeの生みの親が「ソフトウェアのシンギュラリティ」に突入しつつあると指摘、AIによる開発が計画よりも速くなる時代に",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担",
+          "source": "Rakus Company",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「Python一択」が23％に増加、学生は「JS離れ」 2026年、Python開発現場はどう変わった？",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code 比較_20261224",
+      "theme": "Claude Code 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Anthropicの最先端内部AI「モデル4」は当初考えていた以上に嘘をつき不正行為を行い開発者から証拠を隠ぺいできるとMETRが公表、さらに発展した「モデル7」も同様の懸念事項あり",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【金融機関向け無料資料】生成AIを業務の流れに組み込むには？銀行・保険・証券など5業態の活用例と5つのリスク対策をまとめたガイドを公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Mistral 5 FlashとNanoを公開―Flashは公開時の独立評価で中国外のオープンウェイト首位",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "いまさら聞けないAIエージェント導入の進め方",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Opus 5.6・Sonnet 5.6 リリース！価格据え置きでFable 5.2級に",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を公開 ——Claudeの無料プランではSonnet 5.6がデフォルトに",
+          "source": "Gijutsu Hyohron Company",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ_20261224",
+      "theme": "バイブコーディング おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "『マイクラ』生みの親Notch氏の無料クラフトゲーム『santasfactory』公開。「AI拒絶」から一転、“バイブコーディング”で新作を出す",
+          "source": "Automaton",
+          "trust_score": 7.0
+        },
+        {
+          "title": "カメラを使わず、顔を向けた鉢植えから土の水分量を読み取る「GazeTags」【UIST 2026】",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "5年かけたゲームを模倣され「AIなら20分、あなたの5年は無駄」と煽られた開発者が悲しみの引退表明。相次ぐ誹謗中傷、もうゲーム作りを楽しめない",
+          "source": "Automaton",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Epic Games、利用規約の“AI学習禁止”条項に「ダブルスタンダード」との批判殺到。CEOは「深読みしすぎ」と反論",
+          "source": "Automaton",
+          "trust_score": 7.0
+        },
+        {
+          "title": "この10年、AI活用の最大のブレークスルーは何だったのか？ 『MITテクノロジーレビュー［日本版］』創刊10周年記念番組 【人工知能 後編 】12月22日配信",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_思想 比較_20261224",
+      "theme": "思想 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "全長4.4m「カローラクロス」サイズの新型“3列シート”モデルがスゴイ！ コンパクトSUV“約570km”試乗で分かったシトロエン「C3エアクロス」の実力とは",
+          "source": "Car News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "AIRPULSEの新アクティブスピーカー「A80V」の実力を探る！aptX HDのワイヤレス再生もチェック",
+          "source": "Phile Web",
+          "trust_score": 7.5
+        },
+        {
+          "title": "なぜ新スカイラインのデザインは過去に戻れたのか？ エスピノーサ体制で色濃くなった「NISSANの血」",
+          "source": "Business Insider",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ドラマ『フレネミーゲーム』篠田麻里子×徳井義実×真木よう子、撮影の裏側を語る「ドロドロ感はたまらない」",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "「1つも一番になれないのよ?!」息子に習い事漬けを強いたママ友から、大学受験後に届いた恐怖の電話【書評】(ダ・ヴィンチWeb)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【有馬記念】「プレッシャー感じてもらいましょう」ダノンデサイルの安田調教師が独特の言い回しで自信をアピール 共同会見",
+          "source": "Netkeiba",
+          "trust_score": 7.5
+        },
+        {
+          "title": "実写映画『ゼルダの伝説』の予告編が公開。え、ガノンドロフも一緒に冒険するの？",
+          "source": "Gizmodo",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 活用_20261224",
+      "theme": "エージェント 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "空間を整え、人を磨く。ホテルのブランド価値を高める新たなスタッフ研修を展開。スタッフのその一歩で変わるホテルの印象",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【東京・四谷】大晦日も元日も、江戸前鮨を。鮨こるりが12月28日から1月3日までの7日間、年末年始の特別営業を実施",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ヨークビル・アイブス、製品・資金調達の進展を受けアンソロピック株のアウトパフォームを維持",
+          "source": "Investing- Fx",
+          "trust_score": 6.5
+        },
+        {
+          "title": "シリーズ第５弾！『降臨SOUL〜蒼海ノ義旗〜』2027年4月上演！全キャスト決定！佐倉 初 主演、石田 三成役にびぃと。",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "第３回「Tokyo-NbSアクションアワード」受賞６団体が決定",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "アニメ『地球のラテール』第2シーズンの放送が決定！2027年3月、NHK Eテレにて放送予定",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "富大教育学部のFD研修会に登壇--教職員向けに、研究・事務・教育での生成AI活用を解説",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
         }
       ]
     }
