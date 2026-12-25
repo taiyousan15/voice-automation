@@ -1,11 +1,56 @@
 {
-  "generated_at": "2026-12-25T01:11:24.376891",
-  "total_episodes": 4,
+  "generated_at": "2026-12-25T04:40:54.444576",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261225",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
+      "name": "episode_エージェント おすすめ 理由_20261225",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "トラベルボイス記事の年間ランキング2026、今年1番読まれた記事は？",
+          "source": "Travel Voice",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AWS Security HubとAWS Continuumはどういう関係なのか ― インフラ層とアプリ層から整理する",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
+        },
+        {
+          "title": "河合郁人、重大コンプラ違反で契約解除 番組降板も",
+          "source": "スマートニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "株式会社ele&company;、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "株式会社ele&company、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "NTTデータ・ウェーブ、Sales Markerのインテントデータと営業AI、伴走支援で新規開拓を仕組み化し、有効商談数が年間約10件から約60件へ",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門_20261225",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -19,8 +64,8 @@
       ]
     },
     {
-      "name": "episode_バイブコーディング 活用_20261225",
-      "theme": "バイブコーディング 活用",
+      "name": "episode_バイブコーディング おすすめ_20261225",
+      "theme": "バイブコーディング おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -30,6 +75,16 @@
           "title": "ClearAIとNyx Foundation、企業向けAI研修とAI×セキュリティ事業で業務提携",
           "source": "Pr Times",
           "trust_score": 8.0
+        },
+        {
+          "title": "Windows 11フォトのギャラリー、主にAIエージェントが書いたWebアプリ。書き始めはClaude Code",
+          "source": "Joho No Todai",
+          "trust_score": 7.5
+        },
+        {
+          "title": "元LINEヤフー会長がAI起業 試行錯誤を語るサミット(FINDERS)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         },
         {
           "title": "実装して体感する『AIが買い物をする未来』",
@@ -50,91 +105,6 @@
           "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
-        },
-        {
-          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 方法_20261225",
-      "theme": "skill 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "外国籍人材のキャリア支援を手掛けるSKILL BATON代表 ケーシー・アミトが岩谷学園にて特別講演を実施",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "Kiroの基礎を学ぶために、Skill Builderを使ってみる",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "35～44歳管理職は「個のプロ」志向と本業を保った社外挑戦が上位。みらいワークス、管理職とプロ人材のキャリア観を比較調査",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "GitLab、GitLab 19.7をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_思想 おすすめ_20261225",
-      "theme": "思想 おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "アサヒ飲料に再成長の兆し サイバー攻撃によるシステム障害から一年 「本当に社員一人一人が頑張った」近藤社長が手応え語る(食品新聞)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "子育てを終えた49歳専業主婦。「私も何かしなくちゃ」と焦る日々を変えた、寝る前の15分間(OTONA SALONE)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "聖夜に捧げる祈り 宇都宮でクリスマスイブ礼拝(下野新聞デジタル)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "クリスマスイブで各地でイベント 街にぎわう／兵庫県(サンテレビ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "堀江貴文氏が会長の「CROSS FM」フリーアナなど21人の報酬を一方的に減額 公取委が再発防止を勧告 福岡・北九州市(TNCテレビ西日本)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "瀬名ちひろ、準ミス・ワールド2026日本代表に選出、9thシングル「モブプリンセス」配信開始",
-          "source": "Barks",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「一生売ってて欲しい」 セブンの“新登場ドリップコーヒー3種”を飲み比べ→コーヒー好きがリピに選んだのは……(ねとらぼ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
         }
       ]
     }
