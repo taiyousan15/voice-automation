@@ -1,80 +1,110 @@
 {
-  "generated_at": "2026-12-24T04:54:27.484344",
-  "total_episodes": 2,
+  "generated_at": "2026-12-25T04:40:54.444576",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 方法_20261224",
-      "theme": "skill 方法",
+      "name": "episode_エージェント おすすめ 理由_20261225",
+      "theme": "エージェント おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
           "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "Kiroの基礎を学ぶために、Skill Builderを使ってみる",
+          "title": "トラベルボイス記事の年間ランキング2026、今年1番読まれた記事は？",
+          "source": "Travel Voice",
+          "trust_score": 7.0
+        },
+        {
+          "title": "AWS Security HubとAWS Continuumはどういう関係なのか ― インフラ層とアプリ層から整理する",
           "source": "Serverworks Corporation",
           "trust_score": 7.5
         },
         {
-          "title": "35～44歳管理職は「個のプロ」志向と本業を保った社外挑戦が上位。みらいワークス、管理職とプロ人材のキャリア観を比較調査",
+          "title": "河合郁人、重大コンプラ違反で契約解除 番組降板も",
+          "source": "スマートニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "株式会社ele&company;、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "株式会社ele&company、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "GitLab、GitLab 19.7をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "NTTデータ・ウェーブ、Sales Markerのインテントデータと営業AI、伴走支援で新規開拓を仕組み化し、有効商談数が年間約10件から約60件へ",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_MCP 活用_20261224",
-      "theme": "MCP 活用",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門_20261225",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "米Figureがロボ400台施設を開設 / AnthropicがAI依存の思考力低下を警告",
-          "source": "Logmi",
+          "title": "[ITmedia エンタープライズ] フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ_20261225",
+      "theme": "バイブコーディング おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ClearAIとNyx Foundation、企業向けAI研修とAI×セキュリティ事業で業務提携",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Windows 11フォトのギャラリー、主にAIエージェントが書いたWebアプリ。書き始めはClaude Code",
+          "source": "Joho No Todai",
           "trust_score": 7.5
         },
         {
-          "title": "自治体の公募前案件、LobbyAI MCPの併用で発見数がGPT単体の平均12.9倍に",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "元LINEヤフー会長がAI起業 試行錯誤を語るサミット(FINDERS)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         },
         {
-          "title": "日本のクレーンゲーム文化が香港を席巻！3年で11店舗へ急拡大 タイトーステーション MCP店を12月１8日グランドオープン",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "産学共同研究から生まれたAIエージェント対応M&A研究基盤を学術研究者に無償提供",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "コムチュア、「Pleasanter」インプリムとの連携を強化 散在する業務データを集約・整備し、AI活用による業務変革を実現",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "G空間情報センター、新たなAIアシスタントの提供を開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担",
-          "source": "Rakus Company",
+          "title": "実装して体感する『AIが買い物をする未来』",
+          "source": "Gmo Developers",
           "trust_score": 7.5
+        },
+        {
+          "title": "AIに回答させるのをやめたら業務効率が最大25％向上…IT大手の失敗に学ぶAI活用術",
+          "source": "Business Journal",
+          "trust_score": 7.5
+        },
+        {
+          "title": "有名配信者「この人が今作ってるゲームAIに作らせて遊ぼうぜｗｗｗ」実際に20分で作成 → 開発者が悲しみの心境語る「1年以上このゲームに打ち込んできたのに…」",
+          "source": "Esuteru Japanese Gaming Blog",
+          "trust_score": 9.2
+        },
+        {
+          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         }
       ]
     }
