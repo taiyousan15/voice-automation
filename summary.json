@@ -1,16 +1,76 @@
 {
-  "generated_at": "2026-12-24T04:54:27.484344",
-  "total_episodes": 2,
+  "generated_at": "2026-12-25T01:11:24.376891",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_skill 方法_20261224",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261225",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "[ITmedia エンタープライズ] フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
+          "source": "Itmedia",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング 活用_20261225",
+      "theme": "バイブコーディング 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "ClearAIとNyx Foundation、企業向けAI研修とAI×セキュリティ事業で業務提携",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "実装して体感する『AIが買い物をする未来』",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIに回答させるのをやめたら業務効率が最大25％向上…IT大手の失敗に学ぶAI活用術",
+          "source": "Business Journal",
+          "trust_score": 7.5
+        },
+        {
+          "title": "有名配信者「この人が今作ってるゲームAIに作らせて遊ぼうぜｗｗｗ」実際に20分で作成 → 開発者が悲しみの心境語る「1年以上このゲームに打ち込んできたのに…」",
+          "source": "Esuteru Japanese Gaming Blog",
+          "trust_score": 9.2
+        },
+        {
+          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_skill 方法_20261225",
       "theme": "skill 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "外国籍人材のキャリア支援を手掛けるSKILL BATON代表 ケーシー・アミトが岩谷学園にて特別講演を実施",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
         {
           "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
           "source": "Gigazine",
@@ -34,47 +94,47 @@
       ]
     },
     {
-      "name": "episode_MCP 活用_20261224",
-      "theme": "MCP 活用",
+      "name": "episode_思想 おすすめ_20261225",
+      "theme": "思想 おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "米Figureがロボ400台施設を開設 / AnthropicがAI依存の思考力低下を警告",
-          "source": "Logmi",
+          "title": "アサヒ飲料に再成長の兆し サイバー攻撃によるシステム障害から一年 「本当に社員一人一人が頑張った」近藤社長が手応え語る(食品新聞)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "子育てを終えた49歳専業主婦。「私も何かしなくちゃ」と焦る日々を変えた、寝る前の15分間(OTONA SALONE)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "聖夜に捧げる祈り 宇都宮でクリスマスイブ礼拝(下野新聞デジタル)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "クリスマスイブで各地でイベント 街にぎわう／兵庫県(サンテレビ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "堀江貴文氏が会長の「CROSS FM」フリーアナなど21人の報酬を一方的に減額 公取委が再発防止を勧告 福岡・北九州市(TNCテレビ西日本)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "瀬名ちひろ、準ミス・ワールド2026日本代表に選出、9thシングル「モブプリンセス」配信開始",
+          "source": "Barks",
           "trust_score": 7.5
         },
         {
-          "title": "自治体の公募前案件、LobbyAI MCPの併用で発見数がGPT単体の平均12.9倍に",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "日本のクレーンゲーム文化が香港を席巻！3年で11店舗へ急拡大 タイトーステーション MCP店を12月１8日グランドオープン",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "産学共同研究から生まれたAIエージェント対応M&A研究基盤を学術研究者に無償提供",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "コムチュア、「Pleasanter」インプリムとの連携を強化 散在する業務データを集約・整備し、AI活用による業務変革を実現",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "G空間情報センター、新たなAIアシスタントの提供を開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AIによるブラックボックステストで品質は保てるのか？ 業務で使って見えた、人とAIの役割分担",
-          "source": "Rakus Company",
-          "trust_score": 7.5
+          "title": "「一生売ってて欲しい」 セブンの“新登場ドリップコーヒー3種”を飲み比べ→コーヒー好きがリピに選んだのは……(ねとらぼ)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
         }
       ]
     }
