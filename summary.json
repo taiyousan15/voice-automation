@@ -1,98 +1,8 @@
 {
-  "generated_at": "2026-12-26T01:00:49.749014",
-  "total_episodes": 7,
+  "generated_at": "2026-12-26T04:38:14.934249",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
-    {
-      "name": "episode_セールスライティング 方法_20261226",
-      "theme": "セールスライティング 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "薬事の専門部署を社外に持つという選択肢。B&H; Promoter’sが「社外薬事企画部」としてヘルスケア企業の事業成長を支援",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「食べる」から生きる力を育む。B&H Promoter’s、新事業「あまてらす飯」を始動",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "薬事の専門部署を社外に持つという選択肢。B&H Promoter’sが「社外薬事企画部」としてヘルスケア企業の事業成長を支援",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "AI時代の「余暇市場」を開拓。B&H Promoter’s、新事業「よかったび」を始動",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「薬機法チェックで企画からやり直し」を減らす。300本以上の広告事例で学ぶ「薬機法・景品表示法マスター講座」を提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「薬機法チェックで企画からやり直し」を減らす。300本以上の広告事例で学ぶ「薬機法・景品表示法マスター講座」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "「育てる」から「共に創る」へ。490名以上を輩出した美容・健康分野のライター養成講座「FUNADE｜B&H;ライター養成講座」が新規募集を終了",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_占い 活用_20261226",
-      "theme": "占い 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "A東京が十返翔里と近怜大成の練習参加を発表…学生選抜など実績ある大学2年生の有望株",
-          "source": "Basketball King",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【調査レポート】既存クライアントの60％が「AI時代だからこそ会食や食事会が重要」と回答",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【あなたは何ギャル？】生年月日でわかる占い「十人十ギャル」を正式公開。霊視の占い師・田山せかいが監修、10タイプを無料で占える",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "東京・昭島のデータセンター建設、住民が全国初の差し止め提訴: 火災リスクや排熱の懸念訴え(オルタナ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【JKラボ調査】クリスマス前に知りたい、女子高生の本音はサプライズより「言葉」",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "トヨタ本気の「超高級クラウン」が凄い！ 全長5mボディに“匠の技術”で実現した「特別カラー」＆“超豪華インテリア”採用する限定モデルとは",
-          "source": "Car News",
-          "trust_score": 8.5
-        },
-        {
-          "title": "トヨタ「新型カムリ」まもなく発売で“セダン復権”か！ その上に位置する「クラウン」の最上級モデルも凄かった！(くるまのニュース)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
     {
       "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎_20261226",
       "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎",
@@ -109,88 +19,8 @@
       ]
     },
     {
-      "name": "episode_バイブコーディング おすすめ 理由_20261226",
-      "theme": "バイブコーディング おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する",
-          "source": "Microad Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ゲームはないのにPVできた。AIビジュアル制作エンジン「TapNow」で冒険者ギルドを作ったら，猛烈にゲームが作りたくなった【PR】",
-          "source": "4gamer.net",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【協賛レポート・後編】Designship 2026｜なぜ今、デザインに投資するのか。AI時代のデザイナーの役割とデザインシステムの再設計",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "効率化ツールから、会社の推進力へ イトーキとKDDIアイレットが語るAI活用の次の一歩 Generative AI Conference 2026 レポート",
-          "source": "Logmi",
-          "trust_score": 7.5
-        },
-        {
-          "title": "スポ少にブランディングの知見を持ち込んだら、素敵なチームになった話",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_マーケティング戦略 活用_20261226",
-      "theme": "マーケティング戦略 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "推し活層の「スピ活」最新調査を発表！良席祈願・チケット当選祈願が人気。愛用アイテム1位は「お守り」、注目の神社も明らかに",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "投資事業 エアトリCVCレポート Vol.12を公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【2027年 新春初売り】建築士・中小企業診断士・宅建士・社労士など、新年の資格取得への挑戦を応援！資格の学校TACが特別キャンペーンを実施",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "投資事業 エアトリCVCレポート Vol.12を公開",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "投資事業 エアトリCVCレポート Vol.12を公開",
-          "source": "Atpress",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【女子高校生がSNSマーケターの実務を体験！】令和の虎・榊原清一がシブジョの3学期講師に決定！SNSマーケティング論を平常カリキュラムに組み込み、実務体験型プログラムを新設へ",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "【女子高校生がSNSマーケターの実務を体験！】令和の虎・榊?原清一がシブジョの3学期講師に決定！SNSマーケティング論を平常カリキュラムに組み込み、実務体験型プログラムを新設へ",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方_20261226",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 やり方",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261226",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -204,27 +34,67 @@
       ]
     },
     {
-      "name": "episode_スピリチュアル 活用_20261226",
-      "theme": "スピリチュアル 活用",
+      "name": "episode_skill 方法_20261226",
+      "theme": "skill 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "カーネーション吉田、大ブレイクのきっかけは大谷翔平も訪れたとうわさの“ある場所”！？ マユリカ中谷の“8年ぶり彼女”を的中！？占い芸人が「8月までに結婚」と断言 真木よう子「一番試練」と鑑定され本音",
+          "title": "【吉積情報株式会社】建設業のカシワバラ・コーポレーション、Google Workspace で AI 活用の土台となる情報基盤を約半年で整備",
           "source": "Pr Times",
-          "trust_score": 8.5
+          "trust_score": 8.0
         },
         {
-          "title": "【2月3日(水)19時～ビジネス漫談開催】生成AI市場の拡大で広がる新たな収益機会！AI商材を「借りて売る」パートナー営業の実践交流会を渋谷で開催！！",
-          "source": "Pr Times",
-          "trust_score": 8.5
+          "title": "freee の AIプラットフォーム、この1年を振り返る",
+          "source": "Freee Developer Portal",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261226",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する",
+          "source": "Microad Developers",
+          "trust_score": 7.5
         },
         {
-          "title": "カーネーション・吉田、ブレイク前に訪れたパワースポットを告白！ 前田敦子やマユリカ・中谷の恋愛運を的中連発の占い芸人が鑑定！真木よう子の意外な近況や今後の展望も明らかに！？",
+          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
           "source": "Pr Times",
-          "trust_score": 8.5
+          "trust_score": 8.0
+        },
+        {
+          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "ソーシャルPLUS、WordPress サイトの移行・保守サービス「Sitenomy」を発表",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "株式会社アップグレード、「第7回 AI・人工知能EXPO【秋】」に出展。図面業務へのAI活用や全社展開に向け、課題の特定から社内定着までの伴走支援を紹介",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "スポ少にブランディングの知見を持ち込んだら、素敵なチームになった話",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
+        },
+        {
+          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+          "source": "Gigazine",
+          "trust_score": 7.5
         }
       ]
     }
