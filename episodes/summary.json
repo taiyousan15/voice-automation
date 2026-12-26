@@ -1,110 +1,100 @@
 {
-  "generated_at": "2026-12-25T04:40:54.444576",
-  "total_episodes": 3,
+  "generated_at": "2026-12-26T04:38:14.934249",
+  "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント おすすめ 理由_20261225",
-      "theme": "エージェント おすすめ 理由",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎_20261226",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "トラベルボイス記事の年間ランキング2026、今年1番読まれた記事は？",
-          "source": "Travel Voice",
-          "trust_score": 7.0
-        },
-        {
-          "title": "AWS Security HubとAWS Continuumはどういう関係なのか ― インフラ層とアプリ層から整理する",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "河合郁人、重大コンプラ違反で契約解除 番組降板も",
-          "source": "スマートニュース",
-          "trust_score": 6.5
-        },
-        {
-          "title": "株式会社ele&company;、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "株式会社ele&company、AIネイティブな総合コンサルティングファームとしてFDE型のコンサルティング事業へ一本化",
+          "title": "国内外のテック企業約90社の「儲けのしくみ」を図解。『デジタルテック・ビジネスモデル図鑑』が12月25日に発売",
           "source": "Pr Times",
           "trust_score": 8.0
-        },
-        {
-          "title": "NTTデータ・ウェーブ、Sales Markerのインテントデータと営業AI、伴走支援で新規開拓を仕組み化し、有効商談数が年間約10件から約60件へ",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門_20261225",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 入門",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261226",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "[ITmedia エンタープライズ] フィジカルAIでも「ベンダーロックイン」は起きるのか？ 手術ロボット市場に見る“教訓”",
-          "source": "Itmedia",
-          "trust_score": 7.0
+          "title": "AI時代に求められるのは「経験×AI」——スターバックス コーヒー ジャパン蓮見祥子氏が語る、ITリーダーの新たな役割",
+          "source": "Japan 日本",
+          "trust_score": 9.7
         }
       ]
     },
     {
-      "name": "episode_バイブコーディング おすすめ_20261225",
-      "theme": "バイブコーディング おすすめ",
+      "name": "episode_skill 方法_20261226",
+      "theme": "skill 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "ClearAIとNyx Foundation、企業向けAI研修とAI×セキュリティ事業で業務提携",
+          "title": "【吉積情報株式会社】建設業のカシワバラ・コーポレーション、Google Workspace で AI 活用の土台となる情報基盤を約半年で整備",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "Windows 11フォトのギャラリー、主にAIエージェントが書いたWebアプリ。書き始めはClaude Code",
-          "source": "Joho No Todai",
+          "title": "freee の AIプラットフォーム、この1年を振り返る",
+          "source": "Freee Developer Portal",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 比較_20261226",
+      "theme": "MCP 比較",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する",
+          "source": "Microad Developers",
           "trust_score": 7.5
         },
         {
-          "title": "元LINEヤフー会長がAI起業 試行錯誤を語るサミット(FINDERS)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "実装して体感する『AIが買い物をする未来』",
+          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "ソーシャルPLUS、WordPress サイトの移行・保守サービス「Sitenomy」を発表",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "株式会社アップグレード、「第7回 AI・人工知能EXPO【秋】」に出展。図面業務へのAI活用や全社展開に向け、課題の特定から社内定着までの伴走支援を紹介",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "スポ少にブランディングの知見を持ち込んだら、素敵なチームになった話",
           "source": "Gmo Developers",
           "trust_score": 7.5
         },
         {
-          "title": "AIに回答させるのをやめたら業務効率が最大25％向上…IT大手の失敗に学ぶAI活用術",
-          "source": "Business Journal",
+          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+          "source": "Gigazine",
           "trust_score": 7.5
-        },
-        {
-          "title": "有名配信者「この人が今作ってるゲームAIに作らせて遊ぼうぜｗｗｗ」実際に20分で作成 → 開発者が悲しみの心境語る「1年以上このゲームに打ち込んできたのに…」",
-          "source": "Esuteru Japanese Gaming Blog",
-          "trust_score": 9.2
-        },
-        {
-          "title": "エージェントが職場にも家庭にも：Salesforceリーダーが語る2027年の予測",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
         }
       ]
     }
