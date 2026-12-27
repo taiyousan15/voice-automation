@@ -1,66 +1,56 @@
 {
-  "generated_at": "2026-12-26T04:38:14.934249",
+  "generated_at": "2026-12-27T04:22:12.734161",
   "total_episodes": 4,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎_20261226",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 基礎",
+      "name": "episode_MCP ランキング_20261227",
+      "theme": "MCP ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "国内外のテック企業約90社の「儲けのしくみ」を図解。『デジタルテック・ビジネスモデル図鑑』が12月25日に発売",
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
           "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定_20261226",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 設定",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "AI時代に求められるのは「経験×AI」——スターバックス コーヒー ジャパン蓮見祥子氏が語る、ITリーダーの新たな役割",
-          "source": "Japan 日本",
-          "trust_score": 9.7
-        }
-      ]
-    },
-    {
-      "name": "episode_skill 方法_20261226",
-      "theme": "skill 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【吉積情報株式会社】建設業のカシワバラ・コーポレーション、Google Workspace で AI 活用の土台となる情報基盤を約半年で整備",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "trust_score": 8.5
         },
         {
-          "title": "freee の AIプラットフォーム、この1年を振り返る",
-          "source": "Freee Developer Portal",
-          "trust_score": 7.5
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "「mitoco 構造化RAGオプション」をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_MCP 比較_20261226",
-      "theme": "MCP 比較",
+      "name": "episode_MCP おすすめ_20261227",
+      "theme": "MCP おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
+        },
         {
           "title": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する",
           "source": "Microad Developers",
@@ -75,26 +65,71 @@
           "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント ランキング_20261227",
+      "theme": "エージェント ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "第105回全国高校サッカー選手権12/28開幕…堀越vs.三重",
+          "source": "リセマム",
+          "trust_score": 7.5
+        },
+        {
+          "title": "第105回全国高校サッカー選手権12/28開幕…堀越vs.三重(リセマム)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "「AIの次なる進化を支えるのはインフラ」 Colt、2027年の企業IT戦略を左右する9つの技術トレンドを予測",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "『妻の家出』で話題のかねもと最新作！『日も日も～育つ日も実る日も～』が12月26日(土)より新連載スタート",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "【発売前Amazon11部門1位】AIを企業の競争力に変える実践書『AX MODEL』12月25日発売",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "Perplexity、AIコーディングエージェント「Perplexity for Engineering」を提供開始 OpenAI・Anthropic・Googleなどのモデルを作業途中でも切替可能",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【1/14 大田商工会議所開催】山陰の経営者様向け「AIエージェントセミナー」に日本AI開発センターとベルシステム24が共同登壇",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP 活用_20261227",
+      "theme": "MCP 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "【協賛レポート・後編】Designship 2026｜なぜ今、デザインに投資するのか。AI時代のデザイナーの役割とデザインシステムの再設計",
+          "source": "Gmo Developers",
+          "trust_score": 7.5
         },
         {
           "title": "ソーシャルPLUS、WordPress サイトの移行・保守サービス「Sitenomy」を発表",
           "source": "Pr Times",
           "trust_score": 8.0
-        },
-        {
-          "title": "株式会社アップグレード、「第7回 AI・人工知能EXPO【秋】」に出展。図面業務へのAI活用や全社展開に向け、課題の特定から社内定着までの伴走支援を紹介",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "スポ少にブランディングの知見を持ち込んだら、素敵なチームになった話",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
-          "source": "Gigazine",
-          "trust_score": 7.5
         }
       ]
     }
