@@ -1,16 +1,36 @@
 {
-  "generated_at": "2026-12-28T00:49:25.875292",
-  "total_episodes": 5,
+  "generated_at": "2026-12-28T04:49:46.250079",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント 比較_20261228",
-      "theme": "エージェント 比較",
+      "name": "episode_バイブコーディング ランキング_20261228",
+      "theme": "バイブコーディング ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
+          "source": "Automaton",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ 理由_20261228",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
+          "source": "Game Watch",
+          "trust_score": 7.5
+        },
         {
           "title": "AIが作る口コミを判定可能? 検証",
           "source": "Yahoo Japan",
@@ -22,194 +42,69 @@
           "trust_score": 7.0
         },
         {
-          "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIエージェントの約75％を廃止した企業も AIは安くなったのに、なぜ請求額は減らないのか",
-          "source": "Itmedia",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 活用_20261228",
-      "theme": "哲学 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "江田島市長選挙投票進む 元市議の新人2人が立候補（27日午後5時半現在）(HOME広島ホームテレビ)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【2026全日本フィギュア】アイスダンス・吉田唄菜選手（倉敷市出身）＆森田真沙也選手が準優勝(RSK山陽放送)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "虫明漁港沖で漁船同士が衝突 船長1人が尾てい骨の骨折など 漁船の沈没も 岡山(KSB瀬戸内海放送)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
           "title": "『税理士・会計士のためのClaude Code』関根大介 著 読書会開催のお知らせ",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "「安心して暮らせる日常を願う」 海上自衛隊呉基地で伝統の“門松づくり” 高さ２．２メートル １月８日まで設置 広島(テレビ新広島)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+          "source": "Gigazine",
+          "trust_score": 7.5
         },
         {
-          "title": "【マツダ】１１月の国内生産台数、『新型ＣＸ－５』好調で２か月連続増 世界販売は１３．５%減で４か月ぶり前年割れ(テレビ新広島)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "【悲報】巨人・織田くん、銀座のクラブで豪遊ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+          "source": "Vipper速報",
+          "trust_score": 7.5
         },
         {
-          "title": "『Income and Wealth Heterogeneity in the Macroeconomy』ペール・クルセル （Per Krusell）著 論文読書会開催のお知らせ",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "独自言語「YOLO」とMac用開発環境を公開、AIが書いたコードをその場でネイティブ実行",
+          "source": "Joho No Todai",
           "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_思想 ランキング_20261228",
-      "theme": "思想 ランキング",
+      "name": "episode_MCP おすすめ_20261228",
+      "theme": "MCP おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【ボクシング】アジア大会金で世界ランク1位の山口瑠、全日本選手権大会MVP 日本選手初世界選手権＆五輪金目標 帝拳ジムの村田諒太新会長は絶賛してスカウト",
-          "source": "Sanspo",
-          "trust_score": 7.0
+          "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+          "source": "Gigazine",
+          "trust_score": 7.5
         },
         {
-          "title": "「こんな穴場を知ってたら情報通」 千葉県の“住みやすい街”ランキング上位に「景観にゆとりのある素晴らしい街」「日常の買い物や食事もしやすい」の声(ねとらぼ)",
-          "source": "Yahoo Japan",
+          "title": "【2026年総まとめ】AI利用率は92.1％でも、組織としての運用は12.1％。法務と企業活動はどう変わったか？",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
         },
         {
-          "title": "息子に彼女ができた！マザーのリアクション＆ぴよりんがやってくる！！",
-          "source": "Ameblo",
-          "trust_score": 7.0
-        },
-        {
-          "title": "大のアニメ好きが選ぶ“もっと評価されるべき2026年アニメ”TOP20！ 1位は“なんか不思議でかわいい謎の生き物”のホームコメディーに(ねとらぼ)",
-          "source": "Yahoo Japan",
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
         },
         {
-          "title": "親戚の子どもへのお年玉、いくら包めばいい？年齢別の目安とスマートな渡し方【年末年始のしきたり】",
-          "source": "Lettuce Club",
-          "trust_score": 7.0
-        },
-        {
-          "title": "BSよしもとで笑い納め＆初笑い！年末年始特別編成の番組ラインナップ公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "BSよしもとで笑い納め＆初笑い！年末年始特別編成の番組ラインナップ公開",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 ランキング_20261228",
-      "theme": "哲学 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「私的訓練」事件、防衛省は「将来有望な大臣」を守る？ 小泉防衛相は2027年にどうなるか(ニューズウィーク日本版)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "少数株ドットコム、創業者・山中裕 読書会「中島茂『会社と株主の世界史』を読む」を1月22日に開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "少数株ドットコム、創業者・山中裕 読書会「中島茂『会社と株主の世界史』を読む」を1月22日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "視聴者投票でデビューした鈴木亜美さんが、\"応援で夢をかなえる\"ライバーにエール！「SHOWROOM AWARD 2026」開催 最優秀トップランカーはAnnnnnaの空さんに決定！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "少数株ドットコム、創業者・山中裕 読書会「澤口実『モニタリング・モデル』を読む」を1月18日に開催",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【累計14万部突破】ICC所長・赤根智子氏の『戦争犯罪と闘う』に日本中の読者から賞賛と共感の声が続々！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "少数株ドットコム、創業者・山中裕 読書会「澤口実『モニタリング・モデル』を読む」を1月18日に開催",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_マーケティング戦略 活用_20261228",
-      "theme": "マーケティング戦略 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "なぜドン・キホーテは毎日のようにニュースになるのか？メディア露出を生み出す広報PR「3つの仕組み」を徹底解説した記事が大反響！そのため特別セミナー開催＆招待キャンペーン",
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "【2月19日(金)】トヨクモ（東証GRT4058）山本社長を囲む経営者交流会を開催",
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "成功報酬0円の採用支援コンサルティングを提供開始。自社に採用力が残る内製支援型で、採用戦略の立案から採用ページ制作・広告運用まで一貫支援。",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "地域商品券で返礼「旅先（おでかけ）納税」急成長 高級リゾートや町中華、帰省先でも…",
-          "source": "産経ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【2027年1月開講】中小企業経営者のための「超実践型AI活用セミナー」を全国向けに開催！AIを経営の右腕に変える120分",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "新卒向けスカウトサービス「ミーツカンパニースカウト」、関西・九州エリアで交通広告を展開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "新しい年、広報・PRパーソンとして気持ちも新たにキャリアの一歩を踏み出しませんか？【2027年キャリア投資】取得者急増の実務資格「PRエキスパート中級」認定試験を1月9日に開催します！",
+          "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
         }
       ]
     }
