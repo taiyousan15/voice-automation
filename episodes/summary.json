@@ -1,35 +1,70 @@
 {
-  "generated_at": "2026-12-27T04:22:12.734161",
-  "total_episodes": 4,
+  "generated_at": "2026-12-28T04:49:46.250079",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP ランキング_20261227",
-      "theme": "MCP ランキング",
+      "name": "episode_バイブコーディング ランキング_20261228",
+      "theme": "バイブコーディング ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
+          "source": "Automaton",
           "trust_score": 7.0
-        },
-        {
-          "title": "「mitoco 構造化RAGオプション」をリリース",
-          "source": "Pr Times",
-          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_MCP おすすめ_20261227",
+      "name": "episode_エージェント おすすめ 理由_20261228",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
+          "source": "Game Watch",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIが作る口コミを判定可能? 検証",
+          "source": "Yahoo Japan",
+          "trust_score": 8.7
+        },
+        {
+          "title": "AIエージェント攻撃、保護されていない標準URLから侵入―クラウドフレアが実例を公開",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "『税理士・会計士のためのClaude Code』関根大介 著 読書会開催のお知らせ",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【悲報】巨人・織田くん、銀座のクラブで豪遊ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
+          "source": "Vipper速報",
+          "trust_score": 7.5
+        },
+        {
+          "title": "独自言語「YOLO」とMac用開発環境を公開、AIが書いたコードをその場でネイティブ実行",
+          "source": "Joho No Todai",
+          "trust_score": 7.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ_20261228",
       "theme": "MCP おすすめ",
       "status": "failed",
       "audio_url": null,
@@ -42,6 +77,26 @@
           "trust_score": 7.5
         },
         {
+          "title": "【2026年総まとめ】AI利用率は92.1％でも、組織としての運用は12.1％。法務と企業活動はどう変わったか？",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
           "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
@@ -50,86 +105,6 @@
           "title": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
-        },
-        {
-          "title": "GitHub Copilot CanvasでAIエージェントの実装計画・進捗を管理する",
-          "source": "Microad Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "発明情報を社外に出さず、AIで特許調査を実現する「オンプレMCP」を提供開始&セミナー開催決定！！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント ランキング_20261227",
-      "theme": "エージェント ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "第105回全国高校サッカー選手権12/28開幕…堀越vs.三重",
-          "source": "リセマム",
-          "trust_score": 7.5
-        },
-        {
-          "title": "第105回全国高校サッカー選手権12/28開幕…堀越vs.三重(リセマム)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "「AIの次なる進化を支えるのはインフラ」 Colt、2027年の企業IT戦略を左右する9つの技術トレンドを予測",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "『妻の家出』で話題のかねもと最新作！『日も日も～育つ日も実る日も～』が12月26日(土)より新連載スタート",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "【発売前Amazon11部門1位】AIを企業の競争力に変える実践書『AX MODEL』12月25日発売",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "Perplexity、AIコーディングエージェント「Perplexity for Engineering」を提供開始 OpenAI・Anthropic・Googleなどのモデルを作業途中でも切替可能",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【1/14 大田商工会議所開催】山陰の経営者様向け「AIエージェントセミナー」に日本AI開発センターとベルシステム24が共同登壇",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
-    {
-      "name": "episode_MCP 活用_20261227",
-      "theme": "MCP 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【協賛レポート・後編】Designship 2026｜なぜ今、デザインに投資するのか。AI時代のデザイナーの役割とデザインシステムの再設計",
-          "source": "Gmo Developers",
-          "trust_score": 7.5
-        },
-        {
-          "title": "ソーシャルPLUS、WordPress サイトの移行・保守サービス「Sitenomy」を発表",
-          "source": "Pr Times",
-          "trust_score": 8.0
         }
       ]
     }
