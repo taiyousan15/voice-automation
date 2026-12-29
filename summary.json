@@ -1,101 +1,56 @@
 {
-  "generated_at": "2026-12-29T03:33:09.759788",
-  "total_episodes": 6,
+  "generated_at": "2026-12-29T05:56:51.126555",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_占い 比較_20261229",
-      "theme": "占い 比較",
+      "name": "episode_MCP おすすめ 理由_20261229",
+      "theme": "MCP おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "【特集】もう「折りたためないiPhone」には戻れない。「iPhone Duo」長期使用レビュー【年末特集】",
-          "source": "Game Watch",
-          "trust_score": 6.5
+          "title": "2027年のステータス修行や冬の欠航対策に！国内線全路線を網羅するフライト検索サービス「ソラノモノスベテ」ベータ版を公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
         },
         {
-          "title": "米有権者、AIを使わない大統領候補を支持―ポリティコ調査で40%",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "アイザック・ハジャー フェルスタッペンとのF1共闘で覆された自身の強み",
-          "source": "F1-gate",
+          "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+          "source": "Ascii",
           "trust_score": 7.5
         },
         {
-          "title": "ANAも導入777X、羽田着陸料いくら？ 特集・A350-1000と「111万円差」の行方(Aviation Wire)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "【オリコン年間】シングル初週50万枚超えが史上最多12組、17作品 CD全盛期の1998年度を上回る",
-          "source": "産経ニュース",
+          "title": "OSSの「AIペンテストツール」6選を徹底比較 実運用で直面する限界も紹介",
+          "source": "Atmarkit Itmedia",
           "trust_score": 7.0
         },
         {
-          "title": "世界の気候変動対策は後退しているのか？ COP31の決裂と、それでも諦めてはいけない理由／山岸尚之氏（東京大学未来ビジョン研究センター特任研究員）(ビデオニュース・ドットコム)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "ReoNaがたどり着いた「カルマの共有」駆け抜けた2026年と、ぴあアリーナ2DAYSに向けての思いのかけらたち――",
-          "source": "Spice Entertainment Information",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_哲学 ランキング_20261229",
-      "theme": "哲学 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "【歴代ベスト5】ウインターカップ【1972～2026年】",
-          "source": "Basketball King",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【累計発行部数6.5万部を突破】日本最大級・総会員数2.7万人超のコミュニティを運営する起業家・河村真木子による書籍「外資系金融ママがわが子へ伝えたい人生とお金の本質」が台湾で発売",
+          "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
           "source": "Pr Times",
           "trust_score": 8.5
         },
         {
-          "title": "【累計発行部数6.5万部を突破】日本最大級・総会員数2.7万人超のコミュニティを運営する起業家・河村真木子による書籍「外資系金融ママがわが子へ伝えたい人生とお金の本質」が台湾で発売",
+          "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
+          "trust_score": 7.0
         },
         {
-          "title": "出前館、2026年の年間デリバリートレンドを発表！",
+          "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
           "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「私的訓練」事件、防衛省は「将来有望な大臣」を守る？ 小泉防衛相は2027年にどうなるか(ニューズウィーク日本版)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "2027年の運勢｜木下レオンがグラフで占う2027年あなたの全体運。公式占いサイトにて一般公開中",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "グレアム､バフェット､マンガーが遺した遺産 バリュー投資家が自らの投資法に絶対の自信を持つ理由とは",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用_20261229",
-      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料_20261229",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
@@ -109,82 +64,102 @@
       ]
     },
     {
-      "name": "episode_スピリチュアル ランキング_20261229",
-      "theme": "スピリチュアル ランキング",
+      "name": "episode_エージェント 活用_20261229",
+      "theme": "エージェント 活用",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "Snow Man佐久間大介、声優としての切実な願い「ちゃんと役をつかめるようになりたい」 横山裕は「もうそれ以上売れんといてくれ!」",
-          "source": "Infoseek Japan",
+          "title": "テクノツリー、2026年版ガートナー®マジック・クアドラント™の「CSP向けAI活用型収益管理・収益化ソリューション」部門に選出",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "Windows 11「フォト」のギャラリーはAIエージェントが記述、Microsoftが明かす - Pasquale Pillitteri",
+          "source": "Google News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "コンサル・SIerの経験を、次の案件へ。フリーランス向け案件紹介サービス「FDEバンク」を開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "コンサル・SIerの経験を、次の案件へ。フリーランス向け案件紹介サービス「FDEバンク」を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ベストバイはiPhone Duo、一番のおすすめはiPad mini。2026年のAppleを振り返る(GetNavi web)",
+          "source": "Yahoo Japan",
           "trust_score": 9.2
         },
         {
-          "title": "近藤千尋「結婚も占いで決めた」夫・ジャンポケ太田の決め手を明かす「幡ヶ谷方面に住んでる人で…」",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "防災イベントに「トレカ」を。ゲームで学んで防災カードを集める「防災イベントパック」の相談受付を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "電子部品工場向け｜同じ症状でも原因は同じか？ 故障対応AIが次の確認手順を示す仕組みを解説",
+          "source": "Pr Times",
+          "trust_score": 8.0
         }
       ]
     },
     {
-      "name": "episode_Claude Code おすすめ 理由_20261229",
-      "theme": "Claude Code おすすめ 理由",
+      "name": "episode_エージェント 方法_20261229",
+      "theme": "エージェント 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
+        {
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
         {
           "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
           "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "AIに仕事を任せて、PCの前から離れてみた。4つの実験でわかったこと",
-          "source": "Lifehacker",
+          "title": "ソニー、プレイステーション利用者の個人情報をAI学習に使うと通知… 拒否は不可能",
+          "source": "Esuteru Japanese Gaming Blog",
+          "trust_score": 8.7
+        },
+        {
+          "title": "「黒い砂漠」最新クラス“エージェント”の覚醒を解説。魂を刈り取って強化を維持し，動き回りながら攻めるテクニカルな近接ファイター［プレイレポ］",
+          "source": "4gamer.net",
           "trust_score": 7.5
         },
         {
-          "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "OSSの「AIペンテストツール」6選を徹底比較 実運用で直面する限界も紹介",
-          "source": "Atmarkit Itmedia",
-          "trust_score": 7.0
-        },
-        {
-          "title": "『税理士・会計士のためのClaude Code』関根大介 著 読書会開催のお知らせ",
+          "title": "【イベントレポート】鳥海翔が地元・群馬県の群馬大学で講演。大学生に伝えた「夢中になれること」の見つけ方",
           "source": "Pr Times",
           "trust_score": 8.0
-        },
-        {
-          "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-          "source": "Gigazine",
-          "trust_score": 7.5
         }
       ]
     },
     {
-      "name": "episode_マーケティング戦略 ランキング_20261229",
-      "theme": "マーケティング戦略 ランキング",
+      "name": "episode_skill おすすめ_20261229",
+      "theme": "skill おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "BtoB購買調査、売り手接触の63.5％は候補作成以降。TorchUp、社員寮の検索流入を法人商談につなげる実務レポートを公開",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "国内最高峰レースに初挑戦した小林利徠斗選手・W杯・サッカー・バスケなどスポーツが県民を熱く あのニュースの今2026【山形発】",
-          "source": "Fnnプライムオンライン",
-          "trust_score": 7.0
+          "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+          "source": "Gigazine",
+          "trust_score": 7.5
         }
       ]
     }
