@@ -1,109 +1,164 @@
 {
-  "generated_at": "2026-12-28T04:49:46.250079",
-  "total_episodes": 3,
+  "generated_at": "2026-12-29T05:56:51.126555",
+  "total_episodes": 5,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_バイブコーディング ランキング_20261228",
-      "theme": "バイブコーディング ランキング",
+      "name": "episode_MCP おすすめ 理由_20261229",
+      "theme": "MCP おすすめ 理由",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
-          "source": "Automaton",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント おすすめ 理由_20261228",
-      "theme": "エージェント おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
-          "source": "Game Watch",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AIが作る口コミを判定可能? 検証",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
-        },
-        {
-          "title": "AIエージェント攻撃、保護されていない標準URLから侵入―クラウドフレアが実例を公開",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "『税理士・会計士のためのClaude Code』関根大介 著 読書会開催のお知らせ",
+          "title": "2027年のステータス修行や冬の欠航対策に！国内線全路線を網羅するフライト検索サービス「ソラノモノスベテ」ベータ版を公開",
           "source": "Pr Times",
           "trust_score": 8.0
         },
         {
-          "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
-          "source": "Gigazine",
+          "title": "業務SaaSのMCP活用最前線 Salesforce、Slack、kintoneから会計・ERPまで",
+          "source": "Ascii",
           "trust_score": 7.5
         },
         {
-          "title": "【悲報】巨人・織田くん、銀座のクラブで豪遊ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
-          "source": "Vipper速報",
-          "trust_score": 7.5
+          "title": "OSSの「AIペンテストツール」6選を徹底比較 実運用で直面する限界も紹介",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.0
         },
         {
-          "title": "独自言語「YOLO」とMac用開発環境を公開、AIが書いたコードをその場でネイティブ実行",
-          "source": "Joho No Todai",
+          "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "x402株式会社、ClaudeやMuseの会話からデータを購入できる「AgentPay402 MCP」α版において各ウォレット及びマルチチェーン対応による承認型エージェント決済の提供を拡充",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "x402株式会社、NansenとClaudeを活用した「x402 Autonomous Agent」α版で、x402対応データの購入から取引までの自律運用及び各エージェントごとのウォレット検証を開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_MCP おすすめ_20261228",
-      "theme": "MCP おすすめ",
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料_20261229",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 無料",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+          "title": "Access Accepted第884回：海外ゲーム通ならプレイしておくべき2026年のタイトル10選",
+          "source": "4gamer.net",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 活用_20261229",
+      "theme": "エージェント 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "テクノツリー、2026年版ガートナー®マジック・クアドラント™の「CSP向けAI活用型収益管理・収益化ソリューション」部門に選出",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "Windows 11「フォト」のギャラリーはAIエージェントが記述、Microsoftが明かす - Pasquale Pillitteri",
+          "source": "Google News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "コンサル・SIerの経験を、次の案件へ。フリーランス向け案件紹介サービス「FDEバンク」を開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "コンサル・SIerの経験を、次の案件へ。フリーランス向け案件紹介サービス「FDEバンク」を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "ベストバイはiPhone Duo、一番のおすすめはiPad mini。2026年のAppleを振り返る(GetNavi web)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "防災イベントに「トレカ」を。ゲームで学んで防災カードを集める「防災イベントパック」の相談受付を開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "電子部品工場向け｜同じ症状でも原因は同じか？ 故障対応AIが次の確認手順を示す仕組みを解説",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント 方法_20261229",
+      "theme": "エージェント 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
           "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "【2026年総まとめ】AI利用率は92.1％でも、組織としての運用は12.1％。法務と企業活動はどう変わったか？",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "ソニー、プレイステーション利用者の個人情報をAI学習に使うと通知… 拒否は不可能",
+          "source": "Esuteru Japanese Gaming Blog",
+          "trust_score": 8.7
         },
         {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "「黒い砂漠」最新クラス“エージェント”の覚醒を解説。魂を刈り取って強化を維持し，動き回りながら攻めるテクニカルな近接ファイター［プレイレポ］",
+          "source": "4gamer.net",
+          "trust_score": 7.5
         },
         {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
+          "title": "【イベントレポート】鳥海翔が地元・群馬県の群馬大学で講演。大学生に伝えた「夢中になれること」の見つけ方",
           "source": "Pr Times",
-          "trust_score": 8.5
-        },
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_skill おすすめ_20261229",
+      "theme": "skill おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
         {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+          "source": "Gigazine",
           "trust_score": 7.5
         }
       ]
