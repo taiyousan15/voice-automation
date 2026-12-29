@@ -1,44 +1,159 @@
 {
-  "generated_at": "2026-12-28T04:49:46.250079",
-  "total_episodes": 3,
+  "generated_at": "2026-12-29T03:33:09.759788",
+  "total_episodes": 6,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_バイブコーディング ランキング_20261228",
-      "theme": "バイブコーディング ランキング",
+      "name": "episode_占い 比較_20261229",
+      "theme": "占い 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "東方二次創作“肉弾幕ごっこ”対戦アクション『東方肉弾幕』無料版が公開。小高和剛氏率いるトゥーキョーゲームスが、“クトゥルフ系の新作ゲーム”を手がける模様。今週の見逃せないゲーム記事7選",
-          "source": "Automaton",
+          "title": "【特集】もう「折りたためないiPhone」には戻れない。「iPhone Duo」長期使用レビュー【年末特集】",
+          "source": "Game Watch",
+          "trust_score": 6.5
+        },
+        {
+          "title": "米有権者、AIを使わない大統領候補を支持―ポリティコ調査で40%",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "アイザック・ハジャー フェルスタッペンとのF1共闘で覆された自身の強み",
+          "source": "F1-gate",
+          "trust_score": 7.5
+        },
+        {
+          "title": "ANAも導入777X、羽田着陸料いくら？ 特集・A350-1000と「111万円差」の行方(Aviation Wire)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "【オリコン年間】シングル初週50万枚超えが史上最多12組、17作品 CD全盛期の1998年度を上回る",
+          "source": "産経ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "世界の気候変動対策は後退しているのか？ COP31の決裂と、それでも諦めてはいけない理由／山岸尚之氏（東京大学未来ビジョン研究センター特任研究員）(ビデオニュース・ドットコム)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "ReoNaがたどり着いた「カルマの共有」駆け抜けた2026年と、ぴあアリーナ2DAYSに向けての思いのかけらたち――",
+          "source": "Spice Entertainment Information",
+          "trust_score": 6.5
         }
       ]
     },
     {
-      "name": "episode_エージェント おすすめ 理由_20261228",
-      "theme": "エージェント おすすめ 理由",
+      "name": "episode_哲学 ランキング_20261229",
+      "theme": "哲学 ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "「ゼンゼロ」サンブリンガーの物語を辿れば三姉妹がもっと愛おしくなる。人ではなかった彼女が人類を愛するようになるまで",
-          "source": "Game Watch",
+          "title": "【歴代ベスト5】ウインターカップ【1972～2026年】",
+          "source": "Basketball King",
+          "trust_score": 7.0
+        },
+        {
+          "title": "【累計発行部数6.5万部を突破】日本最大級・総会員数2.7万人超のコミュニティを運営する起業家・河村真木子による書籍「外資系金融ママがわが子へ伝えたい人生とお金の本質」が台湾で発売",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        },
+        {
+          "title": "【累計発行部数6.5万部を突破】日本最大級・総会員数2.7万人超のコミュニティを運営する起業家・河村真木子による書籍「外資系金融ママがわが子へ伝えたい人生とお金の本質」が台湾で発売",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.5
         },
         {
-          "title": "AIが作る口コミを判定可能? 検証",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
+          "title": "出前館、2026年の年間デリバリートレンドを発表！",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.5
         },
         {
-          "title": "AIエージェント攻撃、保護されていない標準URLから侵入―クラウドフレアが実例を公開",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "「私的訓練」事件、防衛省は「将来有望な大臣」を守る？ 小泉防衛相は2027年にどうなるか(ニューズウィーク日本版)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "2027年の運勢｜木下レオンがグラフで占う2027年あなたの全体運。公式占いサイトにて一般公開中",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "グレアム､バフェット､マンガーが遺した遺産 バリュー投資家が自らの投資法に絶対の自信を持つ理由とは",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用_20261229",
+      "theme": "AIのビジネスモデルと世界中のAI活用と稼ぎ方 活用",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Access Accepted第884回：海外ゲーム通ならプレイしておくべき2026年のタイトル10選",
+          "source": "4gamer.net",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_スピリチュアル ランキング_20261229",
+      "theme": "スピリチュアル ランキング",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "Snow Man佐久間大介、声優としての切実な願い「ちゃんと役をつかめるようになりたい」 横山裕は「もうそれ以上売れんといてくれ!」",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "近藤千尋「結婚も占いで決めた」夫・ジャンポケ太田の決め手を明かす「幡ヶ谷方面に住んでる人で…」",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code おすすめ 理由_20261229",
+      "theme": "Claude Code おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AIに仕事を任せて、PCの前から離れてみた。4つの実験でわかったこと",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+          "source": "Atmarkit Itmedia",
+          "trust_score": 7.0
+        },
+        {
+          "title": "OSSの「AIペンテストツール」6選を徹底比較 実運用で直面する限界も紹介",
+          "source": "Atmarkit Itmedia",
           "trust_score": 7.0
         },
         {
@@ -50,61 +165,26 @@
           "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
           "source": "Gigazine",
           "trust_score": 7.5
-        },
-        {
-          "title": "【悲報】巨人・織田くん、銀座のクラブで豪遊ｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗｗ",
-          "source": "Vipper速報",
-          "trust_score": 7.5
-        },
-        {
-          "title": "独自言語「YOLO」とMac用開発環境を公開、AIが書いたコードをその場でネイティブ実行",
-          "source": "Joho No Todai",
-          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_MCP おすすめ_20261228",
-      "theme": "MCP おすすめ",
+      "name": "episode_マーケティング戦略 ランキング_20261229",
+      "theme": "マーケティング戦略 ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "【2026年総まとめ】AI利用率は92.1％でも、組織としての運用は12.1％。法務と企業活動はどう変わったか？",
+          "title": "BtoB購買調査、売り手接触の63.5％は候補作成以降。TorchUp、社員寮の検索流入を法人商談につなげる実務レポートを公開",
           "source": "Infoseek Japan",
           "trust_score": 9.2
         },
         {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "Pr Times",
-          "trust_score": 8.5
-        },
-        {
-          "title": "NAZOL、作ったアプリをスマホのホーム画面に置けるように。ChatGPT・Claudeからアプリを作って公開できるMCPサーバーも提供 ―「日経トレンディ」2027年1月号に広告掲載",
-          "source": "財経新聞：経済・株式の最新ニュース",
+          "title": "国内最高峰レースに初挑戦した小林利徠斗選手・W杯・サッカー・バスケなどスポーツが県民を熱く あのニュースの今2026【山形発】",
+          "source": "Fnnプライムオンライン",
           "trust_score": 7.0
-        },
-        {
-          "title": "「関東大家祭り2026」参加のきっかけは7割超が「人づて」 77.4%がすでに大家コミュニティに参加、当日の受付フォーム369件を集計",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
         }
       ]
     }
