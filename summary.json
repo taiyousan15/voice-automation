@@ -1,45 +1,30 @@
 {
-  "generated_at": "2026-12-30T01:49:31.407400",
+  "generated_at": "2026-12-30T04:58:11.667071",
   "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_Claude Code おすすめ 理由_20261230",
-      "theme": "Claude Code おすすめ 理由",
+      "name": "episode_エージェント 方法_20261230",
+      "theme": "エージェント 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+          "title": "中国アント・グループ、新AI「Ling-3.3-flash」を公開―ハルシネーション率40%減、事実問題の正答率は34%",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
           "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "AIに仕事を任せて、PCの前から離れてみた。4つの実験でわかったこと",
-          "source": "Lifehacker",
-          "trust_score": 7.5
-        }
-      ]
-    },
-    {
-      "name": "episode_占い 方法_20261230",
-      "theme": "占い 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "Samsung Display、ARグラス向けRGB OLEDoSをEverysightと共同開発へ 試作品は2027年上半期",
-          "source": "Joho No Todai",
-          "trust_score": 7.5
-        },
-        {
-          "title": "純金融資産5000万円以上1億円未満の「準富裕層」は何世帯に1世帯？2年で78万5000世帯増えて400万世帯台に。5つの階層の一覧表も(LIMO)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
+          "title": "SUPERNOVA、企業独自の書式でPowerPointを作成・編集する「Stella Agent」を提供開始",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
         },
         {
           "title": "NvidiaとAnthropicの対決：2027年にAI投資で優位に立つのはどちらか",
@@ -47,69 +32,79 @@
           "trust_score": 6.5
         },
         {
-          "title": "維新与党入り1年「次の一手」語る",
-          "source": "Yahoo Japan",
-          "trust_score": 8.7
-        },
-        {
-          "title": "【水晶玉子さんインタビュー】2027年の開運は「自分を客観視する」ことが重要",
-          "source": "Sarai.jp",
+          "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+          "source": "Gigazine",
           "trust_score": 7.5
         },
         {
-          "title": "【速報】前年比約20％増！ マイワシ・サバ類の好漁で大幅増加！ 30年ぶりの水揚量日本一へ！鳥取県・境漁港、年間水揚量15万トン突破！",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 6.5
+          "title": "AWS Security Hub （CSPMではない方）のコア機能が追加料金なしで利用可能になりました",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
         },
         {
-          "title": "【速報】前年比約20％増！ マイワシ・サバ類の好漁で大幅増加！ 30年ぶりの水揚量日本一へ！鳥取県・境漁港、年間水揚量15万トン突破！",
-          "source": "Pr Times",
-          "trust_score": 8.0
+          "title": "｢FIREよりFIRO（いつでも退職）｣年収1000万円の27歳データアナリストが、副業でも1000万稼ぐ方法",
+          "source": "Business Insider",
+          "trust_score": 7.0
         }
       ]
     },
     {
-      "name": "episode_哲学 おすすめ_20261230",
-      "theme": "哲学 おすすめ",
+      "name": "episode_バイブコーディング おすすめ_20261230",
+      "theme": "バイブコーディング おすすめ",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "『バナナサンド』元日SP、森七菜＆小芝風花らのハモリ我慢挑戦曲が解禁！だいすけおにいさん＆あつこおねえさんも参戦",
-          "source": "The First Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "腕を本当に太くする “正解” はボディビル黄金期のトレーニングにあり！ 「最強カール」のやり方とやりがちなミスも解説(MEN’S CLUB)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "「同じバスに乗っていれば」高校生ら20人死傷の磐越道バス事故 顧問の後悔が問いかける部活動遠征の安全管理 生徒の命を守る新たなルール",
-          "source": "Fnnプライムオンライン",
-          "trust_score": 7.0
-        },
-        {
-          "title": "佐藤優が薦める年末年始に読むべき5冊。斎藤幸平の新刊、アメリカの裏側、AIの未来…思考の枠組みを点検せよ",
-          "source": "Business Insider",
+          "title": "想像力が決め手。好きなアプリをバイブコーディングで作れるAIスマホ",
+          "source": "Gizmodo",
           "trust_score": 7.5
         },
         {
-          "title": "デジタル時代にも健在の「スピリチュアル商法」…科学との「意外な相性の良さ」を米歴史から紐解く(ニューズウィーク日本版)",
-          "source": "Yahoo Japan",
+          "title": "変態開発者さん、女の子を極限まで拡大できるヤバすぎるゲームを開発中…指先の汗腺の奥の奥までじっくり眺められる",
+          "source": "Esuteru Japanese Gaming Blog",
           "trust_score": 9.2
         },
         {
-          "title": "ママの笑顔から、日本の未来を明るく。東京20回・大阪9回・宮崎2回、延べ600名以上が参加するママコミュニティ「ママレ」が全国展開へ",
+          "title": "ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり訊く、どれだけ売れた？批評される気持ちは？レビューを書くとき優しくなった？",
+          "source": "Automaton",
+          "trust_score": 6.5
+        }
+      ]
+    },
+    {
+      "name": "episode_エージェント おすすめ 理由_20261230",
+      "theme": "エージェント おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
           "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
         },
         {
-          "title": "ママの笑顔から、日本の未来を明るく。東京20回・大阪9回・宮崎2回、延べ600名以上が参加するママコミュニティ「ママレ」が全国展開へ",
+          "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
           "source": "Pr Times",
           "trust_score": 8.0
+        },
+        {
+          "title": "クリスマス前最後の土曜日「スーパーサタデー」に1億7380万人が買い物 AIを使う人も",
+          "source": "Fashion Snap",
+          "trust_score": 9.7
+        },
+        {
+          "title": "OpenSSH 10.7公開、AIによる脆弱性報告増でリリース頻度引き上げ。変更数は2か月半で2025年超え",
+          "source": "Joho No Todai",
+          "trust_score": 7.5
+        },
+        {
+          "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた",
+          "source": "Serverworks Corporation",
+          "trust_score": 7.5
         }
       ]
     }
