@@ -1,110 +1,20 @@
 {
-  "generated_at": "2026-12-30T04:58:11.667071",
-  "total_episodes": 3,
+  "generated_at": "2026-12-31T05:01:04.513444",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_エージェント 方法_20261230",
-      "theme": "エージェント 方法",
+      "name": "episode_MCP ランキング_20261231",
+      "theme": "MCP ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "中国アント・グループ、新AI「Ling-3.3-flash」を公開―ハルシネーション率40%減、事実問題の正答率は34%",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "SUPERNOVA、企業独自の書式でPowerPointを作成・編集する「Stella Agent」を提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "NvidiaとAnthropicの対決：2027年にAI投資で優位に立つのはどちらか",
-          "source": "Investing- Fx",
-          "trust_score": 6.5
-        },
-        {
-          "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AWS Security Hub （CSPMではない方）のコア機能が追加料金なしで利用可能になりました",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
-        },
-        {
-          "title": "｢FIREよりFIRO（いつでも退職）｣年収1000万円の27歳データアナリストが、副業でも1000万稼ぐ方法",
-          "source": "Business Insider",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_バイブコーディング おすすめ_20261230",
-      "theme": "バイブコーディング おすすめ",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "想像力が決め手。好きなアプリをバイブコーディングで作れるAIスマホ",
-          "source": "Gizmodo",
-          "trust_score": 7.5
-        },
-        {
-          "title": "変態開発者さん、女の子を極限まで拡大できるヤバすぎるゲームを開発中…指先の汗腺の奥の奥までじっくり眺められる",
-          "source": "Esuteru Japanese Gaming Blog",
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
-        },
-        {
-          "title": "ゲームをレビューする側から「開発する側」に。自作ゲームを出した老舗レビューサイト管理人にずばり訊く、どれだけ売れた？批評される気持ちは？レビューを書くとき優しくなった？",
-          "source": "Automaton",
-          "trust_score": 6.5
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント おすすめ 理由_20261230",
-      "theme": "エージェント おすすめ 理由",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "A Lab、AIエージェントの実行・統制を担う「J Claw」と、AIエージェントによる業務運営プラットフォーム「J Claw Studio」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "クリスマス前最後の土曜日「スーパーサタデー」に1億7380万人が買い物 AIを使う人も",
-          "source": "Fashion Snap",
-          "trust_score": 9.7
-        },
-        {
-          "title": "OpenSSH 10.7公開、AIによる脆弱性報告増でリリース頻度引き上げ。変更数は2か月半で2025年超え",
-          "source": "Joho No Todai",
-          "trust_score": 7.5
-        },
-        {
-          "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた",
-          "source": "Serverworks Corporation",
-          "trust_score": 7.5
         }
       ]
     }
