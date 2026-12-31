@@ -1,95 +1,20 @@
 {
-  "generated_at": "2026-12-31T01:34:07.521395",
-  "total_episodes": 2,
+  "generated_at": "2026-12-31T05:01:04.513444",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_思想 比較_20261231",
-      "theme": "思想 比較",
+      "name": "episode_MCP ランキング_20261231",
+      "theme": "MCP ランキング",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "ネスレ日本、アイスコーヒー強化 「ネスカフェ アイスブレンド」の学びは「バイアスを持たないこと」 島川基社長CEOが語る(食品新聞)",
-          "source": "Yahoo Japan",
+          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
+          "source": "Infoseek Japan",
           "trust_score": 9.2
-        },
-        {
-          "title": "大切な人と支え合う暮らしを、法律はどう守る？フーウェイさんが同性婚をケアから考える理由(ヨガジャーナルオンライン)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "舵を当てた瞬間から別物の手応え。名作R1Rと乗り比べたPROXES Sport R(Auto Messe Web)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "ボディビル界の “伝説の男” が考案した、広背筋を最大化する古典種目のバリエーションとは？(MEN’S CLUB)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "『スパロボ』のOPは何故アガるのか？JAM Projectの3曲で振り返る『スーパーロボット大戦』主題歌",
-          "source": "インサイド",
-          "trust_score": 7.0
-        },
-        {
-          "title": "冬物衣料の販売に打撃、東京は年末年始も温暖の予報に",
-          "source": "Fashion Snap",
-          "trust_score": 9.7
-        },
-        {
-          "title": "【調査レポート】Web関連企業の60％が「AI時代になりマーケターが制作業務まで担当するようになった」と回答",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        }
-      ]
-    },
-    {
-      "name": "episode_Claude Code 方法_20261231",
-      "theme": "Claude Code 方法",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "グーグル、Geminiの暗号解読支援を制限―数学研究にも影響する可能性",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "Claude CodeとClaude Coworkでファイル欠落・破損の恐れ―12月27日夜の利用者に確認を要請",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2026年のAIにまつわる7つの予言。実際どうだった？【2026年のAIがわかる早見表つき】",
-          "source": "Lifehacker",
-          "trust_score": 7.0
-        },
-        {
-          "title": "【AIで仕事は速くならない】米国ビッグテックが直面した「最大のボトルネック」の正体 - その仕事、スケールするの？",
-          "source": "ダイヤモンド・オンライン",
-          "trust_score": 7.5
-        },
-        {
-          "title": "中国アント・グループ、新AI「Ling-3.3-flash」を公開―ハルシネーション率40%減、事実問題の正答率は34%",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.0
-        },
-        {
-          "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-          "source": "Gigazine",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「Claude」アプリに未公表の端末情報収集モジュール Anthropicが削除・経緯説明",
-          "source": "Itmedia",
-          "trust_score": 7.5
         }
       ]
     }
