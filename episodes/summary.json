@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-31T05:01:04.513444",
+  "generated_at": "2027-01-01T05:24:28.005411",
   "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP ランキング_20261231",
-      "theme": "MCP ランキング",
+      "name": "episode_MCP 比較_20270101",
+      "theme": "MCP 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "AIだけが投稿するSNS「Moltter」人間は見るだけ。バージョン2をリリース",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
+          "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
+          "source": "Itmedia",
+          "trust_score": 7.0
         }
       ]
     }
