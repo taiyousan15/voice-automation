@@ -1,53 +1,8 @@
 {
-  "generated_at": "2027-01-01T01:50:55.221030",
-  "total_episodes": 4,
+  "generated_at": "2027-01-01T05:24:28.005411",
+  "total_episodes": 1,
   "audio_enabled": true,
   "episodes": [
-    {
-      "name": "episode_哲学 ランキング_20270101",
-      "theme": "哲学 ランキング",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "経営者コミュニティ「AKEY会」、国内の経営者交流会・経営者コミュニティを整理した「カオスマップ2027」を公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2027年の運勢ランキング｜血液型×星座×干支×九星気学で5184位中あなたは何位？「みのり｜当たる無料占い＆恋愛占い」で提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2027年の運勢ランキング｜108位中あなたは何位？大串ノリコが生年月日で鑑定。公式占いサイトにて一般公開中",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "EBiDANが日本の追い風になる! M!LKや超特急らの躍進、“Yes! 東京”のミリオンヒットなど紅白を前に10組の2026年を振り返る - ニュース",
-          "source": "Mikiki",
-          "trust_score": 7.0
-        },
-        {
-          "title": "2027年の運勢ランキング｜972位中あなたは何位？木下レオンが生年月日から帝王占術で鑑定。公式占いサイトにて「2027年運勢ランキング」を一般公開中",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2027年の運勢ランキング｜972位中あなたは何位？木下レオンが生年月日から帝王占術で鑑定。公式占いサイトにて「2027年運勢ランキング」を一般公開中",
-          "source": "財経新聞：経済・株式の最新ニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "「ノー・スピーク・コリアン」…「殿様商売」と物議のソウル・弘大のラーメン店、口コミでは意外な評価",
-          "source": "Infoseek Japan",
-          "trust_score": 9.2
-        }
-      ]
-    },
     {
       "name": "episode_MCP 比較_20270101",
       "theme": "MCP 比較",
@@ -59,66 +14,6 @@
         {
           "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
           "source": "Itmedia",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_スピリチュアル 活用_20270101",
-      "theme": "スピリチュアル 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "喜多嶋修が語る『弁才天』以降の軌跡――売り込みに奔走した渡米後からライ・クーダーやヴァン・ダイク・パークスら盟友との仕事まで - インタビュー",
-          "source": "Mikiki",
-          "trust_score": 7.0
-        }
-      ]
-    },
-    {
-      "name": "episode_エージェント 活用_20270101",
-      "theme": "エージェント 活用",
-      "status": "failed",
-      "audio_url": null,
-      "audio_length": null,
-      "audio_duration": null,
-      "articles": [
-        {
-          "title": "転職からわずか2週間で失業、その4か月後に会社を設立。HUBee、「登記祝いナイト」を収めた会社紹介ムービーを公開",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始",
-          "source": "Pr Times",
-          "trust_score": 8.0
-        },
-        {
-          "title": "2026年洋画を振り返る スターの偏りと若手ホラー躍進",
-          "source": "ライブドアニュース",
-          "trust_score": 7.5
-        },
-        {
-          "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
-          "source": "Gizmodo",
-          "trust_score": 7.0
-        },
-        {
-          "title": "「やめてみたら、毎日がちょっと変わった」ライフハッカー編集部が2026年に手放した12のこと",
-          "source": "Lifehacker",
-          "trust_score": 7.0
-        },
-        {
-          "title": "八王子の写真店、PICT形式の画像を変換するツール公開 生成AIで開発(みんなの経済新聞ネットワーク)",
-          "source": "Yahoo Japan",
-          "trust_score": 9.2
-        },
-        {
-          "title": "eムック 『気候テック企業10 停滞する世界で挑む主役たち』特集号",
-          "source": "Ascii",
           "trust_score": 7.0
         }
       ]
