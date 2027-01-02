@@ -1,20 +1,110 @@
 {
-  "generated_at": "2027-01-01T05:24:28.005411",
-  "total_episodes": 1,
+  "generated_at": "2027-01-02T04:53:10.528627",
+  "total_episodes": 3,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 比較_20270101",
-      "theme": "MCP 比較",
+      "name": "episode_エージェント 方法_20270102",
+      "theme": "エージェント 方法",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
-          "source": "Itmedia",
+          "title": "トップ営業の提案力を、営業組織全体に。顧客ごとに最適な提案内容を導出するAIエージェントをリリース",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "2027年の必見映画80本 SW50周年や人気シリーズ新作が続々",
+          "source": "ライブドアニュース",
+          "trust_score": 7.5
+        },
+        {
+          "title": "GPUが買えないから別の道を探す。AIアクセラレータ4社の現在地",
+          "source": "Joho No Todai",
           "trust_score": 7.0
+        },
+        {
+          "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Grokの学習にClaudeを利用か―マスク氏が反論、競合AIの学習を制限する利用規約が焦点に",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 7.0
+        },
+        {
+          "title": "20代から高めておきたい投資・資産運用の目利き力 第177回 AIに仕事を任せて空いた時間、あなたは何に使う? 住友生命・岸氏が考える「人の価値」",
+          "source": "Mynavi News",
+          "trust_score": 8.5
+        },
+        {
+          "title": "アビタス、USCPA（米国公認会計士）を目指す方向けに「新春合格福袋キャンペーン」を開催",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        }
+      ]
+    },
+    {
+      "name": "episode_MCP おすすめ_20270102",
+      "theme": "MCP おすすめ",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AIが、業務データを消せる時代へ。調べた135サービス中91件に「削除」の操作",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "AIが、業務データを消せる時代へ。調べた135サービス中91件に「削除」の操作",
+          "source": "財経新聞：経済・株式の最新ニュース",
+          "trust_score": 6.5
+        },
+        {
+          "title": "OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "2026年を最初からやり直しても、この指輪は絶対買います：Pebble Index 01",
+          "source": "Gizmodo",
+          "trust_score": 7.0
+        },
+        {
+          "title": "Tencent Cloud AI Gateway、単一のエントリポイントを通じてAI呼び出しを管理する新バージョンを発表",
+          "source": "Prニュースワイヤー",
+          "trust_score": 7.5
+        },
+        {
+          "title": "この機能、この仕組みにそそられる！ テクノロジー1点買いのガジェット",
+          "source": "Infoseek Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        }
+      ]
+    },
+    {
+      "name": "episode_バイブコーディング おすすめ 理由_20270102",
+      "theme": "バイブコーディング おすすめ 理由",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "AI「間違って全データを消してしまいました。申し訳ありません」",
+          "source": "Gizmodo",
+          "trust_score": 7.5
         }
       ]
     }
