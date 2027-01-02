@@ -1,20 +1,80 @@
 {
-  "generated_at": "2027-01-01T05:24:28.005411",
-  "total_episodes": 1,
+  "generated_at": "2027-01-02T01:53:26.839718",
+  "total_episodes": 2,
   "audio_enabled": true,
   "episodes": [
     {
-      "name": "episode_MCP 比較_20270101",
-      "theme": "MCP 比較",
+      "name": "episode_マーケティング戦略 比較_20270102",
+      "theme": "マーケティング戦略 比較",
       "status": "failed",
       "audio_url": null,
       "audio_length": null,
       "audio_duration": null,
       "articles": [
         {
-          "title": "生成AIの「モデル」「ハーネス」「アプリ」どう違う？ 知れば納得、AIシステムの仕組み",
-          "source": "Itmedia",
+          "title": "ファミリーマート小谷建夫社長 ライフスタイル発信拠点に 目的来店を促す新たな価値創出 新年トップインタビュー(食品新聞)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "経営者コミュニティ「AKEY会」、初年度1,000万円以上の受注事例に学ぶ「成果につながる企業の6つの特徴」をまとめた会員活用レポートを公開",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "経営者コミュニティ「AKEY会」、公式サイトから経営者イベントへの参加申し込みが可能に。AI時代のオフラインマーケティングを強化しポータルのデモ版の開発・検証",
+          "source": "財経新聞：経済・株式の最新ニュース",
           "trust_score": 7.0
+        },
+        {
+          "title": "経営者コミュニティ「AKEY会」、公式サイトから経営者イベントへの参加申し込みが可能に。AI時代のオフラインマーケティングを強化しポータルのデモ版の開発・検証",
+          "source": "Pr Times",
+          "trust_score": 8.5
+        }
+      ]
+    },
+    {
+      "name": "episode_Claude Code 方法_20270102",
+      "theme": "Claude Code 方法",
+      "status": "failed",
+      "audio_url": null,
+      "audio_length": null,
+      "audio_duration": null,
+      "articles": [
+        {
+          "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+          "source": "Gigazine",
+          "trust_score": 7.5
+        },
+        {
+          "title": "Claudeのチャット名を2024年6月から不正検知会社に送信、Anthropicが謝罪。一部でスマホの位置情報も",
+          "source": "Joho No Todai",
+          "trust_score": 7.0
+        },
+        {
+          "title": "これ、やってよかった！ ライフハッカー編集部員の2026年「No.1ライフハック」",
+          "source": "Lifehacker",
+          "trust_score": 7.5
+        },
+        {
+          "title": "【AIで仕事は速くならない】米国ビッグテックが直面した「最大のボトルネック」の正体(ダイヤモンド・オンライン)",
+          "source": "Yahoo Japan",
+          "trust_score": 9.2
+        },
+        {
+          "title": "2027年、AI支配の「滑らかすぎる社会」に抗う 凹凸に宿る熟練工の思想",
+          "source": "日経クロステック（xtech）",
+          "trust_score": 7.0
+        },
+        {
+          "title": "OrcaRouter、オープンモデル3,497種を専用GPUで動かせる「OrcaCompute」を提供開始",
+          "source": "Pr Times",
+          "trust_score": 8.0
+        },
+        {
+          "title": "Windows 11で写真を削除する前に―OneDriveやiCloudへの影響を確認する方法 - 財経新聞",
+          "source": "Google News",
+          "trust_score": 8.5
         }
       ]
     }
